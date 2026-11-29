@@ -1,0 +1,299 @@
+{
+ "date": "2026-11-29",
+ "date_label": "Sun 29 Nov 2026",
+ "session_link": "https://claude.ai/code/session_01PasrArNoKPbocFYxX4dyLK",
+ "pick": {
+  "id": "1",
+  "reason": "A Groww investor's dashboard showed Rs 12.7 lakh, then Rs 84,508 after she asked to withdraw Rs 10 lakh. A consumer commission has ordered Groww to refund Rs 11.85 lakh with interest, after Groww filed no reply in the 45 days allowed. Groww says it was a display error and is appealing. It has the shape of our breakouts: a name every viewer knows (Groww's logo), a rupee drop that reads in two seconds, a fight between the system and an investor (like eMudhra), and a twist the viewer can check for themselves: what does your app show, and what does your CAS statement say? One talking-head reel did 308K (9x) on it, but only from the investor's side, and nothing in Hinglish has travelled on YouTube. Carries B4 (Groww logo and 'Rs 12.7 lakh to Rs 84,508' on the top half) and B3 (a line to send: check your CAS, not only the app).",
+  "runner_up": "2: Anthropic is back above its $83 IPO price ($91.88, +11% on Friday), and over 1 lakh Indians lined up for its shares on Groww within hours. It's the E15 follow-up in this week's plan and HOT, but the Groww story is fresher and has a clearer stake. 3 (unclaimed money) is already in Akhilesh's drafts; post it by Wed 2 Dec."
+ },
+ "stories": [
+  {
+   "id": "1",
+   "tracker_id": "groww-84508-refund",
+   "lane": "Hot lane (new: reported 25-28 Nov)",
+   "title": "A Groww investor's Rs 12.7 lakh portfolio showed Rs 84,508 when she tried to withdraw Rs 10 lakh; a consumer commission orders an Rs 11.85 lakh refund, and Groww says it was a display error and will appeal",
+   "label": "RISING (a 9x Instagram outlier; covered by TOI, ET, NDTV Profit, Mint and Inshorts 25-28 Nov; little on YouTube)",
+   "score": {
+    "total": 8,
+    "momentum": 2,
+    "stake": 1,
+    "share": 2,
+    "gap": 1,
+    "name": 2
+   },
+   "window": "This week, while the coverage is fresh (about Fri 4 Dec). It comes back if the Karnataka State Commission hears Groww's appeal.",
+   "happening": [
+    "Ranjana Priya of Bengaluru put Rs 8,12,160 into mutual funds through SIPs on the Groww app. The dashboard showed Rs 12,70,404 on 26 Nov 2025. She asked to redeem Rs 10 lakh, and the dashboard then showed Rs 84,508 (Mint, citing the order).",
+    "She complained to Groww by phone and email, to SEBI on 27 Nov 2025, and four times on the e-Jagriti consumer grievance platform between 7 and 25 Dec 2025. Rs 15,500 reached her bank on 30 Nov 2025. She claimed Rs 11,85,895 was unaccounted for and filed a consumer complaint on 22 Apr 2026 (Mint; TOI).",
+    "In an order dated 14 Oct 2026, the Bengaluru (Urban) District Consumer Disputes Redressal Commission ordered Groww Invest Tech and Billionbrains Garage Ventures to refund Rs 11,85,896 with 6% annual interest, plus Rs 10,000 compensation and Rs 2,000 costs, within 45 days. The commission said: 'The digital investment platform cannot hold a consumer hard earned savings hostage under the guise of an unrectified technical glitch or internal database error' (Mint; TOI).",
+    "Groww's lawyers appeared but filed no written reply within the 45 days allowed, so the commission went on her evidence alone (Mint; TOI).",
+    "Groww's side: her earlier redemptions had already been processed and paid to her bank by the clearing corporation, but a display error kept showing the redeemed units at market value. Once that was corrected, Rs 84,508 was her real holding. It says it explained this on 1 Dec 2025, with a scheme-wise breakdown, and told her to check her CAMS statement. It is appealing to the Karnataka State Consumer Disputes Redressal Commission (NDTV Profit; ET)."
+   ],
+   "curiosity_gaps": [
+    "Rs 12.7 lakh on the screen, Rs 84,508 after one tap on 'withdraw'. Did Rs 11.85 lakh vanish, or was the app showing money she had already taken out? A court and the company give opposite answers.",
+    "Groww never filed its side in time, and lost. What does your own app show compared with your CAS statement, and which one is the truth?",
+    "The same week, Groww is telling the world 1 lakh users lined up for Anthropic shares in hours. A platform that big still can't say where one investor's Rs 11.85 lakh went?"
+   ],
+   "measured": [
+    "trends.py 'Groww 84,508': 1 YouTube video this week (2,883 views, 120/hr). 'Groww refund': COLD. The news is on publisher pages, not in search phrases.",
+    "vidIQ Instagram outliers since 1 Nov: @ashish.malviyaif told it as a straight story, 308K views (9.0x), posted 25 Nov.",
+    "YouTube since 24 Nov (IN, by views): GTF View, Tamil, 4,702 views; two Shorts under 120 views. No Hinglish short has travelled."
+   ],
+   "others": [
+    {
+     "who": "@ashish.malviyaif (Instagram, 104K followers)",
+     "what": "'She tried to withdraw Rs 10 lakh. Suddenly, her Rs 12.7 lakh Groww portfolio displayed just Rs 84,508!', talking head",
+     "views": "308K",
+     "multiple": "9.0x usual",
+     "date": "25 Nov",
+     "url": "https://www.instagram.com/reel/DgKpBDiJZE5"
+    },
+    {
+     "who": "GTF View (YouTube, 4K subs)",
+     "what": "Tamil explainer: the case, the order, Groww's earlier controversies, 3 tips",
+     "views": "4.7K",
+     "multiple": "-",
+     "date": "27 Nov",
+     "url": "https://www.youtube.com/watch?v=EFkr6kzFETs"
+    },
+    {
+     "who": "@appurv20 (Instagram, 287K followers; adjacent)",
+     "what": "Comedy rant 'Market green, portfolio red!'",
+     "views": "265K",
+     "multiple": "21.6x usual",
+     "date": "26 Nov",
+     "url": "https://www.instagram.com/reel/DgNdFxIi9x1"
+    }
+   ],
+   "others_takeaway": "The one reel that travelled (308K, 9x) told the investor's side only. Missing: Groww's 'display error' answer, which turns it into a question the viewer can check for themselves (app dashboard vs the CAS statement), and the fact that Groww lost by not filing a reply.",
+   "facts": [
+    {
+     "text": "Rs 8,12,160 invested via SIPs; Rs 12,70,404 shown on 26 Nov 2025; Rs 10 lakh redemption request; Rs 84,508 shown after; Rs 15,500 credited 30 Nov 2025; order 14 Oct 2026; refund Rs 11,85,896 + 6% interest, Rs 10,000, Rs 2,000, 45 days; no written reply filed in 45 days; the 'hostage' quote.",
+     "source": "Mint, 28 Nov 2026",
+     "url": "https://www.livemint.com/money/personal-finance/groww-investor-sees-12-7-lakh-mutual-fund-portfolio-shrink-to-84-508-its-not-market-loss-how-she-won-court-relief-11795856899610.html"
+    },
+    {
+     "text": "Same facts; commission members Ramachandra MS, Nandini H Kumbhar, Savitha Airani; 'completely unauthorised, illegal and high handed'.",
+     "source": "Times of India, 25 Nov 2026",
+     "url": "https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-womans-rs-12-7-lakh-groww-portfolio-falls-to-rs-84508-after-tech-glitch-during-rs-10-lakh-withdrawal-firm-told-to-refund-rs-11-85-lakh-with-6-interest-and-pay-rs-12000/articleshow/136147706.cms"
+    },
+    {
+     "text": "Groww: earlier redemptions paid via the clearing corporation; display error showed redeemed units; Rs 84,508 the actual holding; explained 1 Dec 2025; appeal to the Karnataka State Commission.",
+     "source": "NDTV Profit, 27 Nov 2026",
+     "url": "https://www.ndtvprofit.com/personal-finance/rs-12-7-lakh-to-rs-84-508-bengaluru-womans-groww-portfolio-crashes-mid-withdrawal-court-orders-refund-12386606"
+    },
+    {
+     "text": "Groww's statement: 'We are filing an appeal before the Hon'ble Karnataka State Consumer Disputes Redressal Commission. The order has been passed only on the basis of the complainant's arguments and documents.'",
+     "source": "The Economic Times, 26 Nov 2026",
+     "url": "https://economictimes.indiatimes.com/news/new-updates/bengaluru-woman-sees-rs-12-7-lakh-groww-portfolio-crash-to-just-rs-84508-consumer-court-orders-rs-11-85-lakh-refund-with-6-interest/articleshow/136185777.cms"
+    }
+   ],
+   "watch_out": [
+    "This is a district commission order that Groww is appealing, and nobody has tested whose account is right. Say 'the commission ordered' and give Groww's display-error answer. Don't say 'Groww ne paisa gayab kar diya'.",
+    "The investor is a private person named in the order. Use the numbers, not her name or a picture of her.",
+    "The Groww logo is fine: the story is about Groww. Keep the humour on the platform and the 45-day lapse, never on the investor.",
+    "Don't tell viewers to leave Groww or any app. The useful line is general: check your CAS statement against the app."
+   ]
+  },
+  {
+   "id": "2",
+   "tracker_id": "anthropic-back-above-ipo",
+   "lane": "Hot lane (the E15 follow-up; new turn: back above the IPO price, and 1 lakh Indians lined up on Groww)",
+   "title": "Anthropic fell below its $83 IPO price, then jumped 11% on Friday to $91.88; Groww says over 1 lakh Indian users lined up for its shares within hours, and 303 million shares unlock on 15 Dec",
+   "label": "HOT (YouTube best 6,840/hr; the Indian angle is new)",
+   "score": {
+    "total": 8,
+    "momentum": 3,
+    "stake": 1,
+    "share": 1,
+    "gap": 1,
+    "name": 2
+   },
+   "window": "Now to the 15 Dec lock-up expiry. The Indian angle is fresh this weekend.",
+   "happening": [
+    "Anthropic priced its IPO at $83, above its marketed $70-78 range. It raised $81.3 billion selling 980 million shares at a $1.5 trillion valuation, the largest listing on record, ahead of SpaceX's in June (NDTV Profit, citing Reuters).",
+    "Day one (19 Nov): an intraday high of $115, then a close of $97.17, up 17%. On 24 Nov it fell 6.5%, below the IPO price. On Fri 27 Nov it rose 11% to close at $91.88: about 11% above the IPO price, about 20% below the day-one high (NDTV Profit, citing AP).",
+    "Groww says over one lakh users showed interest in its pre-order facility for Anthropic shares within hours of it going live. It hasn't said how many placed orders or for how much. Groww now plans pre-orders for other big global listings (NDTV Profit, Groww Next 2026 event, Sat 28 Nov).",
+    "On Groww, Nvidia orders rose more than 15 times from the start of November, through the month's correction (NDTV Profit). Nvidia is about 35% below its all-time high, and its market value has fallen from nearly $5.8 trillion to about $3.6 trillion (The Motley Fool, 26 Nov).",
+    "What's next: on 15 Dec up to 303 million pre-IPO shares (about 31% of the 980 million sold) become free to trade, worth over $25 billion at $83. The lock-ups lift on 23 separate dates through 18 Nov 2027 (Crypto Briefing, 27 Nov)."
+   ],
+   "curiosity_gaps": [
+    "One lakh Indians wanted in within hours. Anyone who bought on day one near the $115 high is still about 20% down, even after Friday's jump.",
+    "On 15 Dec, insiders get to sell up to 303 million shares, worth over $25 billion. What happens to a stock when the people who know it best are allowed to sell?",
+    "For E15's 12,700 viewers ('ek share jo tum kabhi nahi khareed paoge'): it turns out Indians can buy it, and one lakh tried."
+   ],
+   "measured": [
+    "trends.py 'Anthropic share': HOT. YouTube this week: 16 videos, 1.19M views, best 6,840/hr ('Anthropic's IPO Is Already Underwater - What Now?', 492K in 72 h). 'Anthropic IPO price': HOT, 1.35M views.",
+    "'Groww US stocks': COLD (the Groww figures came out on Saturday, 28 Nov).",
+    "vidIQ Instagram/TikTok outliers since 15 Nov: the AI-crash angle travels for Indian creators, but nobody has the Indian-buyers angle."
+   ],
+   "others": [
+    {
+     "who": "@virendraonnifty (Instagram, 92K followers)",
+     "what": "'Kya gazab gira kal US markets': the AI and chip crash and what it means for Nifty",
+     "views": "361K",
+     "multiple": "5.7x usual",
+     "date": "21 Nov",
+     "url": "https://www.instagram.com/reel/Df_NCDIR5qT"
+    },
+    {
+     "who": "@udaytrades (Instagram, 11K followers)",
+     "what": "'What happens to India when the AI trade bounces back?'",
+     "views": "83K",
+     "multiple": "21.2x usual",
+     "date": "20 Nov",
+     "url": "https://www.instagram.com/reel/Df9Su4nyRhz"
+    },
+    {
+     "who": "@rjumartahir (TikTok, 1.2M followers)",
+     "what": "Split screen: SpaceX vs Anthropic, the $1.78 trillion valuation",
+     "views": "807K",
+     "multiple": "1.7x usual",
+     "date": "23 Nov",
+     "url": "https://www.tiktok.com/@rjumartahir/video/7711272015956610317"
+    },
+    {
+     "who": "@cryptoinformation0 (TikTok, 19K followers)",
+     "what": "Split screen of the ChatGPT and Claude logos, 'GAME OVER?', IPO explainer",
+     "views": "119K",
+     "multiple": "2.3x usual",
+     "date": "19 Nov",
+     "url": "https://www.tiktok.com/@cryptoinformation0/video/7709717033851571477"
+    }
+   ],
+   "others_takeaway": "Everyone covers the AI crash or the valuation from Wall Street's side. Missing: the Indian side (one lakh Groww users, Nvidia orders up 15x), told as where day-one buyers stand now and what 15 Dec brings.",
+   "facts": [
+    {
+     "text": "$83 IPO price ($70-78 range); $81.3 bn; 980 million shares; $1.5 trillion; $115 intraday high; $97.17 day-one close; -6.5% and below the IPO price on 24 Nov; +11% to $91.88 on 27 Nov; about 11% above the IPO price, about 20% below the day-one high; 1 lakh+ Groww users within hours; Nvidia orders up 15x since the start of November.",
+     "source": "NDTV Profit, 28 Nov 2026",
+     "url": "https://www.ndtvprofit.com/markets/groww-says-anthropics-ipo-drew-over-1-lakh-users-in-hours-and-thats-changed-its-plans-12389908"
+    },
+    {
+     "text": "Nvidia orders on Groww up 15x in the November correction; Groww didn't give order counts or executed trades.",
+     "source": "NDTV Profit, 28 Nov 2026",
+     "url": "https://www.ndtvprofit.com/business/indian-investors-are-buying-the-us-dip-nvidia-orders-on-groww-jump-15x-amid-november-crash-12389777"
+    },
+    {
+     "text": "Nvidia about 35% below its all-time high; market cap from nearly $5.8 trillion to about $3.6 trillion.",
+     "source": "The Motley Fool, 26 Nov 2026",
+     "url": "https://www.fool.com/investing/2026/11/26/nvidia-is-down-35-from-its-all-time-high-tied-for-its-biggest-drop-since-the-ai-boom-began-is-it-a-buy/"
+    },
+    {
+     "text": "15 Dec: up to 303 million shares unlock (about 31% of 980 million), over $25 billion at $83; 23 release dates to 18 Nov 2027.",
+     "source": "Crypto Briefing, 27 Nov 2026",
+     "url": "https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/"
+    }
+   ],
+   "watch_out": [
+    "'One lakh users showed interest' is interest on a product page, not orders: Groww didn't give order numbers. Say 'interest', not 'bought'.",
+    "No buy, hold or sell call on Anthropic or Nvidia, and no 'right time to buy'. The 15 Dec unlock is a date and a share count, not a prediction.",
+    "Report the price moves as news; no price chart or targets (the SEBI price-data rule in docs/platform-playbook.md).",
+    "The Claude logo and Dario Amodei's real photo are fine (E15 used both). Our presenter mustn't take his face."
+   ]
+  },
+  {
+   "id": "3",
+   "tracker_id": "unclaimed-assets-sc",
+   "lane": "Deep lane (Moneylife and Sucheta Dalal's PIL; ruled Fri 27 Nov; sent yesterday as pick 1)",
+   "title": "The Supreme Court closes the unclaimed-money case: Rs 86,917 crore of forgotten deposits sits with the RBI, and heirs still have to search portal by portal",
+   "label": "RISING in the news (4 of the week's 9 items today); COLD on YouTube",
+   "score": {
+    "total": 8,
+    "momentum": 1,
+    "stake": 1,
+    "share": 2,
+    "gap": 2,
+    "name": 2
+   },
+   "window": "Post by Wed 2 Dec while the ruling is fresh; the deep-lane window runs to 12 Dec. Akhilesh's hook and story draft is already in the repo (28 Nov).",
+   "happening": [
+    "Nothing new since yesterday's desk: the facts below were checked on 28 Nov and still stand. Akhilesh's hook and story draft for it (unclaimed deposits, claim route) went into the repo on Sat 28 Nov.",
+    "On Fri 27 Nov a Supreme Court bench of Justices Vikram Nath and R Mahadevan disposed of Sucheta Dalal vs Union of India (filed 2022). The PIL asked for one central, searchable database so heirs and nominees could find a dead relative's unclaimed bank deposits, insurance, shares and mutual funds (Bar and Bench).",
+    "The court found the 'principal concerns' substantially addressed by what the authorities have done. It recorded their assurances and gave no further directions. Specific grievances go to the competent authority (Bar and Bench).",
+    "What the Centre told the court on 17 Nov: Rs 6,453 crore of unclaimed financial assets had been returned to their owners as of 18 Apr 2026; over 3 lakh claims were processed to March 2026, about 10% still pending; and up to four nominees are now allowed after the 2025 banking-law amendment (LiveLaw, 17 Nov).",
+    "So heirs keep searching portal by portal: the RBI's UDGAM for bank deposits (30 banks enrolled, about 90% of unclaimed deposits by value), the IEPF portal for shares and dividends, and SEBI's MITRA for mutual funds (LiveLaw, 17 Nov).",
+    "Context: the RBI's Depositor Education and Awareness (DEA) Fund held Rs 86,917.08 crore of unclaimed bank deposits at 30 June 2026. SBI's share was Rs 20,040.44 crore, the largest. The RBI had reimbursed Rs 17,414.68 crore to banks for claims paid (Rajya Sabha answer of 11 Aug, Outlook Money). This is context, older than a week, but it is the latest official figure."
+   ],
+   "curiosity_gaps": [
+    "Rs 86,917 crore is sitting unclaimed with the RBI, and the Supreme Court has just said the system for finding it is good enough. Is some of it your family's?",
+    "One bank, SBI, accounts for Rs 20,040 crore of it. Why does money go unclaimed in India's biggest bank?",
+    "Diwali cleaning turned up Reliance share certificates worth lakhs this month (9M views). What else is lying in the names of our parents and grandparents, and where do you even look?"
+   ],
+   "measured": [
+    "trends.py 'unclaimed deposits' (English and Hindi): COLD overall. In the news, 5 of the week's 7 items came today, so the news is rising. YouTube: 5 videos this week, 45,478 views, best 877/hr ('YOUR MONEY IS WAITING! - CHECK NOW', 21K in 24 h).",
+    "YouTube since 14 Nov (IN, by views): every video on the ruling or the PIL is under 50 views (DKN India 34, The Grey File 11, Bharat Bullet 6, UAN 24 News 10).",
+    "vidIQ Instagram outliers since 28 Oct: the theme travels hard on the Diwali Reliance-certificate story (below); nothing on the court case."
+   ],
+   "others": [
+    {
+     "who": "@edge.stream (Instagram, 76K followers)",
+     "what": "Man finds Reliance share certificates his mother was about to scrap during Diwali cleaning; POV hand-held reveal",
+     "views": "9M",
+     "multiple": "144.6x usual",
+     "date": "5 Nov",
+     "url": "https://www.instagram.com/reel/DfXQrkBu5JE"
+    },
+    {
+     "who": "@prachalitt (Instagram, 45K followers)",
+     "what": "Same story told as a lesson: 'saved from being sold at Rs 14/kg'",
+     "views": "6.2M",
+     "multiple": "127.6x usual",
+     "date": "5 Nov",
+     "url": "https://www.instagram.com/reel/DfXZO0dM7MT"
+    },
+    {
+     "who": "@indiabusinesscom (Instagram, 138K followers)",
+     "what": "'Rs 18 lakh worth of Reliance share certificates found during Diwali cleaning'",
+     "views": "1.1M",
+     "multiple": "26.7x usual",
+     "date": "6 Nov",
+     "url": "https://www.instagram.com/reel/DfZORUCSmUC"
+    },
+    {
+     "who": "DKN India (YouTube, 61 subs)",
+     "what": "Explainer on the ruling, 2:46, sources listed",
+     "views": "34",
+     "multiple": "-",
+     "date": "27 Nov",
+     "url": "https://www.youtube.com/watch?v=vc9d0JhjDh4"
+    }
+   ],
+   "others_takeaway": "Forgotten family money is a proven 100x shape this month, but everyone told it as one lucky find. Missing: the system's number (Rs 86,917 crore with the RBI, SBI's Rs 20,040 crore) and yesterday's ruling, which leaves heirs searching portal by portal.",
+   "facts": [
+    {
+     "text": "SC disposed of the PIL on 27 Nov; bench Vikram Nath and R Mahadevan; principal concerns substantially addressed; no further directions; grievances to the competent authority.",
+     "source": "Bar and Bench, 27 Nov 2026",
+     "url": "https://www.barandbench.com/news/litigation/supreme-court-closes-sucheta-dalals-plea-seeking-transparent-system-to-track-unclaimed-funds-in-dormant-accounts"
+    },
+    {
+     "text": "Rs 6,453 crore returned as of 18 Apr 2026; 3 lakh+ claims processed to March 2026, about 10% pending; UDGAM 30 banks, about 90% of unclaimed deposits; MITRA for MFs; up to four nominees.",
+     "source": "LiveLaw, 17 Nov 2026",
+     "url": "https://www.livelaw.in/top-stories/supreme-court-reserves-order-on-sucheta-dalals-plea-seeking-steps-to-help-heirs-claim-unclaimed-financial-assets-558726"
+    },
+    {
+     "text": "DEA Fund Rs 86,917.08 crore at 30 Jun 2026; SBI Rs 20,040.44 crore; Rs 17,414.68 crore reimbursed (context: older than a week, the latest official figure).",
+     "source": "Outlook Money, 12 Aug 2026 (Rajya Sabha answer, 11 Aug)",
+     "url": "https://www.outlookmoney.com/banking/rs-86917-crore-in-unclaimed-bank-deposits-sbi-accounts-for-largest-share"
+    }
+   ],
+   "watch_out": [
+    "Moneylife puts all unclaimed financial assets at over Rs 1.08 lakh crore, but its page refused the fetch (403), so that number is not confirmed here. A separate PIL cites about Rs 3.5 lakh crore. Use Rs 86,917 crore (bank deposits only) unless the bigger figure is checked.",
+    "The court did not order any payout or new portal. Don't say 'Supreme Court ne paisa lautaya'.",
+    "SBI's logo is fine (the story names SBI's share), but SBI did nothing wrong here: deposits go to the DEA Fund by law after 10 years unclaimed.",
+    "Humour on the system (four portals, no single list), never on families who forgot."
+   ]
+  }
+ ],
+ "wire": [
+  {
+   "text": "Tracker: gold is HOT and rising, but saturated: 24K at Rs 1,28,400 on Friday's bounce, with a viral 'Rs 80,000' expert video at 699K in 24 h. The Tata Sons board meets tomorrow (Mon 30 Nov) and is HOT on YouTube (best 4,194/hr), but the news is thin (1 item today). FLAT: IndusInd clawback, Flipkart CEO exit, SEBI's GMP advisory, Tata Steel-APL Apollo. EPFO SWP is HOT on YouTube only. Most of the rest has gone cold."
+  },
+  {
+   "text": "Also seen: SEBI is working on a separate exchange for pre-IPO shares of companies preparing to list, with a consultation paper 'soon'. It wouldn't cover the wider unlisted market (Tuhin Kanta Pandey at CNBC Awaaz's Market Mahakumbh; ET, 28 Nov). It's new today (7 of 7 news items) but has no viewer stake until the paper is out, so it's one to watch: it pairs with last week's GMP advisory. The Sensex fell 989 points (1.17%) to 83,339 on Friday, ending a four-week rally, as Brent rose to about $97 and the rupee fell 62 paise to 93 (India Today; PTI). It's HOT on YouTube (734K in 24 h for 'Market crash ka asli sach'), but it's a one-day fall, saturated, with no clear stake. Q2 GDP is due Mon 30 Nov, and the RBI policy comes this week."
+  },
+  {
+   "text": "Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. Moneycontrol, Mint, NDTV Profit and Reuters refuse this machine's fetcher; their articles were read through their syndicated MSN copies."
+  }
+ ]
+}

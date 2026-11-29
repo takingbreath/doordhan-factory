@@ -1,18 +1,110 @@
-# Doordhan desk research — Sat 28 Nov 2026
+# Doordhan desk research — Sun 29 Nov 2026
 
-Session: https://claude.ai/code/session_01PasrAqevuEq1TnWGCgUGqt
+Session: https://claude.ai/code/session_01PasrArNoKPbocFYxX4dyLK
 
-**Pick: story 1.** The Supreme Court closed the unclaimed-money case yesterday (Fri 27 Nov). It ruled that the government's existing portals are enough and declined to order the single database heirs had asked for. Meanwhile Rs 86,917 crore of forgotten bank deposits sat in the RBI's DEA Fund at 30 June, Rs 20,040 crore of it from SBI alone. It is a money story every viewer can send to their parents. Unclaimed money is a proven breakout shape: the Reliance share certificates found during Diwali cleaning did 9M, 6.2M and 1.1M this month. Yet nobody has a reel on yesterday's ruling (best YouTube video: 34 views). Carries B4 (SBI logo and the Rs 86,917 crore on the top half) and B3 (the line to forward is 'check your parents' names').
+**Pick: story 1.** A Groww investor's dashboard showed Rs 12.7 lakh, then Rs 84,508 after she asked to withdraw Rs 10 lakh. A consumer commission has ordered Groww to refund Rs 11.85 lakh with interest, after Groww filed no reply in the 45 days allowed. Groww says it was a display error and is appealing. It has the shape of our breakouts: a name every viewer knows (Groww's logo), a rupee drop that reads in two seconds, a fight between the system and an investor (like eMudhra), and a twist the viewer can check for themselves: what does your app show, and what does your CAS statement say? One talking-head reel did 308K (9x) on it, but only from the investor's side, and nothing in Hinglish has travelled on YouTube. Carries B4 (Groww logo and 'Rs 12.7 lakh to Rs 84,508' on the top half) and B3 (a line to send: check your CAS, not only the app).
 
-Runner-up: 2: Gold. It bounced Rs 3,600 to Rs 1,28,400 (24K, 10 g) on Friday, after a viral claim that it falls to Rs 75,000 in January drew 924K views. HOT on YouTube (best 19,630/hr) and in this week's plan, but saturated, so it needs the fact-check angle.
+Runner-up: 2: Anthropic is back above its $83 IPO price ($91.88, +11% on Friday), and over 1 lakh Indians lined up for its shares on Groww within hours. It's the E15 follow-up in this week's plan and HOT, but the Groww story is fresher and has a clearer stake. 3 (unclaimed money) is already in Akhilesh's drafts; post it by Wed 2 Dec.
 
-## 1. The Supreme Court closes the unclaimed-money case: Rs 86,917 crore of forgotten deposits sits with the RBI, and heirs still have to search portal by portal
+## 1. A Groww investor's Rs 12.7 lakh portfolio showed Rs 84,508 when she tried to withdraw Rs 10 lakh; a consumer commission orders an Rs 11.85 lakh refund, and Groww says it was a display error and will appeal
 
-Deep lane (Moneylife and Sucheta Dalal's PIL; ruled Fri 27 Nov) · RISING (news); COLD on YouTube · **8/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `unclaimed-assets-sc`
+Hot lane (new: reported 25-28 Nov) · RISING (a 9x Instagram outlier; covered by TOI, ET, NDTV Profit, Mint and Inshorts 25-28 Nov; little on YouTube) · **8/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `groww-84508-refund`
 
-Window: Evergreen, but the ruling is news this week: post by Wed 2 Dec while it is fresh. 14-day deep-lane window.
+Window: This week, while the coverage is fresh (about Fri 4 Dec). It comes back if the Karnataka State Commission hears Groww's appeal.
 
 ### What's happening
+- Ranjana Priya of Bengaluru put Rs 8,12,160 into mutual funds through SIPs on the Groww app. The dashboard showed Rs 12,70,404 on 26 Nov 2025. She asked to redeem Rs 10 lakh, and the dashboard then showed Rs 84,508 (Mint, citing the order).
+- She complained to Groww by phone and email, to SEBI on 27 Nov 2025, and four times on the e-Jagriti consumer grievance platform between 7 and 25 Dec 2025. Rs 15,500 reached her bank on 30 Nov 2025. She claimed Rs 11,85,895 was unaccounted for and filed a consumer complaint on 22 Apr 2026 (Mint; TOI).
+- In an order dated 14 Oct 2026, the Bengaluru (Urban) District Consumer Disputes Redressal Commission ordered Groww Invest Tech and Billionbrains Garage Ventures to refund Rs 11,85,896 with 6% annual interest, plus Rs 10,000 compensation and Rs 2,000 costs, within 45 days. The commission said: 'The digital investment platform cannot hold a consumer hard earned savings hostage under the guise of an unrectified technical glitch or internal database error' (Mint; TOI).
+- Groww's lawyers appeared but filed no written reply within the 45 days allowed, so the commission went on her evidence alone (Mint; TOI).
+- Groww's side: her earlier redemptions had already been processed and paid to her bank by the clearing corporation, but a display error kept showing the redeemed units at market value. Once that was corrected, Rs 84,508 was her real holding. It says it explained this on 1 Dec 2025, with a scheme-wise breakdown, and told her to check her CAMS statement. It is appealing to the Karnataka State Consumer Disputes Redressal Commission (NDTV Profit; ET).
+
+### The curiosity gap
+- Rs 12.7 lakh on the screen, Rs 84,508 after one tap on 'withdraw'. Did Rs 11.85 lakh vanish, or was the app showing money she had already taken out? A court and the company give opposite answers.
+- Groww never filed its side in time, and lost. What does your own app show compared with your CAS statement, and which one is the truth?
+- The same week, Groww is telling the world 1 lakh users lined up for Anthropic shares in hours. A platform that big still can't say where one investor's Rs 11.85 lakh went?
+
+### How hot it is
+- trends.py 'Groww 84,508': 1 YouTube video this week (2,883 views, 120/hr). 'Groww refund': COLD. The news is on publisher pages, not in search phrases.
+- vidIQ Instagram outliers since 1 Nov: @ashish.malviyaif told it as a straight story, 308K views (9.0x), posted 25 Nov.
+- YouTube since 24 Nov (IN, by views): GTF View, Tamil, 4,702 views; two Shorts under 120 views. No Hinglish short has travelled.
+
+### What others are making
+
+| Who | What | Views | vs usual | When |
+|---|---|---|---|---|
+| [@ashish.malviyaif (Instagram, 104K followers)](https://www.instagram.com/reel/DgKpBDiJZE5) | 'She tried to withdraw Rs 10 lakh. Suddenly, her Rs 12.7 lakh Groww portfolio displayed just Rs 84,508!', talking head | 308K | 9.0x usual | 25 Nov |
+| [GTF View (YouTube, 4K subs)](https://www.youtube.com/watch?v=EFkr6kzFETs) | Tamil explainer: the case, the order, Groww's earlier controversies, 3 tips | 4.7K | - | 27 Nov |
+| [@appurv20 (Instagram, 287K followers; adjacent)](https://www.instagram.com/reel/DgNdFxIi9x1) | Comedy rant 'Market green, portfolio red!' | 265K | 21.6x usual | 26 Nov |
+
+_The one reel that travelled (308K, 9x) told the investor's side only. Missing: Groww's 'display error' answer, which turns it into a question the viewer can check for themselves (app dashboard vs the CAS statement), and the fact that Groww lost by not filing a reply._
+
+### Facts and sources
+- Rs 8,12,160 invested via SIPs; Rs 12,70,404 shown on 26 Nov 2025; Rs 10 lakh redemption request; Rs 84,508 shown after; Rs 15,500 credited 30 Nov 2025; order 14 Oct 2026; refund Rs 11,85,896 + 6% interest, Rs 10,000, Rs 2,000, 45 days; no written reply filed in 45 days; the 'hostage' quote. — [Mint, 28 Nov 2026](https://www.livemint.com/money/personal-finance/groww-investor-sees-12-7-lakh-mutual-fund-portfolio-shrink-to-84-508-its-not-market-loss-how-she-won-court-relief-11795856899610.html)
+- Same facts; commission members Ramachandra MS, Nandini H Kumbhar, Savitha Airani; 'completely unauthorised, illegal and high handed'. — [Times of India, 25 Nov 2026](https://timesofindia.indiatimes.com/city/bengaluru/bengaluru-womans-rs-12-7-lakh-groww-portfolio-falls-to-rs-84508-after-tech-glitch-during-rs-10-lakh-withdrawal-firm-told-to-refund-rs-11-85-lakh-with-6-interest-and-pay-rs-12000/articleshow/136147706.cms)
+- Groww: earlier redemptions paid via the clearing corporation; display error showed redeemed units; Rs 84,508 the actual holding; explained 1 Dec 2025; appeal to the Karnataka State Commission. — [NDTV Profit, 27 Nov 2026](https://www.ndtvprofit.com/personal-finance/rs-12-7-lakh-to-rs-84-508-bengaluru-womans-groww-portfolio-crashes-mid-withdrawal-court-orders-refund-12386606)
+- Groww's statement: 'We are filing an appeal before the Hon'ble Karnataka State Consumer Disputes Redressal Commission. The order has been passed only on the basis of the complainant's arguments and documents.' — [The Economic Times, 26 Nov 2026](https://economictimes.indiatimes.com/news/new-updates/bengaluru-woman-sees-rs-12-7-lakh-groww-portfolio-crash-to-just-rs-84508-consumer-court-orders-rs-11-85-lakh-refund-with-6-interest/articleshow/136185777.cms)
+
+### Watch out
+- This is a district commission order that Groww is appealing, and nobody has tested whose account is right. Say 'the commission ordered' and give Groww's display-error answer. Don't say 'Groww ne paisa gayab kar diya'.
+- The investor is a private person named in the order. Use the numbers, not her name or a picture of her.
+- The Groww logo is fine: the story is about Groww. Keep the humour on the platform and the 45-day lapse, never on the investor.
+- Don't tell viewers to leave Groww or any app. The useful line is general: check your CAS statement against the app.
+
+## 2. Anthropic fell below its $83 IPO price, then jumped 11% on Friday to $91.88; Groww says over 1 lakh Indian users lined up for its shares within hours, and 303 million shares unlock on 15 Dec
+
+Hot lane (the E15 follow-up; new turn: back above the IPO price, and 1 lakh Indians lined up on Groww) · HOT (YouTube best 6,840/hr; the Indian angle is new) · **8/10** (momentum 3/3, stake 1/1, shareability 1/2, gap 1/2, known name 2/2) · tracker id `anthropic-back-above-ipo`
+
+Window: Now to the 15 Dec lock-up expiry. The Indian angle is fresh this weekend.
+
+### What's happening
+- Anthropic priced its IPO at $83, above its marketed $70-78 range. It raised $81.3 billion selling 980 million shares at a $1.5 trillion valuation, the largest listing on record, ahead of SpaceX's in June (NDTV Profit, citing Reuters).
+- Day one (19 Nov): an intraday high of $115, then a close of $97.17, up 17%. On 24 Nov it fell 6.5%, below the IPO price. On Fri 27 Nov it rose 11% to close at $91.88: about 11% above the IPO price, about 20% below the day-one high (NDTV Profit, citing AP).
+- Groww says over one lakh users showed interest in its pre-order facility for Anthropic shares within hours of it going live. It hasn't said how many placed orders or for how much. Groww now plans pre-orders for other big global listings (NDTV Profit, Groww Next 2026 event, Sat 28 Nov).
+- On Groww, Nvidia orders rose more than 15 times from the start of November, through the month's correction (NDTV Profit). Nvidia is about 35% below its all-time high, and its market value has fallen from nearly $5.8 trillion to about $3.6 trillion (The Motley Fool, 26 Nov).
+- What's next: on 15 Dec up to 303 million pre-IPO shares (about 31% of the 980 million sold) become free to trade, worth over $25 billion at $83. The lock-ups lift on 23 separate dates through 18 Nov 2027 (Crypto Briefing, 27 Nov).
+
+### The curiosity gap
+- One lakh Indians wanted in within hours. Anyone who bought on day one near the $115 high is still about 20% down, even after Friday's jump.
+- On 15 Dec, insiders get to sell up to 303 million shares, worth over $25 billion. What happens to a stock when the people who know it best are allowed to sell?
+- For E15's 12,700 viewers ('ek share jo tum kabhi nahi khareed paoge'): it turns out Indians can buy it, and one lakh tried.
+
+### How hot it is
+- trends.py 'Anthropic share': HOT. YouTube this week: 16 videos, 1.19M views, best 6,840/hr ('Anthropic's IPO Is Already Underwater - What Now?', 492K in 72 h). 'Anthropic IPO price': HOT, 1.35M views.
+- 'Groww US stocks': COLD (the Groww figures came out on Saturday, 28 Nov).
+- vidIQ Instagram/TikTok outliers since 15 Nov: the AI-crash angle travels for Indian creators, but nobody has the Indian-buyers angle.
+
+### What others are making
+
+| Who | What | Views | vs usual | When |
+|---|---|---|---|---|
+| [@virendraonnifty (Instagram, 92K followers)](https://www.instagram.com/reel/Df_NCDIR5qT) | 'Kya gazab gira kal US markets': the AI and chip crash and what it means for Nifty | 361K | 5.7x usual | 21 Nov |
+| [@udaytrades (Instagram, 11K followers)](https://www.instagram.com/reel/Df9Su4nyRhz) | 'What happens to India when the AI trade bounces back?' | 83K | 21.2x usual | 20 Nov |
+| [@rjumartahir (TikTok, 1.2M followers)](https://www.tiktok.com/@rjumartahir/video/7711272015956610317) | Split screen: SpaceX vs Anthropic, the $1.78 trillion valuation | 807K | 1.7x usual | 23 Nov |
+| [@cryptoinformation0 (TikTok, 19K followers)](https://www.tiktok.com/@cryptoinformation0/video/7709717033851571477) | Split screen of the ChatGPT and Claude logos, 'GAME OVER?', IPO explainer | 119K | 2.3x usual | 19 Nov |
+
+_Everyone covers the AI crash or the valuation from Wall Street's side. Missing: the Indian side (one lakh Groww users, Nvidia orders up 15x), told as where day-one buyers stand now and what 15 Dec brings._
+
+### Facts and sources
+- $83 IPO price ($70-78 range); $81.3 bn; 980 million shares; $1.5 trillion; $115 intraday high; $97.17 day-one close; -6.5% and below the IPO price on 24 Nov; +11% to $91.88 on 27 Nov; about 11% above the IPO price, about 20% below the day-one high; 1 lakh+ Groww users within hours; Nvidia orders up 15x since the start of November. — [NDTV Profit, 28 Nov 2026](https://www.ndtvprofit.com/markets/groww-says-anthropics-ipo-drew-over-1-lakh-users-in-hours-and-thats-changed-its-plans-12389908)
+- Nvidia orders on Groww up 15x in the November correction; Groww didn't give order counts or executed trades. — [NDTV Profit, 28 Nov 2026](https://www.ndtvprofit.com/business/indian-investors-are-buying-the-us-dip-nvidia-orders-on-groww-jump-15x-amid-november-crash-12389777)
+- Nvidia about 35% below its all-time high; market cap from nearly $5.8 trillion to about $3.6 trillion. — [The Motley Fool, 26 Nov 2026](https://www.fool.com/investing/2026/11/26/nvidia-is-down-35-from-its-all-time-high-tied-for-its-biggest-drop-since-the-ai-boom-began-is-it-a-buy/)
+- 15 Dec: up to 303 million shares unlock (about 31% of 980 million), over $25 billion at $83; 23 release dates to 18 Nov 2027. — [Crypto Briefing, 27 Nov 2026](https://cryptobriefing.com/anthropic-lock-up-expiration-december-15/)
+
+### Watch out
+- 'One lakh users showed interest' is interest on a product page, not orders: Groww didn't give order numbers. Say 'interest', not 'bought'.
+- No buy, hold or sell call on Anthropic or Nvidia, and no 'right time to buy'. The 15 Dec unlock is a date and a share count, not a prediction.
+- Report the price moves as news; no price chart or targets (the SEBI price-data rule in docs/platform-playbook.md).
+- The Claude logo and Dario Amodei's real photo are fine (E15 used both). Our presenter mustn't take his face.
+
+## 3. The Supreme Court closes the unclaimed-money case: Rs 86,917 crore of forgotten deposits sits with the RBI, and heirs still have to search portal by portal
+
+Deep lane (Moneylife and Sucheta Dalal's PIL; ruled Fri 27 Nov; sent yesterday as pick 1) · RISING in the news (4 of the week's 9 items today); COLD on YouTube · **8/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `unclaimed-assets-sc`
+
+Window: Post by Wed 2 Dec while the ruling is fresh; the deep-lane window runs to 12 Dec. Akhilesh's hook and story draft is already in the repo (28 Nov).
+
+### What's happening
+- Nothing new since yesterday's desk: the facts below were checked on 28 Nov and still stand. Akhilesh's hook and story draft for it (unclaimed deposits, claim route) went into the repo on Sat 28 Nov.
 - On Fri 27 Nov a Supreme Court bench of Justices Vikram Nath and R Mahadevan disposed of Sucheta Dalal vs Union of India (filed 2022). The PIL asked for one central, searchable database so heirs and nominees could find a dead relative's unclaimed bank deposits, insurance, shares and mutual funds (Bar and Bench).
 - The court found the 'principal concerns' substantially addressed by what the authorities have done. It recorded their assurances and gave no further directions. Specific grievances go to the competent authority (Bar and Bench).
 - What the Centre told the court on 17 Nov: Rs 6,453 crore of unclaimed financial assets had been returned to their owners as of 18 Apr 2026; over 3 lakh claims were processed to March 2026, about 10% still pending; and up to four nominees are now allowed after the 2025 banking-law amendment (LiveLaw, 17 Nov).
@@ -51,122 +143,45 @@ _Forgotten family money is a proven 100x shape this month, but everyone told it 
 - SBI's logo is fine (the story names SBI's share), but SBI did nothing wrong here: deposits go to the DEA Fund by law after 10 years unclaimed.
 - Humour on the system (four portals, no single list), never on families who forgot.
 
-## 2. Gold bounces Rs 3,600 in a day to Rs 1,28,400, days after its weakest level since August 2025, while a viral 'Rs 75,000 in January' claim does 924K views
-
-Hot lane (tracked since 26 Nov; new turn: Friday's bounce and the viral Rs 75,000 claim) · HOT (saturated: needs a sharper angle) · **6/10** (momentum 3/3, stake 1/1, shareability 1/2, gap 0/2, known name 1/2) · tracker id `gold-crash-nov`
-
-Window: Through the wedding season; the tracker window runs to Sun 6 Dec.
-
-### What's happening
-- Fri 27 Nov: 24K gold Rs 1,28,400 per 10 g, up Rs 3,600 (about 2.9%); 22K Rs 1,17,700; silver Rs 1,70,000 a kg, up Rs 5,000. MCX December gold Rs 1,24,504 (+1.83%) and silver Rs 1,51,775 a kg (+4.07%) (Goodreturns, 27 Nov).
-- Wednesday's low was Rs 12,328 a gram (24K) after hot US data (core PCE 3.3%) raised bets on a Fed hike. Spot gold briefly hit its weakest since August 2025 before climbing back above $3,600 an ounce on Friday, on safe-haven buying after new US tariff proposals on 14 trading partners (Goodreturns, 27 Nov).
-- The viral claim: a reel saying gold falls to Rs 75,000 per 10 g in January 2027 has spread, and @jodhpurichora_rj19's fact-check of it did 924.7K (vidIQ). We found no source for the Rs 75,000 figure.
-- Context (tracker, 26 Nov): Delhi 24K fell from Rs 1,36,200 to Rs 1,23,420 in nine days.
-
-### The curiosity gap
-- A reel says gold will be Rs 75,000 by January. It was Rs 1,28,400 on Friday. Where did that number come from?
-- Gold jumped Rs 3,600 in a day, two days after its lowest since August 2025. What moved it: India's weddings or Washington?
-
-### How hot it is
-- trends.py 'gold rate today': HOT. 23 of 100 news items this week came today; YouTube best 19,630/hr (942K in 48 h).
-- Tracker 'gold rate': RISING but saturated (100 of 100 news items); best 11,482/hr.
-- vidIQ Instagram outliers since 21 Nov: four gold reels in the top 15 (below).
-
-### What others are making
-
-| Who | What | Views | vs usual | When |
-|---|---|---|---|---|
-| [@aajtak (Instagram, 18M followers)](https://www.instagram.com/reel/Df_pR63hveY) | 'Why are gold and silver prices breaking?': B-roll and voice-over, the Fed angle | 2.2M | 3.6x usual | 21 Nov |
-| [@jodhpurichora_rj19 (Instagram, 386K followers)](https://www.instagram.com/reel/DgFSwBwxJL-) | Fact-check card: 'Will gold be Rs 75,000 a tola in January?' | 924.7K | 3.9x usual | 23 Nov |
-| [@market.jargon (Instagram, 3.9K followers)](https://www.instagram.com/reel/DgAt6_VkzYd) | Gold loan companies' 'cushion' under stress after a 9% fall in a week, logos with an alarm | 185.5K | 85.7x usual | 21 Nov |
-| [@genz.trad (Instagram, 1.5K followers)](https://www.instagram.com/reel/Df_VvF_xdJ8) | 'GOLD NEAR LOWS': three dates to watch, animated | 145.7K | 38.3x usual | 21 Nov |
-
-_The 'why is gold falling' explainer is done by the biggest accounts. Open: Friday's bounce against the viral Rs 75,000 claim, a myth-bust like our Salman Khan breakout._
-
-### Facts and sources
-- 24K Rs 1,28,400 (+3,600), 22K Rs 1,17,700, silver Rs 1,70,000/kg; MCX gold Rs 1,24,504, silver Rs 1,51,775; Wednesday low Rs 12,328/g; weakest spot since Aug 2025; tariffs on 14 partners. — [Goodreturns, 27 Nov 2026](https://www.goodreturns.in/news/gold-rate-today-in-india-27-11-2026-24k-22k-18k-prices-rebound-after-midweek-fall-silver-price-mcx-1550027.html)
-
-### Watch out
-- Goodreturns' own five-day table gives Friday as Rs 12,655 a gram against the Rs 12,840 headline. Re-check the day's rate before the script locks.
-- Prices only: no 'right time to buy' answer and no forecast. The Rs 75,000 claim is reported as a claim.
-- Gold loans are a rested topic; keep the gold-loan-company angle out.
-
-## 3. The Bombay High Court won't stop Monday's Tata Sons board; the RBI wants a listing answer by 12 Dec, and the Trusts want Rs 65 crore in damages
-
-Hot lane (tracked since 25 Nov; new turn: the court refused to stop Monday's board) · FLAT · **6/10** (momentum 1/3, stake 1/1, shareability 1/2, gap 1/2, known name 2/2) · tracker id `tata-sons-board-nov30`
-
-Window: The board meets Mon 30 Nov; the RBI deadline is 12 Dec; the next hearing is 18 Jan 2027.
-
-### What's happening
-- Fri 27 Nov: Justice Abhay Ahuja refused the Tata Trusts urgent relief. 'We are not granting any relief today. Let the meeting (on November 30) go on as per schedule.' Any outcome is subject to the court's final orders, and the next hearing is 18 Jan 2027 (ETV Bharat).
-- The Trusts (Sir Dorabji Tata Trust and RD Tata Trust) had asked to defer the meeting or to bar Chandrasekaran from voting, to stop his casting vote if the nominee directors split. They seek damages of Rs 50 crore and Rs 15 crore, with 18% annual interest (ETV Bharat).
-- Tata Sons' counsel Harish Salve said the meeting has to be held because of an RBI direction: the RBI set 12 Dec as the deadline for Tata Sons to say whether it will comply with the mandated listing. Abhishek Manu Singhvi, for the Trusts, called that 'fake urgency' (ETV Bharat).
-- The challenge: the Trusts say the 17 Sep resolution reappointing Chandrasekaran lacked the affirmative vote Article 121 requires (ETV Bharat; tracked since 25 Nov).
-
-### The curiosity gap
-- The RBI has given Tata Sons until 12 Dec to answer on a listing. If India's most valuable private group lists, who gets to buy in?
-- Tata's own charities are suing Tata's holding company for Rs 65 crore. Who is suing whom, and why does Monday matter?
-
-### How hot it is
-- Tracker 'Tata Sons IPO': FLAT, down from HOT yesterday; YouTube best 1,757/hr this week.
-- trends.py 'Tata Sons listing': FLAT, 7 of 22 news items today; best 408/hr.
-- YouTube since 24 Nov (IN, by views): Aism India's market wrap 47K; Business Today 13.4K and 7.1K; CNBC-TV18 9.4K; NDTV 6.8K. All English or news-channel clips; no Hinglish short has travelled.
-
-### What others are making
-
-| Who | What | Views | vs usual | When |
-|---|---|---|---|---|
-| [Aism India (YouTube, 342K subs)](https://www.youtube.com/watch?v=5eJJeh5afSU) | Daily market wrap with 'Tata Trusts in court' as item 4 | 47K | 1.0x | 27 Nov |
-| [Business Today (YouTube, 3.07M subs)](https://www.youtube.com/watch?v=1OkILCR0qnY) | 'IPO decision looms': the two dates, 27 and 30 Nov | 13.4K | 5.2x | 26 Nov |
-| [@ndtvprofit (Instagram, 492K followers)](https://www.instagram.com/reel/DfuReCzHGUD) | Noel Tata on the risks of listing (from 27 Nov desk) | 149.7K | 18.8x usual | 14 Nov |
-
-_Only news channels cover it, in English. Missing: the 12 Dec listing deadline as a retail investor's stake._
-
-### Facts and sources
-- Justice Abhay Ahuja, no relief, quote, 30 Nov board goes ahead subject to final orders; next hearing 18 Jan 2027; damages Rs 50 cr + Rs 15 cr at 18%; RBI 12 Dec deadline (Salve); Singhvi 'fake urgency'; Article 121. — [ETV Bharat, 27 Nov 2026](https://www.etvbharat.com/en/bharat/n-chandrasekaran-reappointment-bombay-high-court-refuses-urgent-relief-to-tata-trusts-says-tata-sons-board-meet-can-go-on-enn26112706322)
-
-### Watch out
-- Sub judice: report what each side says, not who is right.
-- No listing date, size or price exists. Don't imply an IPO is coming, only that the RBI wants an answer by 12 Dec.
-- Real photos of the Tatas and Chandrasekaran are fine (CLAUDE.md rule 4), but put no words in their mouths. No politicians.
-
 ## Stories we're tracking
 
 Full board: research/desk/TRACKER.md
 
 | Story | Now | Direction | Day | Status |
 |---|---|---|---|---|
-| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | fading | 42 | active |
-| India's 'sovereign' AI rented from Nvidia GPU clouds; E2E -36% from Oct high (via The Ken) (`india-sovereign-ai-nvidia`) | COLD | rising | 14 | active |
-| Ola Electric closes its own stores for dealers; Q2 revenue -39% to Rs 421 cr (via The Morning Context) (`ola-electric-dealers`) | FLAT | steady | 13 | active |
-| Yes Bank AT1 Rs 8,415 cr: SC restored the bonds; Yes Bank and RBI seek review (`yes-bank-at1`) | COLD | fading | 11 | active |
-| SpiceJet: Rs 5,500 cr raise vs Rs 1,522 cr mcap; shares +30% in a week amid cancellations (`spicejet-fundraise`) | RISING | rising | 10 | active |
-| ESDS: 2026's top IPO tripled on a $1.25 bn GPU deal it pays for (via The Morning Context) (`esds-sharon-ai`) | COLD | steady | 10 | active |
-| CAG draft audit: BIS hallmark checks missed (`bis-hallmark-cag`) | HOT | steady | 9 | active |
-| 70% still in regular MF plans after direct default (`regular-plan-70pc`) | COLD | rising | 9 | active |
-| Record ₹1.53 lakh crore margin trading book; SEBI weighs a cap (`mtf-record-leverage`) | COLD | fading | 8 | active |
-| IndusInd fires ex-CEO Kathpalia, claws back pay from 2020 (`indusind-kathpalia-clawback`) | FLAT | fading | 7 | active |
-| EPFO monthly PF payouts (SWP), 10% minimum balance, 2-month wait (`epfo-swp-pf-pension`) | HOT | rising | 7 | active |
-| SEBI asks intermediaries to stop publishing IPO GMP (advisory, 23 Nov) (`sebi-gmp-advisory`) | FLAT | steady | 5 | active |
-| NSEL pays 5,682 investors ₹1,950 crore, 42.34% of claims, 13 years on (`nsel-settlement`) | FLAT | steady | 5 | active |
-| Tata Sons board takes up listing on 30 Nov; RBI letter 16 Nov says list (`tata-sons-board-nov30`) | FLAT | fading | 4 | active |
-| Rs 20,000 cr crypto forex chase; ED searched CoinDCX, Delta; no user protection (via The Ken) (`ken-crypto-20000cr`) | COLD | rising | 4 | active |
-| PhonePe restarts IPO at $12-15 bn (`phonepe-ipo-revival`) | FLAT | rising | 3 | active |
-| Gold falls 9.4% in nine days (`gold-crash-nov`) | RISING | fading | 3 | active |
-| Tata Steel-APL Apollo deal (`tata-steel-apl-apollo`) | RISING | rising | 3 | active |
-| Flipkart CEO Kalyan Krishnamurthy exits; Walmart, kickback probe, IPO to 2028 (`flipkart-ceo-exit`) | FLAT | new | 2 | active |
-| $1 bn cap: Indians overpay for US-index ETFs (The Ken) (`us-etf-premium-cap`) | COLD | new | 2 | active |
-| SC closes unclaimed-money PIL; Rs 86,917 crore in RBI's DEA Fund (`unclaimed-assets-sc`) | - | new | 1 | active |
+| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | steady | 43 | active |
+| India's 'sovereign' AI rented from Nvidia GPU clouds; E2E -36% from Oct high (via The Ken) (`india-sovereign-ai-nvidia`) | COLD | fading | 15 | active |
+| Ola Electric closes its own stores for dealers; Q2 revenue -39% to Rs 421 cr (via The Morning Context) (`ola-electric-dealers`) | FLAT | steady | 14 | active |
+| Yes Bank AT1 Rs 8,415 cr: SC restored the bonds; Yes Bank and RBI seek review (`yes-bank-at1`) | COLD | rising | 12 | active |
+| SpiceJet: Rs 5,500 cr raise vs Rs 1,522 cr mcap; shares +30% in a week amid cancellations (`spicejet-fundraise`) | FLAT | fading | 11 | active |
+| ESDS: 2026's top IPO tripled on a $1.25 bn GPU deal it pays for (via The Morning Context) (`esds-sharon-ai`) | COLD | fading | 11 | active |
+| CAG draft audit: BIS hallmark checks missed (`bis-hallmark-cag`) | COLD | fading | 10 | active |
+| 70% still in regular MF plans after direct default (`regular-plan-70pc`) | COLD | fading | 10 | active |
+| Record ₹1.53 lakh crore margin trading book; SEBI weighs a cap (`mtf-record-leverage`) | COLD | fading | 9 | active |
+| IndusInd fires ex-CEO Kathpalia, claws back pay from 2020 (`indusind-kathpalia-clawback`) | FLAT | rising | 8 | active |
+| EPFO monthly PF payouts (SWP), 10% minimum balance, 2-month wait (`epfo-swp-pf-pension`) | HOT | steady | 8 | active |
+| SEBI asks intermediaries to stop publishing IPO GMP (advisory, 23 Nov) (`sebi-gmp-advisory`) | FLAT | steady | 6 | active |
+| NSEL pays 5,682 investors ₹1,950 crore, 42.34% of claims, 13 years on (`nsel-settlement`) | COLD | fading | 6 | active |
+| Tata Sons board takes up listing on 30 Nov; RBI letter 16 Nov says list (`tata-sons-board-nov30`) | HOT | rising | 5 | active |
+| Rs 20,000 cr crypto forex chase; ED searched CoinDCX, Delta; no user protection (via The Ken) (`ken-crypto-20000cr`) | COLD | steady | 5 | active |
+| PhonePe restarts IPO at $12-15 bn (`phonepe-ipo-revival`) | FLAT | steady | 4 | active |
+| Gold falls 9.4% in nine days (`gold-crash-nov`) | HOT | rising | 4 | active |
+| Tata Steel-APL Apollo deal (`tata-steel-apl-apollo`) | FLAT | fading | 4 | active |
+| Flipkart CEO Kalyan Krishnamurthy exits; Walmart, kickback probe, IPO to 2028 (`flipkart-ceo-exit`) | FLAT | rising | 3 | active |
+| $1 bn cap: Indians overpay for US-index ETFs (The Ken) (`us-etf-premium-cap`) | COLD | rising | 3 | active |
+| SC closes unclaimed-money PIL; Rs 86,917 crore in RBI's DEA Fund (`unclaimed-assets-sc`) | COLD | new | 2 | active |
+| Groww Rs 12.7 lakh shown as Rs 84,508; commission orders Rs 11.85 lakh refund, Groww appeals (`groww-84508-refund`) | - | new | 1 | active |
+| Anthropic back above $83 IPO price; 1 lakh Groww users; 15 Dec unlock (`anthropic-back-above-ipo`) | - | new | 1 | active |
 
 ## Also on the wire
-- Tracker: gold HOT and rising, but saturated. SpiceJet fundraise RISING and Tata Steel-APL Apollo RISING, neither strong enough for a slot. EPFO SWP and BIS hallmarking are HOT on YouTube only. Flipkart's CEO exit FLAT (8 of 100 news items today; The Morning Context ran 'The unravelling of Flipkart's Kalyan Krishnamurthy' on 26 Nov). Retired today: Mahanadi Coalfields IPO, silver crash, Ketan Parekh.
-- Also seen: FIIs bought for an 18th straight session (Rs 5,843 crore on 26 Nov; AIR News), and November is their first month above Rs 1 lakh crore (Rs 1,12,095 crore by 19 Nov; IndiaIPO), yet they are still net sellers of about Rs 1.8 lakh crore for 2026, and their share of NSE stocks is at a 21-year low of 14.7%. The 'world red, India green' angle is well covered (@facttechz 2.4M, @genzfinancer 1.3M, @spicyndtangy 1M). Q2 GDP is due Mon 30 Nov (SBI nowcast 7.8%, Finance Ministry 7.35%).
-- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. SEBI's order feed was unreachable (502) and Moneylife refused the fetch (403), so their figures are not used.
+- Tracker: gold is HOT and rising, but saturated: 24K at Rs 1,28,400 on Friday's bounce, with a viral 'Rs 80,000' expert video at 699K in 24 h. The Tata Sons board meets tomorrow (Mon 30 Nov) and is HOT on YouTube (best 4,194/hr), but the news is thin (1 item today). FLAT: IndusInd clawback, Flipkart CEO exit, SEBI's GMP advisory, Tata Steel-APL Apollo. EPFO SWP is HOT on YouTube only. Most of the rest has gone cold.
+- Also seen: SEBI is working on a separate exchange for pre-IPO shares of companies preparing to list, with a consultation paper 'soon'. It wouldn't cover the wider unlisted market (Tuhin Kanta Pandey at CNBC Awaaz's Market Mahakumbh; ET, 28 Nov). It's new today (7 of 7 news items) but has no viewer stake until the paper is out, so it's one to watch: it pairs with last week's GMP advisory. The Sensex fell 989 points (1.17%) to 83,339 on Friday, ending a four-week rally, as Brent rose to about $97 and the rupee fell 62 paise to 93 (India Today; PTI). It's HOT on YouTube (734K in 24 h for 'Market crash ka asli sach'), but it's a one-day fall, saturated, with no clear stake. Q2 GDP is due Mon 30 Nov, and the RBI policy comes this week.
+- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. Moneycontrol, Mint, NDTV Profit and Reuters refuse this machine's fetcher; their articles were read through their syndicated MSN copies.
 
 ## Where we stand
 
-794 followers (-1 this week)  
-Last reel (Space and semiconductor sectors for long-term investors: Centum, MTAR (space); CG Power, Kaynes (semis); read the chart setup before entry): 374 plays so far, 64% swiped away in the first 3 s  
+793 followers (-2 this week)  
+Last reel (Space and semiconductor sectors for long-term investors: Centum, MTAR (space); CG Power, Kaynes (semis); read the chart setup before entry): 378 plays so far, 65% swiped away in the first 3 s  
 What every reel is testing:  
 - A line worth sending: shares per 1,000 plays 4.6 now, target 8 (4 of 4 reels in)
 - Split-screen opener: plays per reel 582 now, target 2000 (0 of 4 reels in)
