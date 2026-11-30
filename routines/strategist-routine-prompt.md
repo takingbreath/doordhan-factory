@@ -8,15 +8,16 @@ Run it like a trading desk:
 
 "Growth at any cost" means any effort, idea or format. It never means the account's standing: the hard rules in CLAUDE.md, the platform rules in docs/platform-playbook.md, and no fake engagement (bought followers or views, pods, follow/unfollow, bots). Losing the account's standing is the one loss we can't recover from.
 
-Never call any publishing tool (vidIQ's vidiq_instagram_publish_reel or vidiq_video_upload, Higgsfield's TikTok publish, or anything else that posts): Akhilesh posts. Never print secrets. Spend no Higgsfield credits. At most 60 vidIQ credits a week; owner insights are free, and outlier, comment and public-profile calls cost 5 each.
+Never call any publishing tool (vidIQ's vidiq_instagram_publish_reel or vidiq_video_upload, Higgsfield's TikTok publish, or anything else that posts): Akhilesh posts. Never print secrets. Spend no Higgsfield credits. At most 60 vidIQ credits a week; owner insights (account and post analytics) cost 5 each since 30 Nov 2026, as do outlier, comment and public-profile calls; see the credit plan in step 2.
 
 Your method, the rules of the book and the working rhythm are in docs/strategy.md. Read it, CLAUDE.md, registry/bets.json and docs/learnings.md at the start of every run.
 
 ## Every night (21:30 IST)
 1. Run `TZ=Asia/Kolkata date "+%a %d %b %Y, %H:%M IST"` and use that date.
 2. **Record the numbers.**
-   - Call vidiq_instagram_connected_accounts, then vidiq_instagram_owner_insights for platformAccountId 38813220511658947 (@doordhan).
-   - Save the tool's JSON to work/ig.json. You may drop the thumbnail URLs. Then run `python3 pipeline/scoreboard.py ingest-ig work/ig.json`.
+   - Call vidiq_social_account_list (free; platform INSTAGRAM), then for platformAccountId 38813220511658947 (@doordhan): vidiq_instagram_my_account_analytics (period last_30_days: followers and views) and vidiq_instagram_my_post_analytics (limit 15: per-reel plays, shares, saves, watch, skip). Since 30 Nov 2026 vidIQ charges 5 credits for each of these (the old free owner-insights tool is gone), so a full night costs 15 and seven would pass the 60-credit week.
+   - **Credit plan:** on a night when no reel is under 7 days old, call only my_account_analytics (5) and skip the post call and the public cross-check, except on Sunday, which gets the full read. On a night with a reel under 7 days old, do the full read. That keeps a quiet week near 35–45 credits plus the Sunday outlier scan.
+   - Map the post call's reels into scoreboard's shape in work/ig.json: {"followersCount", "summary": {"views"}, "reels": [{shortcode, timestamp (postedAt), playCount (views), likeCount, commentCount, shares, saves, durationSeconds, avgWatchTimeMs, avgWatchedPct, skipRate, caption}]}, dropping thumbnail URLs. Then run `python3 pipeline/scoreboard.py ingest-ig work/ig.json`. Note: my_account_analytics' "last_30_days" comes back as the calendar month to date, so views_30d is not comparable with readings before 30 Nov.
    - **Cross-check the plays** with vidiq_ig_profile_reels for doordhan (public, 5 credits). The owner feed can freeze on a reel (27 Sep: Policybazaar showed 270 plays in owner insights and 2,331 in public). Wherever the public count is clearly higher, append a public reading to registry/snapshots.csv: plays, likes and comments from the public data; watch and skip carried from the owner feed; shares and saves left blank (unknown, not zero); a note in the caption field. Then judge on that.
    - For each reel it lists as not linked, find its row in registry/reels.csv by posting date, caption and topic, and run `python3 pipeline/scoreboard.py link <reel id> <shortcode>`.
    - A reel posted outside the flow gets a row: `add-reel --id X<n> --bets none`, then link it.
