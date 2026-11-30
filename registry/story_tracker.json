@@ -4271,6 +4271,18 @@
      "yt_best_vph": 1172,
      "yt_top": "Can these 5 Midcap Stocks Become Large Caps? (56,277 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 9,
+     "yt_week_views": 90622,
+     "yt_best_vph": 849,
+     "yt_top": "Can these 5 Midcap Stocks Become Large Caps? (61,101 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -9501,7 +9513,7 @@
    "first_seen": "2026-11-15",
    "lane": "deep",
    "window_until": "2026-11-29",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 15 Nov, 7/10, The Ken 14 Nov"
    ],
@@ -9665,8 +9677,24 @@
      "yt_best_vph": 1315,
      "yt_top": "Sarvam BETRAYED India's AI Dream?? | upGrad (63,132 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 13,
+     "yt_week_views": 81574,
+     "yt_best_vph": 944,
+     "yt_top": "Sarvam BETRAYED India's AI Dream?? | upGrad (68,002 views in 72h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-11-30",
+    "reason": "past its window"
+   }
   },
   {
    "id": "mahanadi-coalfields-ipo",
@@ -9833,7 +9861,7 @@
    "first_seen": "2026-11-16",
    "lane": "deep",
    "window_until": "2026-11-29",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 16 Nov, 8/10, The Morning Context 13 Nov"
    ],
@@ -9985,8 +10013,24 @@
      "yt_best_vph": 1672,
      "yt_top": "Special Report || ஆசை ஆசையாய் OLA EV பைக் வாங்கிய பெண்ணுக்கு நடு ரோட்ட (120,393 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "FLAT",
+     "news_1d": 0,
+     "news_7d": 33,
+     "momentum_pct": 0,
+     "yt_week_videos": 11,
+     "yt_week_views": 162919,
+     "yt_best_vph": 1321,
+     "yt_top": "Special Report || ஆசை ஆசையாய் OLA EV பைக் வாங்கிய பெண்ணுக்கு நடு ரோட்ட (126,778 views in 96h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-11-30",
+    "reason": "past its window"
+   }
   },
   {
    "id": "nvidia-q3-board-no-huang",
@@ -10195,6 +10239,18 @@
      "yt_best_vph": 435,
      "yt_top": "Yes Bank Share Latest News | Yes Bank का जाल? | SBI, SMBC, AT1 Bonds | (10,435 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 1,
+     "momentum_pct": 0,
+     "yt_week_videos": 16,
+     "yt_week_views": 61177,
+     "yt_best_vph": 266,
+     "yt_top": "Yes Bank Share Latest News | Yes Bank का जाल? | SBI, SMBC, AT1 Bonds | (12,745 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -10330,6 +10386,18 @@
      "yt_week_views": 175193,
      "yt_best_vph": 2438,
      "yt_top": "విమానం ఆలస్యం.. తండ్రి చివరి చూపు కోసం కొడుకు పడ్డ ఆవేదన..#shorts #spi (58,514 views in 24h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "FLAT",
+     "news_1d": 4,
+     "news_7d": 45,
+     "momentum_pct": 9,
+     "yt_week_videos": 18,
+     "yt_week_views": 144939,
+     "yt_best_vph": 805,
+     "yt_top": "SpiceJet ki wajah se apne pita ko akhiri baar nahi dekh paya #shorts (57,940 views in 72h)",
      "google_trending": []
     }
    ]
@@ -10467,6 +10535,18 @@
      "yt_best_vph": 52,
      "yt_top": "ESDS Software Solutions, Was the hype worth it ? (1,252 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 2,
+     "momentum_pct": 0,
+     "yt_week_videos": 16,
+     "yt_week_views": 27229,
+     "yt_best_vph": 443,
+     "yt_top": "ASM LIST UPDATE TODAY,CUPID, MTAR TECH,STERLITE TECH, ESDS SOFTWARE,RM (10,623 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -10477,7 +10557,7 @@
    "first_seen": "2026-11-20",
    "lane": "hot",
    "window_until": "2026-12-04",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "CAG draft: 2,194 of 5,020 AHC audits missed; 5,444 of 28,865 jewellers inspected 2024-25",
     "2026-11-23: deep lane via Moneylife 22 Nov; 81% uninspected 2024-25"
@@ -10595,8 +10675,24 @@
      "yt_best_vph": 18366,
      "yt_top": "Fake Gold Hallmark Scam ? @NitishRajput (1,763,128 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 3,
+     "momentum_pct": 0,
+     "yt_week_videos": 17,
+     "yt_week_views": 3078848,
+     "yt_best_vph": 15157,
+     "yt_top": "Fake Gold Hallmark Scam ? @NitishRajput (1,818,862 views in 120h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-11-30",
+    "reason": "COLD on 2 checks running"
+   }
   },
   {
    "id": "regular-plan-70pc",
@@ -10720,6 +10816,18 @@
      "yt_week_views": 48085,
      "yt_best_vph": 1215,
      "yt_top": "Start SIP Yourself : Avoid This BIG Mistake! ₹40 लाख का Loss बचाएं! |  (29,163 views in 24h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 9,
+     "yt_week_views": 81059,
+     "yt_best_vph": 1762,
+     "yt_top": "Sharad Kohli On SIP | SIP Investment | How to Start SIP | Best SIP Str (42,296 views in 24h)",
      "google_trending": []
     }
    ]
@@ -10921,6 +11029,18 @@
      "yt_best_vph": 5,
      "yt_top": "Angel One Margin Trading Facility Explained – Charges and Risks (131 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "FLAT",
+     "news_1d": 0,
+     "news_7d": 10,
+     "momentum_pct": 0,
+     "yt_week_videos": 6,
+     "yt_week_views": 665,
+     "yt_best_vph": 4,
+     "yt_top": "Top 5 Best Demat Accounts in India 2026: Best Margin Trading, MTF & We (286 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -11027,7 +11147,7 @@
    "first_seen": "2026-11-22",
    "lane": "hot",
    "window_until": "2026-11-29",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "desk 22 Nov"
    ],
@@ -11119,8 +11239,24 @@
      "yt_best_vph": 85,
      "yt_top": "नई UPI बैंक 🔥🔥 Zero Balance Account Opening without video kyc | Withou (8,155 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "FLAT",
+     "news_1d": 4,
+     "news_7d": 28,
+     "momentum_pct": 14,
+     "yt_week_videos": 14,
+     "yt_week_views": 21792,
+     "yt_best_vph": 69,
+     "yt_top": "नई UPI बैंक 🔥🔥 Zero Balance Account Opening without video kyc | Withou (8,325 views in 120h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-11-30",
+    "reason": "past its window"
+   }
   },
   {
    "id": "epfo-swp-pf-pension",
@@ -11129,7 +11265,7 @@
    "first_seen": "2026-11-22",
    "lane": "hot",
    "window_until": "2026-11-29",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "desk 22 Nov"
    ],
@@ -11221,8 +11357,24 @@
      "yt_best_vph": 3100,
      "yt_top": "3 Big Changes in EPFO - EPFO New Rules 2026 | Good News For Employees  (148,789 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 4,
+     "momentum_pct": 0,
+     "yt_week_videos": 12,
+     "yt_week_views": 401955,
+     "yt_best_vph": 2663,
+     "yt_top": "3 Big Changes in EPFO - EPFO New Rules 2026 | Good News For Employees  (191,734 views in 72h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-11-30",
+    "reason": "past its window"
+   }
   },
   {
    "id": "sebi-gmp-advisory",
@@ -11298,6 +11450,18 @@
      "yt_week_views": 294957,
      "yt_best_vph": 1739,
      "yt_top": "No More IPO GMP? SEBI’s Big Crackdown Explained! (166,933 views in 96h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "FLAT",
+     "news_1d": 6,
+     "news_7d": 46,
+     "momentum_pct": 13,
+     "yt_week_videos": 6,
+     "yt_week_views": 265235,
+     "yt_best_vph": 1443,
+     "yt_top": "No More IPO GMP? SEBI’s Big Crackdown Explained! (173,139 views in 120h)",
      "google_trending": []
     }
    ]
@@ -11377,6 +11541,18 @@
      "yt_best_vph": 81,
      "yt_top": "NSEL Case मधील गुंतवणूकदारांना 1950 कोटी त्यांचे पैसे मिळणार परत,राज्य (9,744 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 8,
+     "momentum_pct": 0,
+     "yt_week_videos": 19,
+     "yt_week_views": 38950,
+     "yt_best_vph": 68,
+     "yt_top": "NSEL Case मधील गुंतवणूकदारांना 1950 कोटी त्यांचे पैसे मिळणार परत,राज्य (9,759 views in 144h)",
+     "google_trending": []
     }
    ]
   },
@@ -11391,7 +11567,8 @@
    "notes": [
     "sent 25 Nov, 8/10 (pick); new turn on retired tata-sons-listing",
     "2026-11-27: 27 Nov: Trusts moved Bombay HC; hearing Fri 3 pm",
-    "2026-11-28: 28 Nov: HC refused relief; board 30 Nov goes ahead; RBI deadline 12 Dec; next hearing 18 Jan"
+    "2026-11-28: 28 Nov: HC refused relief; board 30 Nov goes ahead; RBI deadline 12 Dec; next hearing 18 Jan",
+    "2026-11-30: board meets today; HC refused stay 27 Nov"
    ],
    "readings": [
     {
@@ -11447,6 +11624,19 @@
      "yt_best_vph": 4194,
      "yt_top": "Tata Motors Stock Crash: From ₹1,179 to ₹262 – What Went Wrong? (100,650 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "FLAT",
+     "news_1d": 4,
+     "news_7d": 32,
+     "momentum_pct": 12,
+     "yt_week_videos": 16,
+     "yt_week_views": 78117,
+     "yt_best_vph": 710,
+     "yt_top": "Noel Tata Writes Letter| Tata Sons Board Meet| IPO की उम्मीद में टाटा  (51,110 views in 72h)",
+     "google_trending": [],
+     "desk_score": 8.0
     }
    ]
   },
@@ -11571,6 +11761,18 @@
      "yt_best_vph": 2852,
      "yt_top": "BILLIONS IN CRYPTO DEAL? 'Sen. Schiff GRILLS Blanche Over Trump's Tax  (68,436 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 6,
+     "yt_week_views": 274513,
+     "yt_best_vph": 2601,
+     "yt_top": "BILLIONS IN CRYPTO DEAL? 'Sen. Schiff GRILLS Blanche Over Trump's Tax  (124,870 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -11625,6 +11827,18 @@
      "yt_best_vph": 372,
      "yt_top": "IPO Market Revival| 29 IPOs to Raise ₹42,000 Cr| PhonePe| Zepto|Razorp (44,650 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 17,
+     "momentum_pct": 0,
+     "yt_week_videos": 15,
+     "yt_week_views": 188356,
+     "yt_best_vph": 5619,
+     "yt_top": "The real reason Flipkart 'Fired' its CEO! (134,851 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -11638,7 +11852,8 @@
    "status": "active",
    "notes": [
     "Delhi 24K 1,36,200 to 1,23,420",
-    "2026-11-28: 28 Nov: Friday bounce to Rs 1,28,400; viral Rs 75,000 claim"
+    "2026-11-28: 28 Nov: Friday bounce to Rs 1,28,400; viral Rs 75,000 claim",
+    "2026-11-30: Rs 1,27,850; tariff value cut 7.7%"
    ],
    "readings": [
     {
@@ -11681,6 +11896,19 @@
      "yt_best_vph": 29137,
      "yt_top": "Gold Price Today : 80 हजार से नीचे आएगा सोने का दाम, गिरावट पर Expert  (699,285 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "HOT",
+     "news_1d": 31,
+     "news_7d": 81,
+     "momentum_pct": 38,
+     "yt_week_videos": 11,
+     "yt_week_views": 2708546,
+     "yt_best_vph": 16843,
+     "yt_top": "Don’t Buy Gold Without Watching This! (808,449 views in 48h)",
+     "google_trending": [],
+     "desk_score": 6.0
     }
    ]
   },
@@ -11735,6 +11963,18 @@
      "yt_best_vph": 1169,
      "yt_top": "Tata Steel-APL Apollo Mega Deal: किसे होगा सबसे ज्यादा फायदा? शेयरहोल् (84,174 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "FLAT",
+     "news_1d": 16,
+     "news_7d": 100,
+     "momentum_pct": 16,
+     "yt_week_videos": 16,
+     "yt_week_views": 340620,
+     "yt_best_vph": 917,
+     "yt_top": "Tata Steel-APL Apollo Mega Deal: किसे होगा सबसे ज्यादा फायदा? शेयरहोल् (88,006 views in 96h)",
+     "google_trending": []
     }
    ]
   },
@@ -11747,7 +11987,8 @@
    "window_until": "2026-12-10",
    "status": "active",
    "notes": [
-    "desk 27 Nov, 9/10 pick"
+    "desk 27 Nov, 9/10 pick",
+    "2026-11-30: deep lane via Morning Context; last day 4 Dec"
    ],
    "readings": [
     {
@@ -11777,6 +12018,19 @@
      "yt_best_vph": 2204,
      "yt_top": "Why Did Flipkart's CEO Resign? 🚨 #Flipkart #sanjaykathuria #QuickComme (158,653 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "HOT",
+     "news_1d": 3,
+     "news_7d": 100,
+     "momentum_pct": 3,
+     "yt_week_videos": 20,
+     "yt_week_views": 401726,
+     "yt_best_vph": 5619,
+     "yt_top": "The real reason Flipkart 'Fired' its CEO! (134,851 views in 24h)",
+     "google_trending": [],
+     "desk_score": 8.0
     }
    ]
   },
@@ -11819,6 +12073,18 @@
      "yt_best_vph": 959,
      "yt_top": "5 ETFs I'm BUYING Before 2027 (92,026 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-11-30",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
     }
    ]
   },
@@ -11850,6 +12116,18 @@
      "yt_top": "Forgotten Bank Account? Recover Your Money Through UDGAM! (21,265 views in 24h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-11-30",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 8,
+     "momentum_pct": 0,
+     "yt_week_videos": 16,
+     "yt_week_views": 27186,
+     "yt_best_vph": 317,
+     "yt_top": "YOUR MONEYIS WAITING! - CHECK NOW (22,814 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -11868,6 +12146,18 @@
     {
      "date": "2026-11-29",
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-11-30",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
     }
    ]
   },
@@ -11886,6 +12176,18 @@
     {
      "date": "2026-11-29",
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-11-30",
+     "label": "FLAT",
+     "news_1d": 1,
+     "news_7d": 22,
+     "momentum_pct": 5,
+     "yt_week_videos": 14,
+     "yt_week_views": 1897999,
+     "yt_best_vph": 5163,
+     "yt_top": "Anthropic’s IPO Is Already Underwater — What Now? (495,613 views in 96h)",
+     "google_trending": []
     }
    ]
   }
