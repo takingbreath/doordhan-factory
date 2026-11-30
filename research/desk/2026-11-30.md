@@ -45,7 +45,7 @@ _Coverage is boardroom-and-court for business-news viewers. Missing: what it mea
 - Context only (March 2024): a 5% float would be about a Rs 55,000 crore IPO on about Rs 11 lakh crore value, India's largest. Old estimate: don't use as a headline number. — [ICICI Direct, 18 Mar 2024 (context)](https://icicidirect.com/research/equity/finace/tata-sons-ipo-will-the-ipo-take-place)
 
 ### Watch out
-- The RBI deadline differs: 10 Dec (Business Today) or 12 Dec (Harish Salve in court, per ETV Bharat). Say 'is mahine ke beech' or give both until the board's own statement settles it.
+- The RBI deadline differs: 10 Dec (Business Today) or 12 Dec (Harish Salve in court, per ETV Bharat). Say 'by mid-December' or give both until the board's own statement settles it.
 - The outcome isn't out yet. Check the board's statement this evening before posting; a reel that guesses the decision would be wrong by night.
 - No IPO size is current. The Rs 55,000 crore figure is a 2024 estimate; if used, say it was an estimate.
 - No politicians. Real photos of Chandrasekaran or Noel Tata are fine (business people); no words put in their mouths.
