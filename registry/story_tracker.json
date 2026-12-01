@@ -4283,6 +4283,18 @@
      "yt_best_vph": 849,
      "yt_top": "Can these 5 Midcap Stocks Become Large Caps? (61,101 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 6,
+     "yt_week_views": 86900,
+     "yt_best_vph": 679,
+     "yt_top": "Can these 5 Midcap Stocks Become Large Caps? (65,143 views in 96h)",
+     "google_trending": []
     }
    ]
   },
@@ -10251,6 +10263,18 @@
      "yt_best_vph": 266,
      "yt_top": "Yes Bank Share Latest News | Yes Bank का जाल? | SBI, SMBC, AT1 Bonds | (12,745 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 1,
+     "momentum_pct": 0,
+     "yt_week_videos": 18,
+     "yt_week_views": 60261,
+     "yt_best_vph": 404,
+     "yt_top": "Yes Bank share news 🔥| Yes Bank share news today 😱| Yes Bank share lat (9,704 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -10399,6 +10423,18 @@
      "yt_best_vph": 805,
      "yt_top": "SpiceJet ki wajah se apne pita ko akhiri baar nahi dekh paya #shorts (57,940 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "FLAT",
+     "news_1d": 19,
+     "news_7d": 74,
+     "momentum_pct": 26,
+     "yt_week_videos": 16,
+     "yt_week_views": 143177,
+     "yt_best_vph": 1059,
+     "yt_top": "విమానం ఆలస్యం.. తండ్రి చివరి చూపు కోసం కొడుకు పడ్డ ఆవేదన..#shorts #spi (76,270 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -10546,6 +10582,18 @@
      "yt_week_views": 27229,
      "yt_best_vph": 443,
      "yt_top": "ASM LIST UPDATE TODAY,CUPID, MTAR TECH,STERLITE TECH, ESDS SOFTWARE,RM (10,623 views in 24h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 2,
+     "momentum_pct": 0,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
      "google_trending": []
     }
    ]
@@ -10829,6 +10877,18 @@
      "yt_best_vph": 1762,
      "yt_top": "Sharad Kohli On SIP | SIP Investment | How to Start SIP | Best SIP Str (42,296 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 15,
+     "yt_week_views": 338718,
+     "yt_best_vph": 3035,
+     "yt_top": "Why Your 2027 Portfolio Will Fail And (How to Fix it?) Invest in Gold, (72,832 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -11040,6 +11100,18 @@
      "yt_week_views": 665,
      "yt_best_vph": 4,
      "yt_top": "Top 5 Best Demat Accounts in India 2026: Best Margin Trading, MTF & We (286 views in 72h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "FLAT",
+     "news_1d": 2,
+     "news_7d": 10,
+     "momentum_pct": 20,
+     "yt_week_videos": 7,
+     "yt_week_views": 1004,
+     "yt_best_vph": 6,
+     "yt_top": "Top 5 Best Demat Accounts in India 2026: Best Margin Trading, MTF & We (556 views in 96h)",
      "google_trending": []
     }
    ]
@@ -11383,7 +11455,7 @@
    "first_seen": "2026-11-24",
    "lane": "hot",
    "window_until": "2026-11-30",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 24 Nov, 9/10 (pick); Mahanadi GMP ₹3.65→₹0.45, retail 46%"
    ],
@@ -11463,8 +11535,24 @@
      "yt_best_vph": 1443,
      "yt_top": "No More IPO GMP? SEBI’s Big Crackdown Explained! (173,139 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "FLAT",
+     "news_1d": 11,
+     "news_7d": 39,
+     "momentum_pct": 28,
+     "yt_week_videos": 4,
+     "yt_week_views": 248750,
+     "yt_best_vph": 1220,
+     "yt_top": "No More IPO GMP? SEBI’s Big Crackdown Explained! (175,625 views in 144h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-01",
+    "reason": "past its window"
+   }
   },
   {
    "id": "nsel-settlement",
@@ -11553,6 +11641,18 @@
      "yt_best_vph": 68,
      "yt_top": "NSEL Case मधील गुंतवणूकदारांना 1950 कोटी त्यांचे पैसे मिळणार परत,राज्य (9,759 views in 144h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 4,
+     "momentum_pct": 0,
+     "yt_week_videos": 5,
+     "yt_week_views": 20825,
+     "yt_best_vph": 428,
+     "yt_top": "Weekly Tidbits: 28th Nov | US Tariffs, Copper Prices, RBI Gold & Adani (20,547 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -11563,7 +11663,7 @@
    "first_seen": "2026-11-25",
    "lane": "hot",
    "window_until": "2026-11-30",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 25 Nov, 8/10 (pick); new turn on retired tata-sons-listing",
     "2026-11-27: 27 Nov: Trusts moved Bombay HC; hearing Fri 3 pm",
@@ -11637,8 +11737,24 @@
      "yt_top": "Noel Tata Writes Letter| Tata Sons Board Meet| IPO की उम्मीद में टाटा  (51,110 views in 72h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-01",
+     "label": "RISING",
+     "news_1d": 11,
+     "news_7d": 20,
+     "momentum_pct": 55,
+     "yt_week_videos": 3,
+     "yt_week_views": 1399,
+     "yt_best_vph": 26,
+     "yt_top": "Tata vs Tata: Who Will Control Tata Sons? ₹20 Lakh Crore IPO Battle Ex (1,230 views in 48h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-01",
+    "reason": "past its window"
+   }
   },
   {
    "id": "ketan-parekh-prosecution",
@@ -11773,6 +11889,18 @@
      "yt_best_vph": 2601,
      "yt_top": "BILLIONS IN CRYPTO DEAL? 'Sen. Schiff GRILLS Blanche Over Trump's Tax  (124,870 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 13,
+     "yt_week_views": 362970,
+     "yt_best_vph": 4385,
+     "yt_top": "क्या राहुल के साथ हुए नायडू! | क्या होगा परिसीमन बिल का! | Delimitatio (105,244 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -11838,6 +11966,18 @@
      "yt_week_views": 188356,
      "yt_best_vph": 5619,
      "yt_top": "The real reason Flipkart 'Fired' its CEO! (134,851 views in 24h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "HOT",
+     "news_1d": 1,
+     "news_7d": 12,
+     "momentum_pct": 8,
+     "yt_week_videos": 11,
+     "yt_week_views": 159551,
+     "yt_best_vph": 3217,
+     "yt_top": "The real reason Flipkart 'Fired' its CEO! (154,399 views in 48h)",
      "google_trending": []
     }
    ]
@@ -11909,6 +12049,18 @@
      "yt_top": "Don’t Buy Gold Without Watching This! (808,449 views in 48h)",
      "google_trending": [],
      "desk_score": 6.0
+    },
+    {
+     "date": "2026-12-01",
+     "label": "FLAT",
+     "news_1d": 29,
+     "news_7d": 100,
+     "momentum_pct": 29,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
     }
    ]
   },
@@ -11975,6 +12127,18 @@
      "yt_best_vph": 917,
      "yt_top": "Tata Steel-APL Apollo Mega Deal: किसे होगा सबसे ज्यादा फायदा? शेयरहोल् (88,006 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "RISING",
+     "news_1d": 39,
+     "news_7d": 100,
+     "momentum_pct": 39,
+     "yt_week_videos": 11,
+     "yt_week_views": 211681,
+     "yt_best_vph": 1535,
+     "yt_top": "NSE, Tata Steel, APL Apollo, TMPV, JWL, Maruti, Lenskart, PhysicsWalla (73,680 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -12031,6 +12195,18 @@
      "yt_top": "The real reason Flipkart 'Fired' its CEO! (134,851 views in 24h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-01",
+     "label": "HOT",
+     "news_1d": 4,
+     "news_7d": 100,
+     "momentum_pct": 4,
+     "yt_week_videos": 18,
+     "yt_week_views": 408414,
+     "yt_best_vph": 3217,
+     "yt_top": "The real reason Flipkart 'Fired' its CEO! (154,399 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -12085,6 +12261,18 @@
      "yt_best_vph": 0,
      "yt_top": "",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 13,
+     "yt_week_views": 325513,
+     "yt_best_vph": 3417,
+     "yt_top": "I Bought These 3 Stocks Now! (82,000 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -12128,6 +12316,18 @@
      "yt_best_vph": 317,
      "yt_top": "YOUR MONEYIS WAITING! - CHECK NOW (22,814 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 8,
+     "momentum_pct": 0,
+     "yt_week_videos": 5,
+     "yt_week_views": 58875,
+     "yt_best_vph": 763,
+     "yt_top": "Forgotten Bank Account? Recover Your Money Through UDGAM! (54,957 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -12138,7 +12338,7 @@
    "first_seen": "2026-11-29",
    "lane": "hot",
    "window_until": "2026-12-04",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 29 Nov, 8/10 (pick)"
    ],
@@ -12158,8 +12358,24 @@
      "yt_best_vph": 0,
      "yt_top": "",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 5,
+     "yt_week_views": 45724,
+     "yt_best_vph": 499,
+     "yt_top": "Gold இது நேரமா?, Groww share charges, ITC share, ABB share, Netweb sha (23,942 views in 48h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-01",
+    "reason": "COLD on 2 checks running"
+   }
   },
   {
    "id": "anthropic-back-above-ipo",
@@ -12170,7 +12386,8 @@
    "window_until": "2026-12-15",
    "status": "active",
    "notes": [
-    "sent 29 Nov, 8/10; E15 follow-up"
+    "sent 29 Nov, 8/10; E15 follow-up",
+    "2026-12-01: record close $106.45 on 30 Nov; MSCI inclusion; pretraining delay"
    ],
    "readings": [
     {
@@ -12188,6 +12405,57 @@
      "yt_best_vph": 5163,
      "yt_top": "Anthropic’s IPO Is Already Underwater — What Now? (495,613 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-01",
+     "label": "FLAT",
+     "news_1d": 1,
+     "news_7d": 11,
+     "momentum_pct": 9,
+     "yt_week_videos": 16,
+     "yt_week_views": 128755,
+     "yt_best_vph": 424,
+     "yt_top": "Anthropic Stock Analysis In 6 Minutes (ANT Stock) (10,180 views in 24h)",
+     "google_trending": [],
+     "desk_score": 7.0
+    }
+   ]
+  },
+  {
+   "id": "tata-sons-listing-cleared",
+   "title": "Tata Sons board clears listing plan with casting vote; Noel Tata dissents; RBI roadmap due 11 Dec",
+   "query": "Tata Sons IPO|टाटा संस आईपीओ",
+   "first_seen": "2026-12-01",
+   "lane": "hot",
+   "window_until": "2026-12-11",
+   "status": "active",
+   "notes": [
+    "new turn on tata-sons-board-nov30: board cleared listing 30 Nov",
+    "2026-12-01: sent 1 Dec, pick"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-01",
+     "desk_score": 8.0
+    }
+   ]
+  },
+  {
+   "id": "integris-medtech-ipo",
+   "title": "Integris Medtech IPO (India's #2 stent maker) opens 4 Dec; The Ken on its distributor books",
+   "query": "Integris Medtech IPO",
+   "first_seen": "2026-12-01",
+   "lane": "deep",
+   "window_until": "2026-12-11",
+   "status": "active",
+   "notes": [
+    "deep lane via The Ken 30 Nov",
+    "2026-12-01: deep lane"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-01",
+     "desk_score": 5.0
     }
    ]
   }
