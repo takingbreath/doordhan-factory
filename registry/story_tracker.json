@@ -4295,6 +4295,18 @@
      "yt_best_vph": 679,
      "yt_top": "Can these 5 Midcap Stocks Become Large Caps? (65,143 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 9,
+     "yt_week_views": 105545,
+     "yt_best_vph": 589,
+     "yt_top": "India GDP Growth at 7.9%: Market Impact, Gold & Silver Outlook, Groww, (14,138 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -10275,6 +10287,18 @@
      "yt_best_vph": 404,
      "yt_top": "Yes Bank share news 🔥| Yes Bank share news today 😱| Yes Bank share lat (9,704 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 19,
+     "yt_week_views": 63217,
+     "yt_best_vph": 221,
+     "yt_top": "Yes Bank share news 🔥| Yes Bank share news today 😱| Yes Bank share lat (10,606 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -10435,6 +10459,18 @@
      "yt_best_vph": 1059,
      "yt_top": "విమానం ఆలస్యం.. తండ్రి చివరి చూపు కోసం కొడుకు పడ్డ ఆవేదన..#shorts #spi (76,270 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "COLD",
+     "news_1d": 42,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 6,
+     "yt_week_views": 34677,
+     "yt_best_vph": 294,
+     "yt_top": "SpiceJet is Running Out of Time | In 6 Minutes (28,237 views in 96h)",
+     "google_trending": []
     }
    ]
   },
@@ -10594,6 +10630,18 @@
      "yt_week_views": 0,
      "yt_best_vph": 0,
      "yt_top": "",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": 2,
+     "momentum_pct": 50,
+     "yt_week_videos": 14,
+     "yt_week_views": 78433,
+     "yt_best_vph": 531,
+     "yt_top": "100 Shares Buy & Get 500 Free? Huge Bonus Share Offer | Stock Market N (51,023 views in 96h)",
      "google_trending": []
     }
    ]
@@ -10889,6 +10937,18 @@
      "yt_best_vph": 3035,
      "yt_top": "Why Your 2027 Portfolio Will Fail And (How to Fix it?) Invest in Gold, (72,832 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 6,
+     "yt_week_views": 214992,
+     "yt_best_vph": 1978,
+     "yt_top": "Why Your 2027 Portfolio Will Fail And (How to Fix it?) Invest in Gold, (94,968 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -11112,6 +11172,18 @@
      "yt_week_views": 1004,
      "yt_best_vph": 6,
      "yt_top": "Top 5 Best Demat Accounts in India 2026: Best Margin Trading, MTF & We (556 views in 96h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "COLD",
+     "news_1d": 2,
+     "news_7d": 5,
+     "momentum_pct": 40,
+     "yt_week_videos": 7,
+     "yt_week_views": 1138,
+     "yt_best_vph": 6,
+     "yt_top": "Top 5 Best Demat Accounts in India 2026: Best Margin Trading, MTF & We (723 views in 120h)",
      "google_trending": []
     }
    ]
@@ -11561,7 +11633,7 @@
    "first_seen": "2026-11-24",
    "lane": "deep",
    "window_until": "2026-12-01",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 24 Nov, 6/10 (deep)"
    ],
@@ -11653,8 +11725,24 @@
      "yt_best_vph": 428,
      "yt_top": "Weekly Tidbits: 28th Nov | US Tariffs, Copper Prices, RBI Gold & Adani (20,547 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 5,
+     "yt_week_views": 22285,
+     "yt_best_vph": 306,
+     "yt_top": "Weekly Tidbits: 28th Nov | US Tariffs, Copper Prices, RBI Gold & Adani (22,009 views in 72h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-02",
+    "reason": "past its window"
+   }
   },
   {
    "id": "tata-sons-board-nov30",
@@ -11901,6 +11989,18 @@
      "yt_best_vph": 4385,
      "yt_top": "क्या राहुल के साथ हुए नायडू! | क्या होगा परिसीमन बिल का! | Delimitatio (105,244 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
     }
    ]
   },
@@ -11978,6 +12078,18 @@
      "yt_week_views": 159551,
      "yt_best_vph": 3217,
      "yt_top": "The real reason Flipkart 'Fired' its CEO! (154,399 views in 48h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "FLAT",
+     "news_1d": 0,
+     "news_7d": 12,
+     "momentum_pct": 0,
+     "yt_week_videos": 13,
+     "yt_week_views": 5330,
+     "yt_best_vph": 52,
+     "yt_top": "IPO News Latest | 2027 के 7 Mega IPOs | PhonePe, Zepto, Razorpay, Make (3,725 views in 72h)",
      "google_trending": []
     }
    ]
@@ -12061,6 +12173,18 @@
      "yt_best_vph": 0,
      "yt_top": "",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "RISING",
+     "news_1d": 37,
+     "news_7d": 100,
+     "momentum_pct": 37,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
     }
    ]
   },
@@ -12073,7 +12197,8 @@
    "window_until": "2026-12-04",
    "status": "active",
    "notes": [
-    "The Ken: ammo for Noel; Rs 2,100 vs 2,301.40"
+    "The Ken: ammo for Noel; Rs 2,100 vs 2,301.40",
+    "2026-12-02: 1 Dec: Rs 28,000 cr asset sale scrapped after investor backlash; stake buy cut to 16.47%"
    ],
    "readings": [
     {
@@ -12139,6 +12264,19 @@
      "yt_best_vph": 1535,
      "yt_top": "NSE, Tata Steel, APL Apollo, TMPV, JWL, Maruti, Lenskart, PhysicsWalla (73,680 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "FLAT",
+     "news_1d": null,
+     "news_7d": 100,
+     "momentum_pct": 0,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": [],
+     "desk_score": 9.0
     }
    ]
   },
@@ -12207,6 +12345,18 @@
      "yt_best_vph": 3217,
      "yt_top": "The real reason Flipkart 'Fired' its CEO! (154,399 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "FLAT",
+     "news_1d": 7,
+     "news_7d": 100,
+     "momentum_pct": 7,
+     "yt_week_videos": 20,
+     "yt_week_views": 267725,
+     "yt_best_vph": 2259,
+     "yt_top": "The real reason Flipkart 'Fired' its CEO! (162,623 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -12273,6 +12423,18 @@
      "yt_best_vph": 3417,
      "yt_top": "I Bought These 3 Stocks Now! (82,000 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "COLD",
+     "news_1d": null,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 15,
+     "yt_week_views": 258565,
+     "yt_best_vph": 1830,
+     "yt_top": "I Bought These 3 Stocks Now! (87,830 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -12327,6 +12489,18 @@
      "yt_week_views": 58875,
      "yt_best_vph": 763,
      "yt_top": "Forgotten Bank Account? Recover Your Money Through UDGAM! (54,957 views in 72h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-02",
+     "label": "COLD",
+     "news_1d": null,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 7,
+     "yt_week_views": 69474,
+     "yt_best_vph": 578,
+     "yt_top": "Forgotten Bank Account? Recover Your Money Through UDGAM! (55,535 views in 96h)",
      "google_trending": []
     }
    ]
@@ -12387,7 +12561,8 @@
    "status": "active",
    "notes": [
     "sent 29 Nov, 8/10; E15 follow-up",
-    "2026-12-01: record close $106.45 on 30 Nov; MSCI inclusion; pretraining delay"
+    "2026-12-01: record close $106.45 on 30 Nov; MSCI inclusion; pretraining delay",
+    "2026-12-02: 1 Dec close $110.76, highest since listing; +50% from 25 Nov low"
    ],
    "readings": [
     {
@@ -12418,6 +12593,19 @@
      "yt_top": "Anthropic Stock Analysis In 6 Minutes (ANT Stock) (10,180 views in 24h)",
      "google_trending": [],
      "desk_score": 7.0
+    },
+    {
+     "date": "2026-12-02",
+     "label": "COLD",
+     "news_1d": 3,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 17,
+     "yt_week_views": 168760,
+     "yt_best_vph": 544,
+     "yt_top": "Why The Anthropic Crash Will Get Much Worse (13,057 views in 24h)",
+     "google_trending": [],
+     "desk_score": 7.0
     }
    ]
   },
@@ -12437,6 +12625,18 @@
     {
      "date": "2026-12-01",
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-02",
+     "label": "RISING",
+     "news_1d": 16,
+     "news_7d": 33,
+     "momentum_pct": 48,
+     "yt_week_videos": 9,
+     "yt_week_views": 73680,
+     "yt_best_vph": 899,
+     "yt_top": "BREAKING | Tata Sons' IPO Approved | Board Agrees To Take Steps To Com (21,566 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -12456,6 +12656,36 @@
     {
      "date": "2026-12-01",
      "desk_score": 5.0
+    },
+    {
+     "date": "2026-12-02",
+     "label": "FLAT",
+     "news_1d": 8,
+     "news_7d": 26,
+     "momentum_pct": 31,
+     "yt_week_videos": 6,
+     "yt_week_views": 17679,
+     "yt_best_vph": 354,
+     "yt_top": "Integris Medtech IPO में क्या है खास? Gurmit Singh Chugh और Probir Das (8,507 views in 24h)",
+     "google_trending": []
+    }
+   ]
+  },
+  {
+   "id": "air-india-sia-30000cr",
+   "title": "Air India Rs 30,000 cr equity raise; SIA up to Rs 8,700 cr for 25.1%",
+   "query": "Air India Singapore Airlines|एयर इंडिया सिंगापुर एयरलाइंस",
+   "first_seen": "2026-12-02",
+   "lane": "deep",
+   "window_until": "2026-12-16",
+   "status": "active",
+   "notes": [
+    "Reuters 1 Dec"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-02",
+     "desk_score": 6.0
     }
    ]
   }
