@@ -1,137 +1,134 @@
-# Doordhan desk research — Wed 02 Dec 2026
+# Doordhan desk research — Thu 03 Dec 2026
 
-Session: https://claude.ai/code/session_01PasrAqWAoCPg7uJFN4C1rF
+Session: https://claude.ai/code/session_01PasrAso6Lad5tm9Y43KA8C
 
-**Pick: story 1.** The story the desk has tracked since 23 Nov has its ending: Tata Steel tore up the Rs 28,000 crore half of its APL Apollo deal yesterday, in its own words after investors raised concerns. When the deal was announced, Indian Reels on it ran 3x to 250x their creators' usual (Anil Singhvi 601K; a 2.2K-follower page 135K, 250x), so demand is proven. Nobody has made a short on the U-turn yet: what exists is long-form, two Hindi videos at about 3,000 views an hour each within a day. Every viewer knows Tata, the twist is clean (shareholders sold, and the company backed down), and it is a story about the viewer's power as an investor, with no buy or sell call needed. Tests it can carry: the split-screen opener (the real headline 'Tata Steel scraps Rs 28,000 crore asset sale' on the top half) and a line worth sending.
+**Pick: story 1.** A new story with today's peg: on Wed 2 Dec SEBI told Indians that US stocks bought through overseas apps sit outside its protection (no SCORES complaint, no exchange dispute process, no recourse under Indian law). Behind it is the Borderless (formerly Stockal) case: on 15 Oct someone logged into 26 customer accounts and, in 13 of them, sold Apple, Nvidia, Amazon and Tesla holdings and bought a thinly traded Chinese microcap; one investor says a $3.1 million (Rs 29 crore) portfolio was sold within two minutes. Investors put the damage at over Rs 100 crore. It is the shape that is breaking out right now ('the app ate my portfolio': the Groww Rs 12.7 lakh to Rs 84,500 reel did 1.3M views, 144x its creator's usual, on 30 Nov), the names in frame one are ones everyone knows (Apple, Nvidia, Tesla, SEBI), and nobody has made a short on it: no YouTube video at all since 30 Nov, no Instagram outlier. Bets it can carry: the split-screen opener (Business Today's real headline 'Buying Apple, Nvidia or Tesla shares? SEBI flags risks...' on the top half) and a line worth sending.
 
-Runner-up: 2: Anthropic closed at $110.76 on Tuesday, its highest close since listing and about 50% above its 25 Nov low of $73.85; 303 million shares unlock on 15 Dec. It is this week's plan's ride #1 (the E15 follow-up, unshipped a fifth week). 3 (deep lane): Singapore Airlines will put up to Rs 8,700 crore into Air India to keep its 25.1%, part of a Rs 30,000 crore raise, which leaves Tata Sons to find most of the rest while its board fights over listing. Note: this week's plan says that if nothing is approved by today (Wed 2 Dec), Naveen brings his own story and script through /make-reel.
+Runner-up: 2: Anthropic closed at $111.78 on Wed 2 Dec, a fifth straight gain and a new highest close since listing, 35% above the $83 IPO price and about 3% below the first day's $115.10 high; the 15 Dec unlock is 12 days away. This week's plan's ride #1 (the E15 follow-up), and still no Indian Short on the rebound. 3 (deep lane, The Core, 2 Dec): listed companies' profits are at an 18-year high as a share of GDP while real factory wages grew 0.7% a year; widely covered after 21 Nov, so it needs the number-led angle. Reminder from this week's plan: if Akhilesh can't approve today, Naveen may bring his own story and script through /make-reel.
 
-## 1. Tata Steel scraps the Rs 28,000 crore asset sale to APL Apollo and cuts its stake buy, after investors pushed back
+## 1. SEBI warns: US stocks bought through overseas apps have no Indian protection, after Rs 100 crore of Apple and Nvidia shares were sold out of Stockal accounts without consent
 
-Hot lane (new turn on the Tata Steel-APL Apollo story the desk has tracked since 23 Nov) · HOT on YouTube (two Hindi videos at ~3,000 views/hr within 24 h); Google News 24 of 100 items this week landed today · **9/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `tata-steel-apl-apollo`
+Hot lane (new: SEBI advisory, Wed 2 Dec) · New today (SEBI press release 80/2026, 2 Dec); trends.py COLD on its own phrases, but the adjacent 'app ate my portfolio' shape is the hottest on Indian Reels this week · **9/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `sebi-us-stocks-stockal`
 
-Window: Now through the APL Apollo open offer (Rs 2,301.40); the U-turn is news today and tomorrow.
+Window: Thu 3 to Sat 5 Dec: a regulator's warning is a one- or two-day window (the GMP advisory on 24 Nov was ridden within 48 hours).
 
 ### What's happening
-- On 23 Nov Tata Steel announced a deal with APL Apollo Tubes: buy up to 26.38% of APL Apollo from its promoter, make an open offer for another 26%, and sell APL Apollo two of its own businesses, Tata Steel Colors (100%, Rs 16,300 crore) and its tubes business (up to Rs 11,700 crore).
-- Investors didn't like it. Reports at the time said APL Apollo fell more than 21% and Tata Steel about 8% after the announcement; the worry was the pricing of the transfers and the debt APL Apollo would take on to pay Tata Steel for them.
-- On Tue 1 Dec Tata Steel's board terminated both business-sale agreements, about Rs 28,000 crore in all, 'after investors and other stakeholders raised concerns' (Kotak Neo).
-- The stake purchase from the promoter (S Gupta Holding) is cut from 26.38% to 16.47%: 9.91% was already bought in a block deal on 23 Nov at Rs 2,100 a share (about Rs 5,825 crore), and 6.57% more is left. The third tranche is dropped.
-- The open offer to public shareholders goes ahead unchanged: up to 26% at Rs 2,301.40 a share (about Rs 16,756 crore at most). Tata Steel's maximum holding falls from 52.38% to 42.47%. The promoter is locked in for 36 months.
-- On the day, Tata Steel closed at Rs 163.02 (-1.65%) and APL Apollo at Rs 1,587.40 (-1.02%) on the NSE.
+- On Wed 2 Dec SEBI issued an advisory (press release 80/2026) on unregulated products, including foreign-listed shares and derivatives. Trades on overseas platforms or foreign exchanges are 'outside its regulatory purview and jurisdiction': no SEBI complaint system (SCORES), no exchange online dispute resolution, no recourse under Indian securities law. It does not ban investing abroad.
+- The trigger, per SEBI, was complaints of losses after suspected data breaches and compromised trading accounts. Business Standard ties it to Borderless (formerly Stockal), a Bengaluru app for buying US stocks, with disputed transactions of Rs 80-100 crore.
+- What happened at Borderless: on 15 Oct, during US market hours, someone logged into customer accounts with valid credentials. Borderless says 26 accounts were accessed and 13 saw unauthorised trades: holdings in Apple, Nvidia, Amazon, Tesla, Alphabet and AMD were sold and the money used to buy Zhibao Technology (ZBAO), a thinly traded US-listed Chinese company. Its US broker, DriveWealth, flagged it on 16 Oct.
+- Investor examples (FinanceFeeds, citing a Moneycontrol investigation): one portfolio of about $3.1 million (Rs 29 crore) was sold within two minutes and the proceeds put into 3.05 million shares of a thinly traded company within 15 minutes; another investor's ten holdings (about $335,768) became 300,000 Zhibao shares bought at about $1.05, which closed at $0.42 on 23 Oct.
+- Nearly 30 investors allege losses of over Rs 100 crore. Borderless says its systems were not breached, 'no funds were withdrawn', and helping investors is not an admission of liability; DriveWealth says the access came through Stockal's interface. An FIR in Bengaluru names Stockal, Borderless, DriveWealth and HDFC Securities (an earlier distributor); a complaint is not a finding.
 
 ### The curiosity gap
-- A Tata company announced a Rs 28,000 crore deal, and eight days later it was gone. Who made India's biggest steel group back down? Ordinary shareholders, by selling.
-- Tata Steel had said it would sell its own businesses to the company it was buying, paid for with that company's borrowed money. Why did the market hate that so much, and what is left of the deal now?
+- Thousands of Indians now hold Apple, Nvidia or Anthropic through an app. If someone empties that account, who do you complain to? SEBI just answered: not us.
+- A Rs 29 crore portfolio of the world's best-known stocks was swapped for a 42-cent Chinese penny stock in two minutes. How does that happen, and why can't anyone in India undo it?
 
 ### How hot it is
-- trends.py 'Tata Steel APL Apollo': FLAT on news (24 of 100 items this week landed today; Google News saturated); tracker COLD-to-FLAT on its own phrase, but YouTube says otherwise:
-- vidIQ YouTube (IN, since 30 Nov, by views): CNBC Awaaz '₹28,000 करोड़ की डील रद्द' 31.1K (3,106/hr); Stock Market का Commando '₹28000 CRORE DEAL CANCELLED' 27.7K (3,072/hr); CNBC-TV18 breaking 17.1K (1,314/hr). All long-form; no Short on the U-turn.
-- vidIQ Instagram/TikTok outliers (since 20 Nov): five Indian reels on the original deal, 135K-601K views, 2.5x-250x their creators' usual; none yet on the U-turn.
+- trends.py: 'SEBI US stocks warning' COLD (no Google News items under that phrase; 6 YouTube videos this week, none on this); 'Stockal Borderless' COLD.
+- vidIQ YouTube (IN, since 30 Nov, by views): no video at all on SEBI's warning or on Stockal. vidIQ keyword 'invest in US stocks from India': about 3,600 searches a month, competition 59.
+- vidIQ Instagram outliers on the shape: @the_tripti_soni, Groww Rs 12.7 lakh shown as Rs 84,500, 1.3M views, 144x (30 Nov); @cadeepenshah, holding US stocks and the Black Money Act, 148.8K, 35.7x (20 Nov).
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@anilsinghvimedia (Instagram, 704K followers)](https://www.instagram.com/reel/DgEqofDhPXT) | Why APL Apollo fell 15% and Tata Steel 7% on a 'mega deal' (talking head with banner) | 601K | 3.2x | 23 Nov |
-| [@_anujsinghal (Instagram, 747K followers)](https://www.instagram.com/reel/DgVM0j-OQ9s) | 'Tata Steel to rework APL Apollo deal?', the board meeting on 1 Dec, headline overlay | 600K | 2.5x | 29 Nov |
-| [@ca_rachanaranade (Instagram, 1.2M followers)](https://www.instagram.com/reel/DgFWbKzo2W3) | Tata Steel takes control of India's largest steel-tube maker, yet its stock fell 8%: explainer with motion graphics | 183K | 3.1x | 23 Nov |
-| [@stockmarketknowldge (Instagram, 2.2K followers)](https://www.instagram.com/reel/DgE10v2p6Hp) | Faceless slide explainer: 'the secret of the Tata-Apollo deal' | 135K | 250x | 23 Nov |
-| [CNBC Awaaz (YouTube, 6.5M subs)](https://www.youtube.com/watch?v=kzKf8sSLJTg) | '₹28,000 crore deal cancelled: decision changed under investor pressure?' (3:47) | 31.1K | - | 1 Dec |
-| [Stock Market का Commando (YouTube, 2.0M subs)](https://www.youtube.com/watch?v=yDAuOjQ-eFk) | '₹28000 crore deal cancelled', 11-minute Hindi breakdown | 27.7K | - | 1 Dec |
+| [@the_tripti_soni (Instagram, 80K followers)](https://www.instagram.com/reel/DgXfGP6zc9e) | Split screen: '12.7 lakh portfolio ab sirf Rs 84,500?', the Groww investor story (adjacent: an app and your money) | 1.3M | 144x | 30 Nov |
+| [@cadeepenshah (Instagram, 28.1K followers)](https://www.instagram.com/reel/Df9to3evVcp) | Talking head: you can be jailed under the Black Money Act if you hold US stocks and don't declare them (adjacent: US stocks risk) | 148.8K | 35.7x | 20 Nov |
+| [@tanushriexplains (Instagram, 281K followers)](https://www.instagram.com/reel/DgF41n7u23w) | 'Big news for IPO investors': SEBI's GMP advisory, breaking banner plus document screenshots (adjacent: a SEBI advisory ridden within a day) | 162.5K | 8.3x | 23 Nov |
 
-_The deal itself was made into reels by everyone; the U-turn has only long-form videos so far. Missing: the ending told short, with the shareholders as the heroes (they sold, the company listened)._
+_Nobody has posted a short on SEBI's warning or the Stockal accounts; the closest reels (an app showing the wrong portfolio, US-stock tax risk) are breaking out at 36x to 144x. Missing: the case and the regulator's answer told together._
 
 ### Facts and sources
-- Both agreements terminated 1 Dec: Tata Steel Colors 100% for Rs 16,300 crore, tubes up to Rs 11,700 crore, Rs 28,000 crore in all, 'after investors and other stakeholders raised concerns'; stake buy cut from 26.38% to 16.47%; 9.91% bought 23 Nov at Rs 2,100 (about Rs 5,825 crore); open offer up to 26% at Rs 2,301.40 unchanged; max holding 42.47% vs 52.38%; Tata Steel Rs 163.02 (-1.65%), APL Apollo Rs 1,587.40 (-1.02%). — [Kotak Neo, 1 Dec 2026](https://www.kotakneo.com/news/stocks/tata-steel-scraps-rs-28000-crore-apollo-asset-sale/)
-- After the 23 Nov announcement APL Apollo fell more than 21% and Tata Steel 8%; investors questioned the transfer pricing and the extra debt; promoter's remaining shares locked for 36 months; third tranche dropped. — [Deccan Herald (PTI), 1 Dec 2026 (search summary; the page refused this machine, so confirm before using the 21%)](https://www.deccanherald.com/business/companies/tata-steel-reworks-apl-apollo-deal-scraps-rs-28000-cr-asset-sales-scales-down-stake-buy-4237896)
-- Bloomberg: Tata Steel overhauls the APL Apollo deal after investor backlash. — [Bloomberg, 1 Dec 2026 (headline)](https://www.bloomberg.com/news/articles/2026-12-01/tata-steel-to-rework-apl-deal-to-ease-debt-burden-after-backlash)
+- SEBI advisory, 2 Dec 2026: unregulated products incl. foreign-listed shares and derivatives are 'outside its regulatory purview and jurisdiction'; no investor protection under SEBI or exchanges, no SCORES or ODR, no recourse under Indian securities laws; earlier advisories 30 Oct 2018, 8 Nov 2025, 17 Jun 2026. — [AIR News, 2 Dec 2026](https://www.airnews.in/articles/a8f5b3cf08-sebi-warns-on-foreign-stocks-derivatives-as-indian-protections-end?feed=stocks)
+- SEBI press release 80/2026, 'Advisory regarding Investment in Unregulated Products, including Foreign Securities', 2 Dec 2026. — [SEBI](https://www.sebi.gov.in/media-and-notifications/press-releases/dec-2026/advisory-regarding-investment-in-unregulated-products-including-foreign-securities_106036.html)
+- Trades on 15 Oct; DriveWealth alert 16 Oct; ~30 investors allege over Rs 100 crore; 26 accounts accessed, 13 traded; Apple, Nvidia, Amazon, Tesla, Alphabet, AMD sold, Zhibao (ZBAO) bought; 'no funds were withdrawn'. — [Free Press Journal, 4 Nov 2026 (context: older than a week)](https://www.freepressjournal.in/business/stockal-investors-allege-over-100-crore-losses-in-unauthorised-us-stock-trades)
+- $3.1 million (Rs 29 crore) portfolio liquidated within two minutes; 3.05 million shares bought within 15 minutes; $335,768 of holdings into 300,000 Zhibao shares at ~$1.05, closed $0.42 on 23 Oct; FIR in Bengaluru. — [FinanceFeeds, 4 Nov 2026, citing Moneycontrol (context: older than a week)](https://financefeeds.com/nearly-30-indian-investors-allege-%E2%82%B9100-crore-stockal-trading-fraud-after-unauthorised-us-stock-sales/)
+- Business Standard links SEBI's advisory to the Borderless complaints, disputed value Rs 80-100 crore (headline and search summary; the page refused this machine). — [Business Standard, 2 Dec 2026](https://www.business-standard.com/markets/news/sebi-flags-risks-of-unregulated-foreign-securities-after-account-breaches-126120201234_1.html)
 
 ### Watch out
-- The size of the fall after 23 Nov differs by outlet and by day: creators said APL Apollo -15% and Tata Steel -7% on the day, PTI says more than 21% and 8% (over the following days). Say which one you use and when.
-- The deal isn't dead: Tata Steel still owns 9.91% of APL Apollo, is buying 6.57% more and runs the 26% open offer. Say 'scrapped the Rs 28,000 crore asset sale', not 'cancelled the deal'.
-- No price chart, targets or 'tender in the open offer or not' (SEBI price-data rule; no buy/sell call).
+- The headline number today is SEBI's warning (2 Dec). The Rs 100 crore and Rs 29 crore figures are investors' own estimates from 4 Nov (context, older than a week); Business Standard on 2 Dec says Rs 80-100 crore. Say 'investors allege'.
+- SEBI's text, as reported, does not name Stockal; the link is Business Standard's. Borderless denies wrongdoing and says no funds were withdrawn; no regulator has found fault.
+- Don't tell viewers to sell or move their US stocks, or name a 'safe' app. Whether Groww or INDmoney's US investing falls under this advisory isn't established; don't claim it either way.
 
-## 2. Anthropic closed at $110.76 on Tuesday, its highest close since listing, about 50% above its 25 Nov low; 303 million shares unlock on 15 Dec
+## 2. Anthropic rises a fifth day to $111.78, its highest close since listing, 35% above the IPO price; 303 million shares unlock on 15 Dec
 
-Hot lane (tracked since 29 Nov; this week's plan's ride #1) · RISING (35 of 100 news items this week landed today); YouTube 146K views this week, best 545/hr · **7/10** (momentum 2/3, stake 1/1, shareability 1/2, gap 1/2, known name 2/2) · tracker id `anthropic-back-above-ipo`
+Hot lane (tracked since 29 Nov; this week's plan's ride #1) · HOT (YouTube best 3,496 views/hr; 17 videos this week); no Indian Short on the rebound · **8/10** (momentum 3/3, stake 1/1, shareability 1/2, gap 1/2, known name 2/2) · tracker id `anthropic-back-above-ipo`
 
-Window: Now through 15 Dec (the first big lock-up expiry); a possible Russell 1000 entry after 11 Dec.
+Window: Through the 15 Dec unlock; best before Fri 4 Dec while the streak is the news.
 
 ### What's happening
-- IPO priced at $83 on 18 Nov; first-session high $115.10; first-day close $97.17.
-- It fell to $73.85 on 25 Nov, 11% below the IPO price, then rebounded: $91.88 on Fri 27 Nov, $106.45 on Mon 30 Nov (+15.9%), and $110.76 on Tue 1 Dec (+4.05%; range $101.40-$113.16). That is about 50% above the low in four sessions (desk's calculation).
-- Market value about $1.42 trillion at Tuesday's close (Motley Fool data).
-- Up to 303 million shares come out of lock-up on 15 Dec (some sources say 299 million); analysts point out that is about 2% of the locked shares, released across 23 dates.
-- Indian interest: on its first day Anthropic was 40% of INDmoney's orders and among the most-traded US stocks on Groww (desk, 29 Nov: over 1 lakh Groww users).
+- New since yesterday: ANT closed at $111.78 on Wed 2 Dec (+0.92%; day's range $106.31-$114.77), its fifth straight gain and a new highest close since listing.
+- The run: $73.85 low on 25 Nov, then $91.88 (27 Nov), $106.45 (30 Nov), $110.76 (1 Dec), $111.78 (2 Dec). That is 51% above the low and 35% above the $83 IPO price (desk's arithmetic); it is about 3% below the first session's $115.10 high.
+- Market value about $1.48-1.53 trillion depending on the share count used.
+- Ahead: up to 303 million shares come out of lock-up on 15 Dec (another source says 299 million); 24/7 Wall St reports CME plans Anthropic futures from 21 Dec.
+- Indian interest: Anthropic was 40% of INDmoney's orders on day one and among the most-traded US stocks on Groww.
 
 ### The curiosity gap
-- The stock E15's 12,700 viewers watched list fell below its IPO price within a week, and is now 50% off the bottom in four days. What changed, and who sold at $74?
-- In 13 days 303 million shares held by insiders become free to sell. What happens to a stock when that many shares unlock?
+- Eight days ago Anthropic was 11% below its IPO price and Indians who bought on day one were down. Now it's up five days running. What turned it, and what happens on 15 Dec when the locked shares can be sold?
 
 ### How hot it is
-- trends.py 'Anthropic stock': RISING; news 35 today of 100 this week; YouTube 15 videos this week, 146K views, best 545/hr ('Why The Anthropic Crash Will Get Much Worse').
-- vidIQ YouTube (IN, since 27 Nov, by views): Business Stack 'Anthropic has an invisible disease' 101.9K (20 min); Wall Street Truthbombs on the 15 Dec lockup 28.1K (2,339/hr); BullTrack Hindi 'NVIDIA & Anthropic crash' 20.2K. A Taiwanese Short on the founders' one share, 58.5K (2.8x).
-- vidIQ Instagram/TikTok outliers (since 18 Nov): the AI trade from India's side is breaking out (@udaytrades 83.6K, 21.4x; @virendraonnifty 360K, 5.7x), but no Indian reel on the rebound itself.
+- trends.py 'Anthropic share': HOT (1 of 8 news items today; 17 YouTube videos this week, 567K views, best 3,496/hr).
+- vidIQ YouTube Shorts (IN region, since 30 Nov, by views): the top Shorts are Korean (1분썰배달, 18.5K, on the +15.9% day); the best English Short has 2.6K. No Hindi/Hinglish Short on the rebound.
+- vidIQ Instagram/TikTok outliers since 24 Nov: none on Anthropic's rebound from Indian creators.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
+| [1분썰배달 (YouTube Shorts, 27.6K subs, Korean)](https://www.youtube.com/watch?v=26DJIhq6WSc) | Anthropic +15.86% to $106.45 although it delayed pretraining: why? | 18.5K | - | 1 Dec |
+| [Suraj Talks (YouTube Shorts, 41.1K subs, Marathi)](https://www.youtube.com/watch?v=tZv6gO-_BMk) | Reliance took decades; Anthropic reached $1.5 trillion in about six years | 2.6K | - | 1 Dec |
 | [@udaytrades (Instagram, 10.9K followers)](https://www.instagram.com/reel/Df9Su4nyRhz) | What happens to India when the AI trade bounces back | 83.6K | 21.4x | 20 Nov |
-| [@virendraonnifty (Instagram, 91.8K followers)](https://www.instagram.com/reel/Df_NCDIR5qT) | Hindi: how badly US markets fell, AI and chip stocks, and what it means for Nifty | 360.5K | 5.7x | 21 Nov |
-| [@trading101 (TikTok, 153K followers)](https://www.tiktok.com/@trading101/video/7709948113884073246) | Green-screen: Anthropic lost $200 bn of value in its first 20 minutes | 124.6K | 30.4x | 19 Nov |
-| [Wall Street Truthbombs (YouTube, 102K subs)](https://www.youtube.com/watch?v=XhoAGreTzOY) | Everyone is watching the 15 Dec lockup; they missed the $900 bn compute bill | 28.1K | - | 1 Dec |
 
-_The crash had reels; the rebound has only US long-form. Missing: a short Indian take on 'below the IPO price to its best close in a week', with the 15 Dec unlock as the dated peg._
+_Korea is making Anthropic-rebound Shorts; India isn't. Missing: the follow-up for the Indians who bought on day one, with the 15 Dec date._
 
 ### Facts and sources
-- IPO $83 (18 Nov); first-session high $115.10; low $73.85 on 25 Nov; 1 Dec close $110.76 (+$4.31, +4.05%), range $101.40-$113.16; market cap $1.42T. — [The Motley Fool, 1 Dec 2026](https://www.fool.com/investing/2026/12/01/anthropic-stock-swung-from-usd115-to-usd74-in-a-week-here-s-the-price-i-d-pay-now/)
-- Monday 30 Nov close $106.45, +15.9% in a day. — [Trefis, 1 Dec 2026](https://www.trefis.com/stock/ant/articles/629976/why-anthropic-stock-s-low-may-still-be-ahead/2026-12-01)
-- Lock-up: up to 303 million shares on 15 Dec (174M Class A, 129M Class N); another source says 299 million. — [Admiral Markets](https://admiralmarkets.com/analytics/traders-blog/anthropic-lock-up-expiration-dates-ant-stock)
-- Anthropic was 40% of INDmoney's orders on its first day and among the most-traded US stocks on Groww. — [Mudrex](https://mudrex.com/learn/what-is-anthropic-stock-ant/)
+- Close $111.78 on 2 Dec (+$1.02, +0.92%), 4 pm EST; 52-week range $73.85-$115.10; market cap $1.53T. — [StockAnalysis, checked 3 Dec 2026](https://stockanalysis.com/stocks/ant/)
+- IPO $83 on 18 Nov; four straight gains to $110.76 on 1 Dec; low $73.85 on 25 Nov; 2 Dec range $106.31-$114.77; market cap $1.48T on traded shares. — [The Motley Fool, 2 Dec 2026](https://www.fool.com/investing/2026/12/02/anthropic-stock-has-risen-4-days-in-a-row-here-s-the-growth-behind-it/)
+- Rallied 34% in a week from $81.91; CME plans Anthropic futures from 21 Dec; lock-up schedule adds supply over time. — [24/7 Wall St, 2 Dec 2026](https://247wallst.com/investing/2026/12/02/anthropic-just-rallied-34-in-a-week-the-bulls-say-ant-stock-will-never-touch-100-again-are-they-right/)
+- Lock-up: up to 303 million shares on 15 Dec (174M Class A, 129M Class N); another source says 299 million. — [Admiral Markets (sent 2 Dec)](https://admiralmarkets.com/analytics/traders-blog/anthropic-lock-up-expiration-dates-ant-stock)
 
 ### Watch out
-- Say 'highest close since listing', not 'all-time high': the intraday high is still the first session's $115.10.
-- Closing prices differ slightly by source (Yahoo showed a smaller gain including after-hours). Use the 4 pm close, $110.76.
-- No 'buy before/after the unlock' call; facts and dates only.
+- Say 'highest close since listing', not 'all-time high': the intraday high is still $115.10 from day one.
+- 24/7 Wall St also says the CFO sold $75 million of stock eight days after the IPO; no filing or second source confirms it, so leave it out. The founders' ~$280 million each were sold in the IPO itself at $83.
+- No 'buy before or after the unlock' call, no price targets (24/7 Wall St lists analyst targets; leave them out under the SEBI price-data rule).
 
-## 3. Air India needs Rs 30,000 crore of fresh equity: Singapore Airlines puts in up to Rs 8,700 crore to keep its 25.1%, and Tata Sons owns the rest
+## 3. Company profits are at an 18-year high as a share of GDP; real factory wages grew about 0.7% a year
 
-Deep lane (Reuters, 1 Dec; context from The Ken) · COLD on search (4 news items today); no reels on it · **6/10** (momentum 0/3, stake 1/1, shareability 1/2, gap 2/2, known name 2/2) · tracker id `air-india-sia-30000cr`
+Deep lane (The Core, 2 Dec) · FLAT to COLD on search; the salary-vs-profit debate broke out after 21 Nov and is cooling · **5/10** (momentum 1/3, stake 0/1, shareability 2/2, gap 1/2, known name 1/2) · tracker id `profits-vs-wages-core`
 
-Window: Through the Tata Sons roadmap to the RBI (11 Dec); retires 16 Dec.
+Window: Evergreen until the next appraisal season; strongest this week while The Core's episode is fresh.
 
 ### What's happening
-- On 1 Dec Singapore Airlines approved an investment of up to Rs 8,700 crore (about $936 million) in new Air India shares, so that its 25.1% stake isn't diluted (Reuters; Finimize).
-- It is part of Air India's plan to raise up to Rs 30,000 crore of fresh equity, in one or more tranches. Air India had sought about $1.5 billion from its owners after a record annual loss posted in May (Finimize, citing Reuters).
-- Tata Sons owns the other 74.9%. If the raise is done pro rata, its share would be about Rs 22,000 crore (desk's calculation, not reported).
-- Context (older than a week, so context only): The Ken put Air India's FY26 loss at Rs 22,238 crore, about Rs 61 crore a day (desk tracker, retired story).
-- The same week Tata Sons' board voted to send a listing plan to the RBI, with the chairman's casting vote and Noel Tata against (desk, 1 Dec).
+- The Core (2 Dec, How India's Economy Works, ep. 77): profits of Nifty 500 companies were about 5.2% of GDP last year and all listed firms about 5.7%, the highest in 18 years, against a long-term average of 3.8% and about 2% in FY20.
+- On the other side: real wages per factory grew 0.7% in FY25 and 0.1% in FY24, and fell 1% in FY23 (Annual Survey of Industries, as cited); about 0.7% a year over ten years.
+- Motilal Oswal's June report gives the underlying numbers: Nifty 500 profits Rs 18.1 trillion in FY26, up 15.6%, while nominal GDP grew 8.9% (context, older than a week).
+- The 2019 corporate tax cut cost about 0.7% of GDP in revenue, per The Core's guest.
 
 ### The curiosity gap
-- Tata bought back Air India in 2022. Four years on it needs Rs 30,000 crore more from its owners. Where does a Rs 61-crore-a-day loss go?
-- Tata Sons will have to put in most of the money, just as it is being pushed to sell shares to the public. Would a future Tata Sons investor be paying for Air India?
+- Your company's profits are at an 18-year high. Your real salary has grown less than 1% a year. Where did the difference go?
 
 ### How hot it is
-- trends.py 'Singapore Airlines Air India': COLD; 4 news items today; YouTube 6 videos this week, best 184/hr (unrelated, ticket offers).
-- No Instagram or TikTok outlier on the capital raise in the last two weeks.
+- trends.py 'corporate profits wages India': COLD on news; YouTube 18 videos this week, best 753/hr.
+- vidIQ outliers (since 3 Nov): @cnnnews18 'Richer companies, poorer employees?' 995K, 51.2x (21 Nov); @tradewithconviction 'Salary kyun nahi badhi, jab companies ka tax 30% se 22% ho gaya?' 309K, 10.8x (22 Nov); DD News 'Decode' 49.7K, 6.5x (23 Nov).
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
+| [@cnnnews18 (Instagram, 951K followers)](https://www.instagram.com/reel/Df_VXmFhvwV) | Split screen, anchor over an office floor: 'Richer companies, poorer employees?' | 995K | 51.2x | 21 Nov |
+| [@tradewithconviction (Instagram, 4.3K followers)](https://www.instagram.com/reel/DgB190_xcfI) | Why salaries didn't rise after the 2019 corporate tax cut from 30% to 22% | 309K | 10.8x | 22 Nov |
+| [@ddnews_official (Instagram, 1.3M followers)](https://www.instagram.com/reel/DgGG9pKEk9_) | 'Companies flush, employees struggling: why?' news segment | 49.7K | 6.5x | 23 Nov |
 
-_Nobody has made it: the raise is covered as a one-line wire story. Missing: Air India's hole in rupees, and who fills it._
+_The question has been asked loudly; most reels hang on a politician's clip, which we can't use. Missing: the two numbers side by side (18-year-high profits, 0.7% real wages) with no politics._
 
 ### Facts and sources
-- SIA approves up to 87 billion rupees ($936 million) for new Air India shares, keeping 25.1%; Air India's fresh equity target up to 300 billion rupees; about $1.5 billion sought from Tata Sons and SIA (Reuters, August); record annual loss in May. — [Finimize (Reuters), 1-2 Dec 2026](https://finimize.com/content/singapore-airlines-tops-up-air-india-to-hold-its-stake)
-- Headline: Singapore Airlines to inject up to $936 million into Air India to maintain stake. — [Reuters via TradingView, 1 Dec 2026](https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47C0X2:0-singapore-airlines-to-inject-up-to-936-million-into-air-india-to-maintain-stake/)
+- Nifty 500 profits ~5.2% of GDP (18-year high), listed firms 5.7%, long-term average 3.8%, ~2% in FY20; real factory wages +0.7% FY25, +0.1% FY24, -1% FY23; ~0.7% a year over 10 years. — [The Core, 2 Dec 2026](https://www.thecore.in/podcasts/corporate-profits-are-at-an-18-year-high-why-arent-wages-growing-875078)
+- Nifty 500 profit-to-GDP all-time high 5.2% in FY26 (4.9% a year earlier); listed universe 5.7%, 18-year high; profits Rs 18.1 trillion, +15.6%; nominal GDP +8.9%. — [Motilal Oswal via Investment Guru India, 11 Jun 2026 (context: older than a week)](https://investmentguruindia.com/newsdetail/india-strategy-corporate-profit-to-gdp-reaches-unprecedented-heights-by-motilal-oswal-financial-services-ltd995830)
 
 ### Watch out
-- The Rs 22,000 crore Tata Sons figure is our arithmetic (74.9% of Rs 30,000 crore), not reported; say 'about' or leave it out.
-- The FY26 loss figure is from The Ken (older than a week): context only, credit 'via The Ken'.
-- Keep the June 2025 Air India crash out of it.
+- 5.2% (Nifty 500, an all-time high in Motilal's data) and 5.7% (all listed firms, the 18-year high) are different universes: pair the right label with the right number.
+- Factory real wages (ASI) are not salaried office pay; say 'factory wages' or find a salaried series before generalising.
+- Keep politicians out (the PM's remarks drove the 21-26 Nov wave; our AI-labelled reels can't show them).
 
 ## Stories we're tracking
 
@@ -139,29 +136,30 @@ Full board: research/desk/TRACKER.md
 
 | Story | Now | Direction | Day | Status |
 |---|---|---|---|---|
-| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | steady | 46 | active |
-| Yes Bank AT1 Rs 8,415 cr: SC restored the bonds; Yes Bank and RBI seek review (`yes-bank-at1`) | COLD | steady | 15 | active |
-| SpiceJet: Rs 5,500 cr raise vs Rs 1,522 cr mcap; shares +30% in a week amid cancellations (`spicejet-fundraise`) | COLD | fading | 14 | active |
-| ESDS: 2026's top IPO tripled on a $1.25 bn GPU deal it pays for (via The Morning Context) (`esds-sharon-ai`) | COLD | rising | 14 | active |
-| 70% still in regular MF plans after direct default (`regular-plan-70pc`) | COLD | fading | 13 | active |
-| Record ₹1.53 lakh crore margin trading book; SEBI weighs a cap (`mtf-record-leverage`) | COLD | fading | 12 | active |
-| Rs 20,000 cr crypto forex chase; ED searched CoinDCX, Delta; no user protection (via The Ken) (`ken-crypto-20000cr`) | COLD | fading | 8 | active |
-| PhonePe restarts IPO at $12-15 bn (`phonepe-ipo-revival`) | FLAT | fading | 7 | active |
-| Gold falls 9.4% in nine days (`gold-crash-nov`) | RISING | rising | 7 | active |
-| Tata Steel-APL Apollo deal (`tata-steel-apl-apollo`) | FLAT | fading | 7 | active |
-| Flipkart CEO Kalyan Krishnamurthy exits; Walmart, kickback probe, IPO to 2028 (`flipkart-ceo-exit`) | FLAT | fading | 6 | active |
-| $1 bn cap: Indians overpay for US-index ETFs (The Ken) (`us-etf-premium-cap`) | COLD | fading | 6 | active |
-| SC closes unclaimed-money PIL; Rs 86,917 crore in RBI's DEA Fund (`unclaimed-assets-sc`) | COLD | steady | 5 | active |
-| Anthropic back above $83 IPO price; 1 lakh Groww users; 15 Dec unlock (`anthropic-back-above-ipo`) | COLD | fading | 4 | active |
-| Tata Sons board clears listing plan with casting vote; Noel Tata dissents; RBI roadmap due 11 Dec (`tata-sons-listing-cleared`) | RISING | new | 2 | active |
-| Integris Medtech IPO (India's #2 stent maker) opens 4 Dec; The Ken on its distributor books (`integris-medtech-ipo`) | FLAT | new | 2 | active |
-| Air India Rs 30,000 cr equity raise; SIA up to Rs 8,700 cr for 25.1% (`air-india-sia-30000cr`) | - | new | 1 | active |
+| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | steady | 47 | active |
+| SpiceJet: Rs 5,500 cr raise vs Rs 1,522 cr mcap; shares +30% in a week amid cancellations (`spicejet-fundraise`) | FLAT | rising | 15 | active |
+| ESDS: 2026's top IPO tripled on a $1.25 bn GPU deal it pays for (via The Morning Context) (`esds-sharon-ai`) | COLD | steady | 15 | active |
+| 70% still in regular MF plans after direct default (`regular-plan-70pc`) | HOT | rising | 14 | active |
+| Record ₹1.53 lakh crore margin trading book; SEBI weighs a cap (`mtf-record-leverage`) | FLAT | rising | 13 | active |
+| Rs 20,000 cr crypto forex chase; ED searched CoinDCX, Delta; no user protection (via The Ken) (`ken-crypto-20000cr`) | HOT | rising | 9 | active |
+| PhonePe restarts IPO at $12-15 bn (`phonepe-ipo-revival`) | COLD | fading | 8 | active |
+| Gold falls 9.4% in nine days (`gold-crash-nov`) | HOT | rising | 8 | active |
+| Tata Steel-APL Apollo deal (`tata-steel-apl-apollo`) | FLAT | rising | 8 | active |
+| Flipkart CEO Kalyan Krishnamurthy exits; Walmart, kickback probe, IPO to 2028 (`flipkart-ceo-exit`) | FLAT | steady | 7 | active |
+| $1 bn cap: Indians overpay for US-index ETFs (The Ken) (`us-etf-premium-cap`) | COLD | fading | 7 | active |
+| SC closes unclaimed-money PIL; Rs 86,917 crore in RBI's DEA Fund (`unclaimed-assets-sc`) | COLD | steady | 6 | active |
+| Anthropic back above $83 IPO price; 1 lakh Groww users; 15 Dec unlock (`anthropic-back-above-ipo`) | HOT | rising | 5 | active |
+| Tata Sons board clears listing plan with casting vote; Noel Tata dissents; RBI roadmap due 11 Dec (`tata-sons-listing-cleared`) | HOT | rising | 3 | active |
+| Integris Medtech IPO (India's #2 stent maker) opens 4 Dec; The Ken on its distributor books (`integris-medtech-ipo`) | COLD | fading | 3 | active |
+| Air India Rs 30,000 cr equity raise; SIA up to Rs 8,700 cr for 25.1% (`air-india-sia-30000cr`) | COLD | new | 2 | active |
+| SEBI: US stocks via overseas apps have no Indian protection; Rs 100 cr Stockal unauthorised trades (`sebi-us-stocks-stockal`) | - | new | 1 | active |
+| Profits at 18-year high share of GDP; real factory wages +0.7%/yr (The Core) (`profits-vs-wages-core`) | - | new | 1 | active |
 
 ## Also on the wire
-- Also seen: MTAR Technologies hit its 20% upper circuit on Tue 1 Dec (Rs 5,873 to Rs 7,047.50; Rs 910 crore traded) after Bloomberg reported SpaceX plans Bloom Energy fuel cells for a Texas AI data centre; Bloom is MTAR's largest customer (over 55% of revenue, Angel One). The same day MTAR said it 'is not involved in the reported SpaceX and Bloom Energy deal' (Business Upturn). A stock that flew on Musk's name and a company saying 'not us': a strong runner-up shape, but E16 named MTAR, so it would be a follow-up. Sources: https://www.angelone.in/news/stocks/mtar-technologies-share-price-hits-20-upper-circuit-after-report-links-spacex-to-bloom-energy-fuel-cells and https://businessupturn.com/finance/stock-market/mtar-technologies-clarifies-it-is-not-involved-in-reported-spacex-and-bloom-energy-deal-after-shares-rally-over-19/
-- Markets: Sensex -538 to 84,483 and Nifty -257 to 25,893 on Tue 1 Dec, profit-taking after November's rally, crude up (ETV Bharat, Kotak Neo). The RBI's policy meeting runs 2-4 Dec, decision Friday: EMIs and loans are rested, so only as a market story. Monomark Engineering's IPO opens today (2-4 Dec, Rs 60-65); trackers quote a GMP, which SEBI calls unofficial, so no listing forecast.
-- Tracker: Tata Sons' listing clearance (RISING) and gold's fall (RISING) stay on the board; Anthropic and Tata Steel-APL Apollo are in today's three. Checked and dropped: the Greater Noida PNB Rs 35 crore story (late October), The Ken on HDFC and Kotak AI agents (3 Nov, too old for the deep lane), SEBI's Rs 21.9 lakh settlement with Varun Beverages over late disclosures (too small).
-- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits this morning: 25 (three outlier searches, two YouTube searches). Deccan Herald, Business Today Malaysia and Anthropic's investor page refused or returned no data to this machine's fetcher; their figures were taken from other pages that opened.
+- Markets: Sensex -852 to 83,630.69 (-1.01%) and Nifty -0.86% to 25,670 on Wed 2 Dec, a second day down; IT -2.24%; crude up after attacks on tankers in the Persian Gulf (Kotak Neo, https://www.kotakneo.com/news/market-news/sensex-nifty-close-lower-for-second-day/). The RBI's policy decision is due Fri 4 Dec (meeting 2-4 Dec; repo 5.50% after October's hike): EMIs and loans are rested, so only as a market story.
+- Tracker: Tata Sons' listing (HOT on YouTube, best 15,266 views/hr) has no new turn since the 30 Nov board vote; RBI roadmap due 11 Dec. Tata Steel-APL Apollo (yesterday's pick) FLAT. Gold's fall still HOT on YouTube. SpiceJet window ends 7 Dec. Retired today: YES Bank AT1.
+- Checked and dropped: a proxy adviser's claim that the Inox Clean Energy hive-off short-changed public shareholders by Rs 53,000 crore (Moneylife headline, 2 Dec): no page that opened here confirms the figure; worth a look if Akhilesh wants a governance story. IPOs open: Monomark Engineering and Swara Baby Products (2-4 Dec); trackers' GMPs are unofficial per SEBI.
+- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits this morning: 35 (three outlier searches, three YouTube searches, one keyword check). Business Standard, Business Today and Zee Business refused this machine's fetcher; their figures were checked against pages that opened.
 
 ## Where we stand
 
