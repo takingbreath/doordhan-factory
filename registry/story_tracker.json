@@ -4319,6 +4319,20 @@
      "yt_best_vph": 496,
      "yt_top": "5 Fastest Growing Midcap Stocks for 2027 (71,391 views in 144h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 10,
+     "yt_week_views": 41662,
+     "yt_best_vph": 190,
+     "yt_top": "Stocks To Buy: Cupid Share Price Target ₹480? Groww में आएगी जबरदस्त त (9,138 views in 48h)",
+     "google_trending": [
+      "karunya plus kerala lottery results 2000+"
+     ]
     }
    ]
   },
@@ -10511,6 +10525,18 @@
      "yt_best_vph": 1843,
      "yt_top": "Unkahi: SpiceJet की मुश्किल बढ़ी, घाटे में चल रही Airline क्या बंद हो  (44,221 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "RISING",
+     "news_1d": 72,
+     "news_7d": 100,
+     "momentum_pct": 72,
+     "yt_week_videos": 9,
+     "yt_week_views": 23226,
+     "yt_best_vph": 558,
+     "yt_top": "SpiceJet कर्ज में डूबी? जमीन पर खड़े कई विमान, आया सबसे बड़ा संकट! | B (13,382 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -10521,7 +10547,7 @@
    "first_seen": "2026-11-19",
    "lane": "deep",
    "window_until": "2026-12-03",
-   "status": "active",
+   "status": "retired",
    "notes": [],
    "readings": [
     {
@@ -10695,8 +10721,24 @@
      "yt_best_vph": 428,
      "yt_top": "100 Shares Buy & Get 500 Free? Huge Bonus Share Offer | Stock Market N (51,311 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": 1,
+     "momentum_pct": 100,
+     "yt_week_videos": 16,
+     "yt_week_views": 94434,
+     "yt_best_vph": 890,
+     "yt_top": "IREDA, HAL, NSE, Urban Comp., Adani Power, Apollo Micro, Afcons के Sto (21,359 views in 24h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-04",
+    "reason": "past its window"
+   }
   },
   {
    "id": "bis-hallmark-cag",
@@ -11013,6 +11055,18 @@
      "yt_best_vph": 3786,
      "yt_top": "Team LLA's Financial Condition - Bad Loans, Chit Funds (90,862 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 12,
+     "yt_week_views": 178555,
+     "yt_best_vph": 2598,
+     "yt_top": "Don't Start Your SIP In 2027 Until You Watch This! Long-Term Investing (62,363 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -11260,6 +11314,18 @@
      "yt_week_views": 0,
      "yt_best_vph": 0,
      "yt_top": "",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 7,
+     "momentum_pct": 0,
+     "yt_week_videos": 9,
+     "yt_week_views": 3118,
+     "yt_best_vph": 64,
+     "yt_top": "NSE MTF Book Rises 1.75% MoM To ₹1.46 Lakh Crore; RIL & Jio Platforms  (1,537 views in 24h)",
      "google_trending": []
     }
    ]
@@ -12089,6 +12155,18 @@
      "yt_best_vph": 8887,
      "yt_top": "இந்தியாவுக்குள் வந்த 4 ஆயிரம் கோடி - களமிறங்கிய ED : Breaking News & A (213,299 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 7,
+     "yt_week_views": 357703,
+     "yt_best_vph": 4939,
+     "yt_top": "இந்தியாவுக்குள் வந்த 4 ஆயிரம் கோடி - களமிறங்கிய ED : Breaking News & A (237,049 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -12099,7 +12177,7 @@
    "first_seen": "2026-11-26",
    "lane": "hot",
    "window_until": "2026-12-20",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "revived 25 Nov; FY26 loss Rs 2,792 cr"
    ],
@@ -12191,8 +12269,24 @@
      "yt_best_vph": 39,
      "yt_top": "IPO News Latest | 2027 के 7 Mega IPOs | PhonePe, Zepto, Razorpay, Make (3,767 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 3,
+     "momentum_pct": 0,
+     "yt_week_videos": 8,
+     "yt_week_views": 176555,
+     "yt_best_vph": 1417,
+     "yt_top": "The real reason Flipkart 'Fired' its CEO! (170,000 views in 120h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-04",
+    "reason": "COLD on 2 checks running"
+   }
   },
   {
    "id": "gold-crash-nov",
@@ -12296,6 +12390,18 @@
      "yt_week_views": 966123,
      "yt_best_vph": 7768,
      "yt_top": "Gold Prices Drop in Pakistan | Gold Prices Crash | Gold & Silver Rate  (186,435 views in 24h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "HOT",
+     "news_1d": 34,
+     "news_7d": 100,
+     "momentum_pct": 34,
+     "yt_week_videos": 9,
+     "yt_week_views": 1649946,
+     "yt_best_vph": 12903,
+     "yt_top": "தங்கம் வாங்கப் போறீங்களா?.. செம Good News | Gold Rate | Gold Price Tod (619,359 views in 48h)",
      "google_trending": []
     }
    ]
@@ -12401,6 +12507,18 @@
      "yt_best_vph": 2301,
      "yt_top": "Tata Steel-APL Apollo Deal: ₹28,000 करोड़ की डील रद्द! निवेशकों के दबा (55,214 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "FLAT",
+     "news_1d": 7,
+     "news_7d": 66,
+     "momentum_pct": 11,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
     }
    ]
   },
@@ -12493,6 +12611,18 @@
      "yt_best_vph": 1736,
      "yt_top": "The real reason Flipkart 'Fired' its CEO! (166,674 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "HOT",
+     "news_1d": 38,
+     "news_7d": 48,
+     "momentum_pct": 79,
+     "yt_week_videos": 14,
+     "yt_week_views": 316597,
+     "yt_best_vph": 3925,
+     "yt_top": "CEO गया, IPO अटका… क्या Flipkart से Walmart का भरोसा उठ गया? | Kalyan  (94,190 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -12583,6 +12713,18 @@
      "yt_best_vph": 740,
      "yt_top": "Has QQQI Been Dethroned by GPIQ? (17,748 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 15,
+     "yt_week_views": 85325,
+     "yt_best_vph": 486,
+     "yt_top": "Die BESTEN Wachstumsaktien so billig wie seit Jahren nicht mehr (11,670 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -12662,6 +12804,18 @@
      "yt_best_vph": 463,
      "yt_top": "Forgotten Bank Account? Recover Your Money Through UDGAM! (55,563 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 9,
+     "momentum_pct": 0,
+     "yt_week_videos": 9,
+     "yt_week_views": 39285,
+     "yt_best_vph": 480,
+     "yt_top": "I Built a Grok Bot That Hunts for Money Every Day (Free Bot) (34,582 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -12723,7 +12877,8 @@
     "sent 29 Nov, 8/10; E15 follow-up",
     "2026-12-01: record close $106.45 on 30 Nov; MSCI inclusion; pretraining delay",
     "2026-12-02: 1 Dec close $110.76, highest since listing; +50% from 25 Nov low",
-    "2026-12-03: 2 Dec close $111.78, fifth straight gain, highest close since listing"
+    "2026-12-03: 2 Dec close $111.78, fifth straight gain, highest close since listing",
+    "2026-12-04: 3 Dec close $121.04 (+8.28%), record, above day-one high; pick"
    ],
    "readings": [
     {
@@ -12780,6 +12935,19 @@
      "yt_top": "Anthropic AI Stock Price SOARS - AI Skeptics Are Proven WRONG (83,898 views in 24h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-04",
+     "label": "FLAT",
+     "news_1d": 2,
+     "news_7d": 11,
+     "momentum_pct": 18,
+     "yt_week_videos": 12,
+     "yt_week_views": 181077,
+     "yt_best_vph": 1798,
+     "yt_top": "Anthropic AI Stock Price SOARS - AI Skeptics Are Proven WRONG (86,321 views in 48h)",
+     "google_trending": [],
+     "desk_score": 9.0
     }
    ]
   },
@@ -12822,6 +12990,18 @@
      "yt_week_views": 509904,
      "yt_best_vph": 15266,
      "yt_top": "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्य (366,383 views in 24h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "HOT",
+     "news_1d": 4,
+     "news_7d": 37,
+     "momentum_pct": 11,
+     "yt_week_videos": 15,
+     "yt_week_views": 577140,
+     "yt_best_vph": 8802,
+     "yt_top": "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्य (422,501 views in 48h)",
      "google_trending": []
     }
    ]
@@ -12866,6 +13046,18 @@
      "yt_best_vph": 949,
      "yt_top": "Encube Ethicals IPO Review | Encube IPO Latest GMP | Monomark engineer (22,775 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "RISING",
+     "news_1d": 19,
+     "news_7d": 41,
+     "momentum_pct": 46,
+     "yt_week_videos": 12,
+     "yt_week_views": 86470,
+     "yt_best_vph": 2857,
+     "yt_top": "Monomark Engineering VS Encube Ethicals VS Matangi Rubber IPO VS Integ (68,564 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -12896,6 +13088,18 @@
      "yt_best_vph": 217,
      "yt_top": "Singapore Airlines I Boeing 777-300ER | New York to Singapore via Fran (20,789 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-04",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 5,
+     "momentum_pct": 0,
+     "yt_week_videos": 7,
+     "yt_week_views": 66984,
+     "yt_best_vph": 1103,
+     "yt_top": "Air India Gets Lifeline From Singapore Air: Can Tata Save Its Airline? (26,462 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -12914,6 +13118,18 @@
     {
      "date": "2026-12-03",
      "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-04",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 12,
+     "yt_week_views": 764840,
+     "yt_best_vph": 7774,
+     "yt_top": "Stock Market Timings Changed! Market to Open at Night? Big Update (559,755 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -12932,6 +13148,54 @@
     {
      "date": "2026-12-03",
      "desk_score": 5.0
+    },
+    {
+     "date": "2026-12-04",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 5,
+     "yt_week_views": 409964,
+     "yt_best_vph": 16796,
+     "yt_top": "The New “Buy Now, Pay Later” Trap Coming For Your Rent (403,106 views in 24h)",
+     "google_trending": []
+    }
+   ]
+  },
+  {
+   "id": "buffett-dies-96",
+   "title": "Warren Buffett dies at 96",
+   "query": "Warren Buffett|वॉरेन बफेट",
+   "first_seen": "2026-12-04",
+   "lane": "hot",
+   "window_until": "2026-12-05",
+   "status": "active",
+   "notes": [
+    "sent 4 Dec, 7/10"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-04",
+     "desk_score": 7.0
+    }
+   ]
+  },
+  {
+   "id": "razorpay-udrhp-fraud",
+   "title": "Razorpay UDRHP: Rs 77 cr cyber frauds; RBI net worth Rs 190 cr vs Rs 737 cr",
+   "query": "Razorpay IPO|रेजरपे आईपीओ",
+   "first_seen": "2026-12-04",
+   "lane": "deep",
+   "window_until": "2026-12-18",
+   "status": "active",
+   "notes": [
+    "sent 4 Dec, 8/10, via Morning Context"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-04",
+     "desk_score": 8.0
     }
    ]
   }
