@@ -1,135 +1,130 @@
-# Doordhan desk research — Fri 04 Dec 2026
+# Doordhan desk research — Sat 05 Dec 2026
 
-Session: https://claude.ai/code/session_01PasrAr3D64DPzVRpRv5dqJ
+Session: https://claude.ai/code/session_01PasrAss7BrpyatThyQzY3G
 
-**Pick: story 1.** This week's plan's ride #1 has its biggest turn yet. Anthropic closed at $121.04 on Thu 3 Dec (+8.28%), its sixth straight gain and a record close, above the $115.10 day-one high for the first time. That means every Indian who bought on day one, at any price, is now in profit; eight days ago the stock was at $73.85, 11% below its $83 IPO price. The known name is in frame one (Claude's logo), E15's 12,700 viewers were promised this follow-up, and there is still no Hindi or Hinglish Short on the rebound (the best Indian-region YouTube result since 2 Dec has 245 views). Dated peg: 303 million shares unlock on 15 Dec. Bets it can carry: the split-screen opener (a real headline, Crypto Briefing's 'Anthropic shares rise 9.3% to record high of $122.18 after IPO slump', over the presenter) and a line worth sending (to the friend who sold in the dip).
+**Pick: story 1.** This week's plan's ride #1 has two new turns at once. Nasdaq said on Thu 3 Dec (8 pm ET) that Anthropic joins the Nasdaq-100 before the open on Mon 21 Dec, by the Fast Entry rule (as few as 15 trading days after listing, against the usual three months); J.P. Morgan estimated index funds must buy about $12.7 billion of the stock. Then on Fri 4 Dec it closed at another record, $126.00 (+4.10%), 52% above its $83 IPO price, with a new high of $128.27. The Indian stake nobody has said out loud: Indian Nasdaq-100 funds (Motilal Oswal's Nasdaq 100 ETF and its fund of funds track the index) should end up holding Anthropic too, so people who never bought it will own a slice. No Hindi or Hinglish video on the Nasdaq-100 news (vidIQ YouTube, India region, since 3 Dec: zero results). Known name in frame one (Claude's logo), and E15's 12,700 viewers were promised this follow-up. Bets: split-screen opener (Yahoo Finance's headline 'Anthropic Stock Hits a Record as It Gets Fast-Tracked Into the Nasdaq-100' over the presenter) and a line worth sending (to the friend with a Nasdaq-100 SIP).
 
-Runner-up: 3 (deep lane): Razorpay's updated IPO papers, filed this week, say it lost about Rs 77 crore to two cyber frauds in Oct-Nov 2026, and the RBI put its payments arm's net worth at Rs 190 crore against the Rs 737 crore Razorpay claimed. Almost nobody has made it (best YouTube result 7.2K views, none on the filing). 2: Warren Buffett died on Tue 1 Dec at 96: the hottest money story of the week, but every big Indian finance creator posted on 2 Dec, so it needs an angle nobody took. The RBI's rate decision comes at 10:00 IST today, after this email: if it surprises (50 bps, or no hike), it may beat all three; Akhilesh can ask here for the numbers once it is out.
+Runner-up: 2: Gold and silver had a 'Black Friday' on 4 Dec, the day the RBI surprised with a 50 bps hike to 6%: MCX gold -2.7%, silver -6%, and Indian gold is now about 30% below its January record. Gold leads the Indian money outliers for a seventh week, and the next date that moves it is the US Fed on Wed 9 Dec. 3 (deep lane): The Morning Context (2 Dec) says the IPO pitch of Garuda Aerospace, the drone maker MS Dhoni invested in, 'has some holes'; nobody has made it, but the visible facts are thin.
 
-## 1. Anthropic closes at a record $121.04, above its day-one high for the first time: every day-one buyer is now in profit; 303 million shares unlock on 15 Dec
+## 1. Anthropic gets fast-tracked into the Nasdaq-100 (from 21 Dec) and closes at another record, $126: Indian Nasdaq-100 funds will end up owning it
 
-Hot lane (tracked since 29 Nov; this week's plan's ride #1; new turn today) · New turn (record close, sixth straight gain); trends.py FLAT on the tracker phrase, but no Indian Short on the rebound · **9/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `anthropic-back-above-ipo`
+Hot lane (tracked since 29 Nov; this week's plan's ride #1; two new turns today) · New turn (Nasdaq-100 entry announced 3 Dec; record close 4 Dec); trends.py COLD on the phrase, but no Hindi or Hinglish video on it · **9/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `anthropic-back-above-ipo`
 
-Window: Fri 4 to Mon 7 Dec while the record is the news; the 15 Dec unlock is the next peg.
+Window: Sat 5 to Thu 10 Dec; Nasdaq names any stock leaving the index after the close on Fri 11 Dec; lock-up ends 15 Dec; it joins the index 21 Dec.
 
 ### What's happening
-- New since yesterday: ANT closed at $121.04 on Thu 3 Dec, up $9.26 (+8.28%), its sixth straight gain and a record close. Day's range $115.50-$123.20; $123.20 is the new all-time intraday high.
-- That close is above the $115.10 day-one intraday high, the first time the stock has finished a day there. Anyone who bought on day one, even at the top, is now in profit (desk's arithmetic: $121.04 is 5% above $115.10).
-- The turn: $73.85 low on 25 Nov, 11% below the $83 IPO price. Since then +64% (desk's arithmetic). The close is 46% above the IPO price. Market value about $1.63-1.66 trillion.
-- Ahead: up to 303 million shares come out of lock-up on 15 Dec (sent on 2-3 Dec; another source says 299 million).
-- Indian interest (context, sent earlier): Anthropic was 40% of INDmoney's orders on day one and among the most-traded US stocks on Groww.
+- New: Nasdaq announced at 8 pm ET on Thu 3 Dec that Anthropic (ANT) will become a Nasdaq-100 component before the market opens on Mon 21 Dec. It goes in under the Fast Entry rule, which lets a new listing join after as few as 15 trading days instead of the usual three full months. The stock it replaces is not yet named; the full results come after the close on Fri 11 Dec.
+- Index-tracking funds must then buy the stock: J.P. Morgan (1 Dec note) estimated about $12.7 billion; another estimate puts it near $6 billion, of which about $4.5 billion from Invesco's QQQ.
+- New: ANT closed at a record $126.00 on Fri 4 Dec, up $4.96 (+4.10%), after a day's range of $111.52-$128.27 ($128.27 is the new all-time high). Market value about $1.72 trillion. That close is 52% above the $83 IPO price and 71% above the $73.85 low of 25 Nov (desk's arithmetic).
+- The Indian angle (desk's inference, to check with the fund house): Motilal Oswal's Nasdaq 100 ETF (MON100 on NSE) tracks the Nasdaq-100 TRI, and its fund of funds invests in that ETF. A fund that tracks the index should hold Anthropic once it joins, so Indians with a Nasdaq-100 SIP will own some without ever buying it.
+- Next dates: up to 303 million shares come out of lock-up on 15 Dec, another 303 million on 5 Jan and 353 million on 19 Jan.
 
 ### The curiosity gap
-- On 25 Nov Indians who bought Anthropic on day one were down as much as 36%. Eight trading days later, every one of them is in profit. What happened in between, and what do the people who sold in the dip feel now?
-- Up to 303 million locked shares can be sold from 15 Dec. Who holds them, and why does the date matter to someone who owns a few shares through Groww?
+- A lot of Indians who never bought Anthropic are about to own it: anyone with a Nasdaq-100 fund. How does a company get into the world's tech index four weeks after listing, and who pays for the $12.7 billion of buying?
+- Six days before the index buyers arrive, the first 303 million locked shares can be sold. Which date wins: 15 Dec or 21 Dec?
 
 ### How hot it is
-- trends.py (tracker phrase 'Anthropic share'): FLAT (2 of 11 news items today; YouTube this week 181K views, best 1,798/hr).
-- vidIQ YouTube (IN region, since 2 Dec, by views): every result is tiny. The best is an English Short at 245 views; no Hindi or Hinglish video on the record.
-- vidIQ keyword 'anthropic share price' (India): about 3,700 searches a month, competition 54.
-- vidIQ Instagram/TikTok outliers since 27 Nov (Indian money): none on Anthropic; the week's Indian outliers are gold (6 of 10) and a Korea-crash split screen.
+- trends.py 'Anthropic Nasdaq 100': COLD (8 news items, all today; 2 YouTube videos this week, 124 views). 'Anthropic share': COLD (1 of 8 news items today), but YouTube this week has 15 videos and 264K views, best 2,098/hr (an English video, 'Anthropic AI Stock Soars Past $120', 50K views in 24 h).
+- vidIQ YouTube (India region, since 3 Dec, 'Anthropic share Nasdaq 100 Hindi', by views): no results at all.
+- vidIQ Instagram outliers since 29 Nov (Indian money): none on Anthropic; the week's Indian outliers are gold and gold-loan auctions, the Groww ₹12.7 lakh story, bank minimum-balance penalties and IPOs (Encube Ethicals, 'the Soframycin company', 39x).
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [Market News by Phantom (YouTube Shorts, 10 subs, English)](https://www.youtube.com/watch?v=ppN4mVdzMMU) | Anthropic hits new all-time high, $119 premarket | 245 | - | 3 Dec |
-| [1분썰배달 (YouTube Shorts, 27.6K subs, Korean)](https://www.youtube.com/watch?v=26DJIhq6WSc) | Anthropic +15.86% to $106.45 although it delayed pretraining: why? | 18.5K | - | 1 Dec |
-| [@shubh_technical_research (Instagram, 37.8K followers)](https://www.instagram.com/reel/DgSefPnzb-O) | Split screen: a Korean news clip over the creator, 'Korea Crash! India Next?' (adjacent: a foreign market move told to Indians) | 373.6K | 40.9x | 28 Nov |
+| [@shubh_technical_research (Instagram, 37.8K followers)](https://www.instagram.com/reel/DgSefPnzb-O) | Adjacent shape (no Indian reel on the Nasdaq-100 entry yet): split screen, a foreign news clip over the creator, 'Korea Crash! India Next?' | 373.6K | 40.9x | 28 Nov |
 
-_No Indian creator has made the record, or the 'every day-one buyer is now in profit' turn. Missing: the follow-up for the Indians who bought, and for those who sold at the bottom, with the 15 Dec date._
+_Nobody in India has made the Nasdaq-100 entry, and nobody has made the 'your Nasdaq-100 fund will own it' turn. Missing: the stake for the Indian who never bought Anthropic, with the 15 Dec and 21 Dec dates._
 
 ### Facts and sources
-- Close $121.04 on 3 Dec (+$9.26, +8.28%) from $111.78; day's range $115.50-$123.20; 52-week range $73.85-$123.20; market cap $1.66T. — [StockAnalysis, checked 4 Dec 2026](https://stockanalysis.com/stocks/ant/)
-- Record high, sixth straight session, erasing first-week losses; IPO $83 (18 Nov); low $73.85 (25 Nov); day one opened $111.50, high ~$115.10, closed $97.17; ~48% above IPO; market cap ~$1.63T. Reports the close as $122.18 (+9.3%). — [Crypto Briefing, 3 Dec 2026](https://cryptobriefing.com/anthropic-shares-record-high-after-ipo-slump)
-- Lock-up: up to 303 million shares on 15 Dec (174M Class A, 129M Class N); another source says 299 million. — [Admiral Markets (context, sent 2-3 Dec)](https://admiralmarkets.com/analytics/traders-blog/anthropic-lock-up-expiration-dates-ant-stock)
+- Close $126.00 on 4 Dec (+$4.96, +4.10%) from $121.04; day's range $111.52-$128.27; 52-week range $73.85-$128.27; market cap $1.72T. — [StockAnalysis, checked 5 Dec 2026](https://stockanalysis.com/stocks/ant/)
+- Nasdaq announcement 8 pm ET 3 Dec; joins before the open on 21 Dec; Fast Entry rule, as few as 15 trading days vs three full months; removals announced after the close on 11 Dec; J.P. Morgan estimate about $12.7 billion of index buying; IPO $83; low $73.85 on 25 Nov; 3 Dec close $121.04, high $123.20. — [24/7 Wall St., 4 Dec 2026](https://247wallst.com/investing/2026/12/04/anthropic-stock-hits-a-record-as-it-gets-fast-tracked-into-the-nasdaq-100/)
+- Headline for the split screen: 'Anthropic Stock Hits a Record as It Gets Fast-Tracked Into the Nasdaq-100'; a second estimate of about $6 billion of passive buying, $4.5 billion from QQQ; lock-ups 303M on 15 Dec, 303M on 5 Jan, 353M on 19 Jan. — [Yahoo Finance (24/7 Wall St. syndication) and search summary, 4 Dec 2026](https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-hits-record-gets-125738074.html)
+- Motilal Oswal Nasdaq 100 ETF seeks returns that correspond to the Nasdaq 100 TRI; the Nasdaq 100 Fund of Fund invests in that ETF. — [Motilal Oswal Nasdaq 100 FoF scheme information document (context)](https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/sid/2026/may/SID%20-%20Motilal%20Oswal%20Nasdaq%20100%20Fund%20of%20Fund.pdf)
 
 ### Watch out
-- Sources differ on the close: StockAnalysis (exchange close, 4 pm) says $121.04, +8.28%; Crypto Briefing says $122.18, +9.3%. Use $121.04, or say 'about $121'.
-- 'Every day-one buyer is in profit' holds for the close against the $115.10 day-one high; it does not count fees or the rupee's move.
-- No 'buy before or after the unlock' call, no price targets or analyst ratings (SEBI price-data rule), no chart with price levels.
+- 'Indian Nasdaq-100 funds will own Anthropic' is the desk's inference from how index funds work; no source says it yet. Say 'funds that track the index' or confirm with Motilal Oswal's December portfolio before naming the fund.
+- Indian overseas funds have at times paused fresh subscriptions under the RBI's overseas limit; don't tell viewers they can start a SIP today without checking.
+- Index-buying estimates differ ($6 billion vs $12.7 billion); give the source with the figure.
+- No 'buy before 21 Dec' or 'sell before 15 Dec' call, no price targets or analyst ratings (SEBI price-data rule), no chart with price levels.
 
-## 2. Warren Buffett dies at 96 (Tue 1 Dec): the world's best-known investor, who still lived in the house he bought for $31,500
+## 2. Gold and silver's 'Black Friday' on RBI hike day: MCX gold -2.7%, silver -6%; Indian gold now about 30% below January's record, and lenders are sending auction notices
 
-Hot lane (new) · HOT (trends.py: 19 of 60 news items today; YouTube 3.2M views this week, best 16,676/hr); every big Indian finance creator posted on 2 Dec · **7/10** (momentum 3/3, stake 1/1, shareability 1/2, gap 0/2, known name 2/2) · tracker id `buffett-dies-96`
+Hot lane (tracked since 26 Nov; this week's plan's ride #3; new turn today) · HOT (tracker: gold rate HOT, rising; 'gold loan auction' HOT); gold leads the Indian money outliers for a seventh week · **8/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 1/2) · tracker id `gold-crash-nov`
 
-Window: Fri 4 to Sat 5 Dec; it is already three days old.
+Window: Sat 5 to Tue 8 Dec; the US Fed decides on Wed 9 Dec; DCB Bank's auctions are on 10-11 Dec.
 
 ### What's happening
-- Berkshire Hathaway said on Tue 1 Dec that Warren Buffett, its chairman emeritus, had died peacefully at 96. No cause was given.
-- He had already handed over: Greg Abel became CEO (Buffett announced in May 2025 he would step down), and his son Howard Buffett now chairs the board.
-- He pledged to give away 99% of his fortune, and bought his Omaha home in 1957 for $31,500 (ABC; other reports say 1958).
-- Berkshire's well-known holdings: 400 million Coca-Cola shares (30 Sept filing); See's Candies, bought in 1972 for $25 million, earned more than $2 billion pretax by 2019.
+- On Fri 4 Dec, MCX gold fell Rs 3,531 (2.72%) to about Rs 1,26,282 per 10 g and MCX silver fell Rs 9,416 (6%) to about Rs 1,53,708 per kg (1:18 pm). Goodreturns called it 'Black Friday for bullion'.
+- Same morning, the RBI raised the repo rate by 50 bps to 6%, more than most expected (five of six MPC members voted for 50; Nagesh Kumar for 25). The reasons the market gave for gold's fall: a strong dollar (index near 105, a sixth straight weekly gain) and a US Fed hike priced as near-certain on Wed 9 Dec.
+- India's 24-carat gold is about Rs 1.25 lakh per 10 g, against a peak of about Rs 1.80 lakh in January (spot gold's record: $5,417 on 28 Jan). That is roughly 30% down in India and nearly 35% for spot gold to 20 Nov.
+- Knock-on (shown, not the angle; loans are a rested topic): with the fall, gold loans are breaching their loan-to-value caps, and Muthoot, Manappuram, Bajaj Finance, Fedbank and DCB Bank have sent or advertised auction notices (DCB's on 10-11 Dec). Three of this week's top Indian outliers are on it.
 
 ### The curiosity gap
-- The richest investor of his age lived in a $31,500 house until the end. What did he actually do with the money, and who gets it now?
-- See's Candies cost $25 million in 1972 and earned more than $2 billion. What's the Indian version of a business you never sell?
+- India raised interest rates and gold fell the same morning. Why does a stronger dollar and an American meeting on Wednesday move the price of your mother's jewellery?
+- Gold was the 'safe' asset everyone bought in January. It is now about 30% lower. Who sold, and what has to happen on 9 Dec?
 
 ### How hot it is
-- trends.py 'Warren Buffett death': HOT (19 news items today, 60 this week; 17 YouTube videos this week, 3.2M views, best 16,676/hr).
-- vidIQ YouTube (IN region, Shorts since 1 Dec): an English Short at 1.86M (5,196x its channel), 'Died with $157 billion, still lived in a $31,500 house' at 1.26M; ABP Live's Hindi video at 630K.
-- vidIQ Instagram (Indian money creators, since 1 Dec): @abhishekkarofficial 1.1M, @_anujsinghal 524K, @cryptowalaindia 219K, @tanushriexplains 207K, all at 1-7x their usual: the big accounts covered it and it did ordinary numbers for them.
+- trends.py 'gold price today': HOT (41 of 100 news items today; YouTube this week 7.8M views, best 137,234/hr). Tracker 'gold rate': HOT, rising. 'gold loan auction': HOT (2 of 6 today; best Short 6,926/hr, 166K in 24 h).
+- vidIQ YouTube (India region, Shorts since 3 Dec, 'gold silver crash today'): only one small Marathi Short (197 views) on the day itself.
+- vidIQ Instagram outliers since 29 Nov (Indian money): 5 of the top 10 are gold: gold-loan auctions three times (180.9x, 81.4x, 43.8x), Bank of America's 'gold could fall to Rs 98,000' (97.9x), and 'buy 1 gram a month' (410x).
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@abhishekkarofficial (Instagram, 3.8M followers)](https://www.instagram.com/reel/DgbYKySvru7) | Talking-head tribute: 'King of investing, RIP' | 1.1M | 1.1x | 2 Dec |
-| [@cryptowalaindia (Instagram, 764K followers)](https://www.instagram.com/reel/DgcPSBBIGcB) | Split screen: 'Warren Buffett is gone: 6 lessons for every investor' | 219.5K | 2.7x | 2 Dec |
-| [@tanushriexplains (Instagram, 281K followers)](https://www.instagram.com/reel/DgbdiJ8IWbw) | Split-screen biography: first stock at 11, sold it too early | 207.3K | 6.5x | 2 Dec |
-| [Star Tales Revealed (YouTube Shorts, 5.3K subs)](https://www.youtube.com/watch?v=72eYDuzEn98) | 'Died with $157 billion, yet lived in a $31,500 house' | 1.26M | 27x | 2 Dec |
+| [@noidawalatrader_ (Instagram, 2.8K followers)](https://www.instagram.com/reel/DgeZtB5o8SC) | 'Bank Auctioning India's Gold': talking head with the DCB Bank news clipping overlaid | 665.3K | 180.9x | 3 Dec |
+| [@anubhavxfinance (Instagram, 9.5K followers)](https://www.instagram.com/reel/DgewSA5zAUY) | 'BREAKING: gold falls 28%, lenders start auctioning pledged gold', split screen with charts | 641.3K | 81.4x | 3 Dec |
+| [@growupcapital_1 (Instagram, 4.3K followers)](https://www.instagram.com/reel/DgXgKKDJIIo) | Faceless motion graphics: Bank of America says gold could fall to Rs 98,000, opposing forecasts | 617.4K | 97.9x | 30 Nov |
+| [@crypto.asad (Instagram, 152.6K followers)](https://www.instagram.com/reel/DgfZzIwzIa9) | Split screen: 'Sona girvi rakhke', auction dates by lender | 331.9K | 43.8x | 3 Dec |
+| [Trade With Detail (YouTube Shorts, 610 subs, Marathi)](https://www.youtube.com/watch?v=Sot2G9VvzCc) | 'Gold crash or rally? RBI policy and US jobs data' (before the decision) | 197 | 5.1x | 4 Dec |
 
-_Tribute and 'lessons' reels are done. The one shape that broke out far above its channel is the contrast (the $31,500 house against the fortune). Missing: an Indian-rupee angle nobody has taken._
+_The breakouts are small accounts (3K-10K followers) at 80-180x, so the idea is carrying them. Everyone made the auction angle; nobody has made Friday's fall on RBI day, or the 9 Dec Fed date as the next thing that moves gold._
 
 ### Facts and sources
-- Died on Tue 1 Dec, age 96, 'passed away peacefully'; pledged 99% of his fortune; bought his Omaha home in 1957 for $31,500. — [ABC News, 1 Dec 2026](https://abcnews.com/US/warren-buffett-legendary-investor-philanthropist-dies-age-96/story?id=138581758)
-- Death on 1 Dec at 96; See's Candies bought 1972 for $25 million, more than $2 billion pretax by 2019; 400 million Coca-Cola shares; Abel worked with him 27 years. — [Food World News, 3 Dec 2026](https://www.foodworldnews.com/articles/82052/20261203/warren-buffett-dies-berkshire-food-brands.htm)
+- MCX gold -Rs 3,531 (2.72%) to about Rs 1,26,282/10 g; MCX silver -Rs 9,416 (6%) to about Rs 1,53,708/kg at 1:18 pm on 4 Dec; dollar index near 105, sixth weekly gain; Fed 25 bp hike on 9 Dec priced near-certain. The headline says Rs 3,600 and Rs 9,600; the feed figures are used. — [Goodreturns live, 4 Dec 2026](https://goodreturns.in/news/gold-silver-rate-today-live-4-december-2026-comex-mcx-gold-price-silver-price-24k-22k-18k-gold-rates-1551391.html)
+- India 24K peak about Rs 1.80 lakh/10 g (Jan 2026), now about Rs 1.25 lakh; spot record $5,417.21 on 28 Jan; spot down nearly 35% to 20 Nov; MCX Feb gold Rs 1,26,310, -2.7% (4 Dec, 1:44 pm); auction notices from Muthoot, Manappuram, Bajaj Finance, Fedbank; LTV caps 85/80/75%. — [Univest, updated 4 Dec 2026](https://univest.in/blogs/gold-price-crash-gold-loan-borrowers-ltv-limits-jewellery-auctions-zerodha-warning-december-2026)
+- RBI raised the repo rate 50 bps to 6% on 4 Dec; 5-1 vote (Nagesh Kumar for 25 bps); stance 'calibrated tightening'; inflation above the 6% upper tolerance; FY27 growth forecast raised to 7.5%. — [Upstox live blog, 4 Dec 2026](https://upstox.com/news/market-news/economy/rbi-mpc-meeting-live-updates-governor-sanjay-malhotra-speech-address-highlights-repo-rate-december-4-2026/liveblog-204453/)
 
 ### Watch out
-- The fortune ($144-170 billion) and his Berkshire stake (12.9%) appear only in reports whose pages refused this machine; check before using a number.
-- The house year differs: ABC says 1957, others 1958.
-- No 'buy Berkshire' or stock-pick framing; a death story needs a respectful tone, the joke never on him.
+- Sources differ on the record: Univest says about Rs 1.80 lakh; Business Today (2 Dec, page not opened by the desk) says Rs 1,75,340 on 29 Jan, and puts the fall at about 28%. Say 'about 30%' or use one source's pair.
+- Gold loans and auctions touch the rested topic (loans). They're here because three outliers rode them; the story's angle is gold's price and the 9 Dec date.
+- No buy, sell or 'wait to buy' call; no price targets (Bank of America's Rs 98,000 is a forecast, not ours); no chart with price levels.
 
-## 3. Razorpay's IPO papers: about Rs 77 crore lost to two cyber frauds in Oct-Nov; the RBI says its payments arm is worth Rs 190 crore, not the Rs 737 crore it claimed
+## 3. The Morning Context: the IPO pitch of Garuda Aerospace, the drone maker MS Dhoni backs, 'has some holes'
 
-Deep lane (The Morning Context, 3 Dec, 'In the run-up to the IPO, Razorpay's problems come into focus'; facts from the updated DRHP via MediaNama) · RISING (trends.py 'Razorpay IPO': 16 of 29 news items today); no video on the filing · **8/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 1/2) · tracker id `razorpay-udrhp-fraud`
+Deep lane (new; The Morning Context, 2 Dec) · Deep lane; COLD (1 news item this week); no reel on it · **6/10** (momentum 0/3, stake 1/1, shareability 1/2, gap 2/2, known name 2/2) · tracker id `garuda-aerospace-ipo`
 
-Window: Through mid-Dec while the updated papers are news; again when the price band comes (IPO reported for early 2027).
+Window: Until the IPO opens (date not announced); deep-lane default 19 Dec.
 
 ### What's happening
-- Razorpay has filed updated IPO papers with SEBI: a fresh issue of Rs 2,700 crore (less if a pre-IPO placement of up to Rs 540 crore happens) plus an offer for sale of up to 30.64 crore shares; no price band yet. Listing on BSE and NSE.
-- Fraud 1 (October 2026): someone got into a merchant account at its Malaysian arm, Razorpay Curlec, and diverted Rs 50.92 crore (MYR 21.67 million) through an unregulated payout service. Recovery is not assured.
-- Fraud 2 (November 2026): a misconfigured test environment in India was reachable from outside, and it allowed unauthorised payouts: a loss of about Rs 26 crore. Reported to the RBI; a CERT-In-empanelled audit was ordered.
-- RBI inspection (May 2026): Razorpay put its payments arm's net worth at Rs 736.53 crore; the RBI put it at Rs 190.06 crore, mainly over how convertible preference shares and deferred tax assets are counted. The RBI also noted gaps in merchant checks and a waiver of some KYC steps, including PAN verification.
-- Growth: India B2B gross profit growth slowed from 37.17% in FY25 to 21.44% in FY26, which Razorpay puts down to the real-money gaming ban and RBI curbs on rent payments.
+- The Morning Context (Muskaan Gupta, 2 Dec) says questions about Garuda Aerospace's manufacturing capability, its orders and the quality of its revenue could overshadow its deep-tech pitch before a planned Rs 750 crore raise from the public.
+- Context (older than a week, not for the headline): the Chennai drone maker pre-filed confidential draft papers with SEBI in April 2026 for an IPO of about Rs 1,000 crore (Rs 750 crore new shares plus Rs 250 crore sold by holders), seeking a Rs 4,000-5,000 crore valuation. MS Dhoni joined as investor and brand ambassador in 2022; its consumer drone is called 'Droni'.
+- Context (May 2026 pre-IPO analysis, one source): FY25 revenue about Rs 118 crore and profit about Rs 17 crore, but trade receivables about Rs 115 crore against cash of about Rs 4.6 crore, and three years of negative operating cash flow.
 
 ### The curiosity gap
-- The company whose checkout page most of us have paid through lost about Rs 77 crore of its own to hackers in two months, and it says so in the document it is selling shares with.
-- Razorpay says its payments arm is worth Rs 737 crore; the RBI says Rs 190 crore. Which number will IPO investors be paying for?
+- Dhoni's drone company says it makes money. A pre-IPO analysis says almost all of a year's revenue is still owed to it. What does it actually sell, and to whom?
+- Drone makers listed before it: what happened to them (ideaForge's FY25 revenue fell 49%)?
 
 ### How hot it is
-- trends.py 'Razorpay IPO': RISING (16 news items today, 29 this week, 55% today; 2 YouTube videos this week, 3,854 views).
-- vidIQ YouTube (IN region, since 26 Nov, by views): Angel One's three-IPO Short 7.2K; nothing else above 4K; nothing on the frauds or the RBI's number.
-- vidIQ Instagram outliers: none on Razorpay.
+- trends.py 'Garuda Aerospace IPO': COLD (1 news item this week; 1 YouTube video, 3,646 views, an IPO list).
+- No Instagram or YouTube reel on The Morning Context's findings.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [Angel One (YouTube, 4.3M subs)](https://www.youtube.com/watch?v=9oOyeSf0K5I) | Haldiram, Razorpay and PhonePe IPOs coming soon: what investors should know | 7.2K | 1.2x | 28 Nov |
-| [Finance Gyani (YouTube, 306K subs, Hindi)](https://www.youtube.com/watch?v=uQw7isNbAC4) | 2027's seven mega IPOs: PhonePe, Zepto, Razorpay... | 3.8K | - | 28 Nov |
-| [@the_tripti_soni (Instagram, 80K followers)](https://www.instagram.com/reel/DgXfGP6zc9e) | Split screen: 'Rs 12.7 lakh portfolio now Rs 84,500?', the Groww story (adjacent: a fintech app and your money) | 1.3M | 144x | 30 Nov |
 
-_Nobody has read Razorpay's papers out loud. Missing: the risk factors (the frauds and the RBI's number) told as the story, before the IPO hype starts._
+_Nobody has made it. Missing: everything; but the visible facts are thin until the RHP or the full article is read._
 
 ### Facts and sources
-- Updated DRHP: fresh issue Rs 2,700 crore (pre-IPO up to Rs 540 crore), OFS up to 30.64 crore shares; Rs 50.92 crore (MYR 21.67 million) diverted at Razorpay Curlec in Oct 2026; ~Rs 26 crore lost via a misconfigured test environment in Nov 2026; RBI May 2026 inspection: net worth Rs 736.53 crore claimed vs Rs 190.06 crore; B2B gross profit growth 37.17% FY25 to 21.44% FY26. — [MediaNama, 3 Dec 2026](https://www.medianama.com/2026/12/223-razorpay-files-updated-drhp-sebi/)
-- Headline: 'In the run-up to the IPO, Razorpay's problems come into focus' (paywalled; headline only, credit 'via The Morning Context' if used). — [The Morning Context, 3 Dec 2026](https://www.themorningcontext.com/)
+- Garuda Aerospace's IPO pitch 'has some holes': manufacturing capability, orders and revenue quality; plan to raise Rs 750 crore. — [The Morning Context, 2 Dec 2026 (paywalled; standfirst only)](https://themorningcontext.com/internet/garuda-aerospaces-ipo-pitch-has-some-holes)
+- Dhoni investor and brand ambassador since 2022; FY25 revenue Rs 117.7 cr, PAT Rs 17.3 cr; receivables Rs 114.8 cr; cash about Rs 4.6 cr; IPO about Rs 1,000 cr; target valuation Rs 4,000-5,000 cr. — [Sharescart pre-IPO analysis, 1 May 2026 (context only)](https://www.sharescart.com/unlisted-shares/articles/garuda-aerospace-unlisted-shares-a-pre-ipo-deep-dive)
 
 ### Watch out
-- Every number comes from one report of the filing (MediaNama); open the updated DRHP on SEBI's site before production. The headline's Rs 76 crore is Rs 50.92 crore plus about Rs 26 crore, so about Rs 77 crore.
-- The money lost was Razorpay's and its merchants' payouts, not shoppers' card money: don't imply viewers' payments were hacked.
-- The net worth gap is a disagreement over accounting (CCPS and deferred tax), not a finding of fraud; Razorpay is awaiting the RBI's response. No apply or skip call on the IPO.
+- Every number except the Rs 750 crore is older than a week and from an unlisted-share seller's blog; it needs the DRHP or a second source before it goes in a script.
+- Credit The Morning Context in the caption if the reel uses its findings; don't copy paywalled text.
+- Dhoni's photo: a real picture is allowed (CLAUDE.md rule 4); no words in his mouth.
 
 ## Stories we're tracking
 
@@ -137,34 +132,33 @@ Full board: research/desk/TRACKER.md
 
 | Story | Now | Direction | Day | Status |
 |---|---|---|---|---|
-| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | HOT | rising | 48 | active |
-| SpiceJet: Rs 5,500 cr raise vs Rs 1,522 cr mcap; shares +30% in a week amid cancellations (`spicejet-fundraise`) | RISING | rising | 16 | active |
-| 70% still in regular MF plans after direct default (`regular-plan-70pc`) | COLD | fading | 15 | active |
-| Record ₹1.53 lakh crore margin trading book; SEBI weighs a cap (`mtf-record-leverage`) | COLD | fading | 14 | active |
-| Rs 20,000 cr crypto forex chase; ED searched CoinDCX, Delta; no user protection (via The Ken) (`ken-crypto-20000cr`) | HOT | steady | 10 | active |
-| Gold falls 9.4% in nine days (`gold-crash-nov`) | HOT | rising | 9 | active |
-| Tata Steel-APL Apollo deal (`tata-steel-apl-apollo`) | FLAT | fading | 9 | active |
-| Flipkart CEO Kalyan Krishnamurthy exits; Walmart, kickback probe, IPO to 2028 (`flipkart-ceo-exit`) | HOT | rising | 8 | active |
-| $1 bn cap: Indians overpay for US-index ETFs (The Ken) (`us-etf-premium-cap`) | COLD | steady | 8 | active |
-| SC closes unclaimed-money PIL; Rs 86,917 crore in RBI's DEA Fund (`unclaimed-assets-sc`) | COLD | fading | 7 | active |
-| Anthropic back above $83 IPO price; 1 lakh Groww users; 15 Dec unlock (`anthropic-back-above-ipo`) | FLAT | fading | 6 | active |
-| Tata Sons board clears listing plan with casting vote; Noel Tata dissents; RBI roadmap due 11 Dec (`tata-sons-listing-cleared`) | HOT | steady | 4 | active |
-| Integris Medtech IPO (India's #2 stent maker) opens 4 Dec; The Ken on its distributor books (`integris-medtech-ipo`) | RISING | rising | 4 | active |
-| Air India Rs 30,000 cr equity raise; SIA up to Rs 8,700 cr for 25.1% (`air-india-sia-30000cr`) | COLD | rising | 3 | active |
-| SEBI: US stocks via overseas apps have no Indian protection; Rs 100 cr Stockal unauthorised trades (`sebi-us-stocks-stockal`) | HOT | new | 2 | active |
-| Profits at 18-year high share of GDP; real factory wages +0.7%/yr (The Core) (`profits-vs-wages-core`) | HOT | new | 2 | active |
-| Warren Buffett dies at 96 (`buffett-dies-96`) | - | new | 1 | active |
-| Razorpay UDRHP: Rs 77 cr cyber frauds; RBI net worth Rs 190 cr vs Rs 737 cr (`razorpay-udrhp-fraud`) | - | new | 1 | active |
+| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | fading | 49 | active |
+| SpiceJet: Rs 5,500 cr raise vs Rs 1,522 cr mcap; shares +30% in a week amid cancellations (`spicejet-fundraise`) | RISING | rising | 17 | active |
+| Record ₹1.53 lakh crore margin trading book; SEBI weighs a cap (`mtf-record-leverage`) | COLD | rising | 15 | active |
+| Rs 20,000 cr crypto forex chase; ED searched CoinDCX, Delta; no user protection (via The Ken) (`ken-crypto-20000cr`) | HOT | rising | 11 | active |
+| Gold falls 9.4% in nine days (`gold-crash-nov`) | HOT | rising | 10 | active |
+| Flipkart CEO Kalyan Krishnamurthy exits; Walmart, kickback probe, IPO to 2028 (`flipkart-ceo-exit`) | FLAT | fading | 9 | active |
+| $1 bn cap: Indians overpay for US-index ETFs (The Ken) (`us-etf-premium-cap`) | COLD | rising | 9 | active |
+| SC closes unclaimed-money PIL; Rs 86,917 crore in RBI's DEA Fund (`unclaimed-assets-sc`) | COLD | rising | 8 | active |
+| Anthropic back above $83 IPO price; 1 lakh Groww users; 15 Dec unlock (`anthropic-back-above-ipo`) | COLD | fading | 7 | active |
+| Tata Sons board clears listing plan with casting vote; Noel Tata dissents; RBI roadmap due 11 Dec (`tata-sons-listing-cleared`) | HOT | rising | 5 | active |
+| Integris Medtech IPO (India's #2 stent maker) opens 4 Dec; The Ken on its distributor books (`integris-medtech-ipo`) | RISING | rising | 5 | active |
+| Air India Rs 30,000 cr equity raise; SIA up to Rs 8,700 cr for 25.1% (`air-india-sia-30000cr`) | COLD | steady | 4 | active |
+| SEBI: US stocks via overseas apps have no Indian protection; Rs 100 cr Stockal unauthorised trades (`sebi-us-stocks-stockal`) | COLD | fading | 3 | active |
+| Profits at 18-year high share of GDP; real factory wages +0.7%/yr (The Core) (`profits-vs-wages-core`) | HOT | rising | 3 | active |
+| Warren Buffett dies at 96 (`buffett-dies-96`) | HOT | new | 2 | active |
+| Razorpay UDRHP: Rs 77 cr cyber frauds; RBI net worth Rs 190 cr vs Rs 737 cr (`razorpay-udrhp-fraud`) | FLAT | new | 2 | active |
+| Garuda Aerospace (Dhoni-backed) IPO pitch has holes (Morning Context) (`garuda-aerospace-ipo`) | - | new | 1 | active |
 
 ## Also on the wire
-- Today 10:00 IST: the RBI's policy decision (repo 5.50% after October's 25 bps hike). Polls expect another 25 bps to 5.75%; a Bloomberg survey had 9 of 40 economists on 50 bps (Kotak Neo and Business Standard previews). Markets fell a third day into it: Sensex -263, Nifty 25,649 on Thu 3 Dec, banks the biggest drag. EMIs and loans are rested, so the angle is FDs and markets only.
-- Tracker: SEBI's US-stocks warning (yesterday's pick, Stockal) has no new turn; window ends Sat 5 Dec. Flipkart: HOT again (38 news items today) on Rohit Bhagat, ex-BlackRock, named executive chair and CEO from late Feb 2027, and an ESOP buyback (Hans India and Inc42 headlines; pages not opened). Gold's fall still HOT (Indian outliers: '4 dates that decide gold', 782K, 163x). Retired today: ESDS-Sharon AI, PhonePe IPO revival.
-- Checked and dropped: The Ken's 'HDFC, Kotak banks find out what happens when AI goes rogue' (Kotak's AI sent card offers to thousands who didn't qualify; HDFC denies its part): one paywalled source, and it leans on credit cards and loans. MTAR Technologies +20% on 1 Dec, no clear cause found.
-- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits this morning: 30 (two outlier searches, three YouTube searches, one keyword check). Berkshire's Business Wire release and two Buffett pages refused this machine's fetcher.
+- RBI, Fri 4 Dec: repo rate +50 bps to 6%, more than most polls expected (5-1 vote; Nagesh Kumar for 25 bps), stance 'calibrated tightening', inflation above the 6% tolerance band, FY27 growth forecast up to 7.5%. Sensex ended a three-day fall, up about 430 points; Nifty about 25,693-25,699 (Business Standard and Zerodha Pulse headlines; pages not opened). Every big outlet posted it the same day (@incindia 573K, @iamnehanagar 411K, @abpnewstv 240K), almost all on EMIs, a rested topic. An FD angle is still open (no bank rate changes published yet).
+- Tracker: Razorpay's UDRHP (yesterday's deep lane, 8/10) has no new turn and stays on the board. Buffett (HOT) is four days old and covered by everyone. Encube Ethicals' Rs 2,831 crore IPO ('the Soframycin company' in one 39x outlier) is subscribed 2.35x at day 2 and closes Mon 7 Dec.
+- Checked and dropped: The Ken's 'India's top CCTV maker' (CP Plus / Aditya Infotech; 6x rally, China ban, 15 rivals) has no fresh open source; Jet Airways' Rs 4,085 crore CBI chargesheet is COLD.
+- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits this morning: 20 (two outlier searches, two YouTube searches). Business Standard and Business Today pages refused this machine's fetcher.
 
 ## Where we stand
 
-791 followers (-5 this week)  
+791 followers (-3 this week)  
 Last reel (Space and semiconductor sectors for long-term investors: Centum, MTAR (space); CG Power, Kaynes (semis); read the chart setup before entry): 383 plays so far, 65% swiped away in the first 3 s  
 What every reel is testing:  
 - A line worth sending: shares per 1,000 plays 4.6 now, target 8 (4 of 4 reels in)
