@@ -1,0 +1,29 @@
+# SpiceJet rescue funding — source notes
+
+Status: **DRAFT — NOT APPROVED**
+Verified: 6 December 2026, morning IST. Companion to the same-date hook/story v1; not a production fact sheet or an approval record.
+
+## Primary documents actually retrieved
+
+1. [SpiceJet's 4 December press release, filed with BSE](https://www.bseindia.com/xml-data/corpfiling/AttachLive/fc36f0c3-a849-4e65-84a0-68c9d5b51ed9.pdf), PDF page 2. Scheduled-service pause 5–10 December; planned return 11 December; daily charters continue. The 18 November board-approved fundraising ceiling is ₹5,500 crore. Potential-investor discussions are reported by the company, not a completed raise.
+2. [6 December filing: 5 December board outcome and FY26 audit materials](https://www.bseindia.com/xml-data/corpfiling/AttachLive/15463fce-6cf0-4003-b9d6-f80f754dd3c1.pdf), PDF pages 14–16 (standalone qualification statement), 22–23 (consolidated auditor report). Projections assume ₹20,000 million equity in tranches and proposed ₹3,500 million ECLGS disbursement contingent on equity infusion. Divide millions by ten: ₹2,000 crore and ₹350 crore. Funding evidence was insufficient; the going-concern basis could not be concluded upon. Page 16 records management's acknowledgement that definitive arrangements were absent at approval. Aircraft restoration and projected cash flows depend on financing. This supports the story's dependency analysis, not a declaration of bankruptcy.
+
+## Retrieval and provenance
+
+Both BSE PDFs were successfully downloaded with urllib and extracted with pdftotext outside the repository: 1,106,768 bytes for the release, 26,957,366 bytes for results; both validated with a PDF header. Read actual document text, not just the aggregator's generated summary. The results file includes scanned portions; the readable standalone qualification statement reproduces the relevant funding account, and the consolidated auditor report independently includes it. PDF page numbers above are physical pages, not assumed printed numbering. The release is three pages; the results extraction contains 45 pages plus an empty trailing text split.
+
+Discovery: [BazaarWatch release and attachment](https://www.bazaarwatch.com/announcement/362772/spicejet-ltd-please-see-attached-press-release), [BazaarWatch results and attachment](https://bazaarwatch.com/announcement/364614/spicejet-ltd-please-see-attached-outcome-of-the-board-meeting-dated-december-5-2026), and [Bsenexus results record](https://bsenexus.in/announcement/3d36f29a-6e82-4ee5-a45e-e25f616f3706). The web tool could not open the results PDF, but direct download succeeded. SpiceJet's financial-results landing page returned HTTP 503; the older November board PDF was inaccessible through the web tool. Neither failed access is claimed as a read. The current December release independently supplies the board ceiling and date. Trendlyne's pause attachment redirected to login; the BSE release above provided the actual primary document instead. [Aviation A2Z's 5 December report](https://aviationa2z.com/index.php/2026/12/05/spicejet-suspends-scheduled-flights-amid-cash-crunch/) was read for context; none of its additional operational estimates is needed in the story.
+
+## Qualifications and exclusions
+
+- As-of distinction: FY26 accounts concern the year ended 31 March 2026; the new audit report/board consideration is 5 December, filed 6 December. The management-arrangements statement is anchored to approval. The flight restart remains a company plan, not an observed future flight.
+- The disclaimer concerns insufficient evidence and potentially material, pervasive effects; it is not an adverse opinion establishing certain failure. Other grounds, including impairment-assessment issues, are present. Avoid the desk's loose formulation that an auditor is supposed to guarantee survival.
+- ₹350 crore is conditional proposed scheme credit. No independent disbursement sanction, bank confirmation or government commitment was obtained. Do not say the government has already paid or promised an unconditional bailout. ₹2,000 crore and ₹350 crore must not be added to ₹5,500 crore as three independent new pots.
+- No current bank balance, completed investor commitment, exact runway, forecast dilution, safety conclusion, Monday price move or buy/sell recommendation is established. Omit March-end cash as if it were today's cash, fleet estimates, loss figures, market-cap comparisons and lessor judgment claims from this version. Funding alone does not assure flight restoration or sustained profitability.
+- This is source verification for a story proposal. It does not replace independent review of the eventual spoken manuscript. Recheck subsequent funding disclosures and the 11 December operational claim before voice/production. No audio, measured runtime or human approval exists.
+
+## Intake and editorial judgement
+
+Read current desk LATEST, identical 6 December research, TRACKER and project writing/approval guidance. SpiceJet has the new filed evidence; the Anthropic index mechanism was already proposed yesterday. The Sathe alternative's legal figures were not independently verified for this proposal and are not narrated. Tracker direction and desk creator metrics are not our own measured audience outcomes. New strategy change only updates the scoreboard timestamp; it grants no approval. Research files are read-only; older drafts and human edits remain intact.
+
+The final takeaway is editorial analysis of the verified financing dependencies. Explicit preference: explain a consequential business mechanism through connected reveals. Hypothesis only: these conditions will earn more shares or retention than another loss/grounding recap. Await human hook/story approval before script writing; do not infer it from silence or the scheduler.
