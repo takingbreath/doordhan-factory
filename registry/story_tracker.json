@@ -4345,6 +4345,18 @@
      "yt_best_vph": 1722,
      "yt_top": "GROWW APP में ₹11.85 LAKH का विवाद ! क्या आपका Mutual Fund पैसा सुरक्ष (41,330 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 15,
+     "yt_week_views": 148879,
+     "yt_best_vph": 1807,
+     "yt_top": "5 Stocks Outperforming the Nifty 500: Deep Dive Analysis (43,369 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -10364,7 +10376,9 @@
    "lane": "hot",
    "window_until": "2026-12-07",
    "status": "active",
-   "notes": [],
+   "notes": [
+    "2026-12-06: flights suspended 5-10 Dec; FY26 loss Rs 1,842.77 cr; auditor going-concern disclaimer"
+   ],
    "readings": [
     {
      "date": "2026-11-19",
@@ -10561,6 +10575,19 @@
      "yt_best_vph": 2378,
      "yt_top": "SpiceJet crisis worsens: No scheduled flights operated on Thursday (57,069 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "RISING (saturated: everyone has it; needs a sharper angle)",
+     "news_1d": 100,
+     "news_7d": 100,
+     "momentum_pct": 100,
+     "yt_week_videos": 2,
+     "yt_week_views": 67379,
+     "yt_best_vph": 1257,
+     "yt_top": "SpiceJet crisis worsens: No scheduled flights operated on Thursday (60,339 views in 48h)",
+     "google_trending": [],
+     "desk_score": 9.0
     }
    ]
   },
@@ -11203,7 +11230,7 @@
    "first_seen": "2026-11-21",
    "lane": "deep",
    "window_until": "2026-12-05",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "Reuters/TMC 17 Nov"
    ],
@@ -11379,8 +11406,24 @@
      "yt_best_vph": 491,
      "yt_top": "What is MTF (Margin Trading Facility)? How MTF Works in Stock Market? (35,361 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 9,
+     "momentum_pct": 0,
+     "yt_week_videos": 18,
+     "yt_week_views": 72435,
+     "yt_best_vph": 680,
+     "yt_top": "What is MTF (Margin Trading Facility)? How MTF Works in Stock Market? (65,270 views in 96h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-06",
+    "reason": "past its window"
+   }
   },
   {
    "id": "silver-crash-65pc",
@@ -12231,6 +12274,18 @@
      "yt_best_vph": 5742,
      "yt_top": "Bitcoin Is Under Threat! Biggest Security Risks Explained (137,807 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
     }
    ]
   },
@@ -12481,6 +12536,18 @@
      "yt_top": "Gold Loan Crisis ? Gold Price Crash, Margin Call, Auction Rules Explai (1,073,162 views in 48h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-06",
+     "label": "HOT (saturated: everyone has it; needs a sharper angle)",
+     "news_1d": 100,
+     "news_7d": 100,
+     "momentum_pct": 100,
+     "yt_week_videos": 10,
+     "yt_week_views": 2146317,
+     "yt_best_vph": 41282,
+     "yt_top": "Gold Price Drop | டிசம்பர் 9, 10-ல் தங்கம் விலை குறையும் | Anand Srini (990,767 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -12729,6 +12796,18 @@
      "yt_best_vph": 2129,
      "yt_top": "CEO gone, IPO stalled… Has Walmart lost faith in Flipkart? | Kalyan Kr (102,200 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "FLAT",
+     "news_1d": 4,
+     "news_7d": 50,
+     "momentum_pct": 8,
+     "yt_week_videos": 9,
+     "yt_week_views": 156713,
+     "yt_best_vph": 1442,
+     "yt_top": "CEO गया, IPO अटका… क्या Flipkart से Walmart का भरोसा उठ गया? | Kalyan  (103,840 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -12843,6 +12922,18 @@
      "yt_best_vph": 2804,
      "yt_top": "Exert Caution Now But Get Ready For A \"Phenomenal Year\" Once The Fed P (67,299 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 13,
+     "yt_week_views": 139686,
+     "yt_best_vph": 1737,
+     "yt_top": "Exert Caution Now But Get Ready For A \"Phenomenal Year\" Once The Fed P (83,372 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -12946,6 +13037,18 @@
      "yt_best_vph": 678,
      "yt_top": "I Built a Grok Bot That Hunts for Money Every Day (Free Bot) (65,130 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "COLD",
+     "news_1d": 2,
+     "news_7d": 9,
+     "momentum_pct": 22,
+     "yt_week_videos": 11,
+     "yt_week_views": 88574,
+     "yt_best_vph": 705,
+     "yt_top": "I Built a Grok Bot That Hunts for Money Every Day (Free Bot) (84,625 views in 120h)",
+     "google_trending": []
     }
    ]
   },
@@ -13009,7 +13112,8 @@
     "2026-12-02: 1 Dec close $110.76, highest since listing; +50% from 25 Nov low",
     "2026-12-03: 2 Dec close $111.78, fifth straight gain, highest close since listing",
     "2026-12-04: 3 Dec close $121.04 (+8.28%), record, above day-one high; pick",
-    "2026-12-05: Nasdaq-100 entry 21 Dec announced 3 Dec; record close $126.00 on 4 Dec"
+    "2026-12-05: Nasdaq-100 entry 21 Dec announced 3 Dec; record close $126.00 on 4 Dec",
+    "2026-12-06: Nasdaq-100 confirmed 21 Dec; India lab early 2027"
    ],
    "readings": [
     {
@@ -13092,6 +13196,19 @@
      "yt_top": "Anthropic AI Stock Soars Past $120 - AI Skeptics Are Humiliated (50,362 views in 24h)",
      "google_trending": [],
      "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-06",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 8,
+     "momentum_pct": 0,
+     "yt_week_videos": 16,
+     "yt_week_views": 311724,
+     "yt_best_vph": 3071,
+     "yt_top": "CNBC On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Up (73,711 views in 24h)",
+     "google_trending": [],
+     "desk_score": 8.0
     }
    ]
   },
@@ -13158,6 +13275,18 @@
      "yt_week_views": 596733,
      "yt_best_vph": 6412,
      "yt_top": "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्य (461,658 views in 72h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "FLAT",
+     "news_1d": 2,
+     "news_7d": 45,
+     "momentum_pct": 4,
+     "yt_week_videos": 18,
+     "yt_week_views": 647076,
+     "yt_best_vph": 5220,
+     "yt_top": "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्य (501,127 views in 96h)",
      "google_trending": []
     }
    ]
@@ -13226,6 +13355,18 @@
      "yt_best_vph": 820,
      "yt_top": "Integris Medtech IPO review | Integris upcoming IPO latest GMP | TMC T (19,691 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "FLAT",
+     "news_1d": 7,
+     "news_7d": 59,
+     "momentum_pct": 12,
+     "yt_week_videos": 17,
+     "yt_week_views": 75637,
+     "yt_best_vph": 774,
+     "yt_top": "Integris Medtech IPO Review | Apply Or Avoid ? | Jayesh Khatri  (18,586 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -13280,6 +13421,18 @@
      "yt_best_vph": 590,
      "yt_top": "Air India Gets Lifeline From Singapore Air: Can Tata Save Its Airline? (28,334 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 6,
+     "yt_week_views": 35695,
+     "yt_best_vph": 404,
+     "yt_top": "Air India Gets Lifeline From Singapore Air: Can Tata Save Its Airline? (29,101 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -13321,6 +13474,18 @@
      "yt_week_views": 845023,
      "yt_best_vph": 5955,
      "yt_top": "Stock Market Timings Changed! Market to Open at Night? Big Update (571,706 views in 96h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 15,
+     "yt_week_views": 415457,
+     "yt_best_vph": 3071,
+     "yt_top": "CNBC On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Up (73,711 views in 24h)",
      "google_trending": []
     }
    ]
@@ -13364,6 +13529,18 @@
      "yt_best_vph": 12571,
      "yt_top": "The New “Buy Now, Pay Later” Trap Coming For Your Rent (603,396 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "HOT",
+     "news_1d": null,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 6,
+     "yt_week_views": 814823,
+     "yt_best_vph": 10860,
+     "yt_top": "The New “Buy Now, Pay Later” Trap Coming For Your Rent (781,918 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -13374,7 +13551,7 @@
    "first_seen": "2026-12-04",
    "lane": "hot",
    "window_until": "2026-12-05",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 4 Dec, 7/10"
    ],
@@ -13394,8 +13571,24 @@
      "yt_best_vph": 18187,
      "yt_top": "The Anti-Billionaire Lifestyle: A Tour of Warren Buffett’s Omaha | WSJ (436,485 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "HOT (saturated: everyone has it; needs a sharper angle)",
+     "news_1d": 100,
+     "news_7d": 100,
+     "momentum_pct": 100,
+     "yt_week_videos": 11,
+     "yt_week_views": 5846722,
+     "yt_best_vph": 59147,
+     "yt_top": "Warren Buffett's Son Smiled After His Death—But Why? (1,419,536 views in 24h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-06",
+    "reason": "past its window"
+   }
   },
   {
    "id": "razorpay-udrhp-fraud",
@@ -13424,6 +13617,18 @@
      "yt_best_vph": 27,
      "yt_top": "IPO News Latest | 2027 के 7 Mega IPOs | PhonePe, Zepto, Razorpay, Make (3,866 views in 144h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-06",
+     "label": "FLAT",
+     "news_1d": 1,
+     "news_7d": 31,
+     "momentum_pct": 3,
+     "yt_week_videos": 7,
+     "yt_week_views": 41529,
+     "yt_best_vph": 1685,
+     "yt_top": "Why Zoho Paused Software Admissions, Blinkit-Zepto Fees Return, OpenAI (40,451 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -13441,6 +13646,36 @@
    "readings": [
     {
      "date": "2026-12-05",
+     "desk_score": 6.0
+    },
+    {
+     "date": "2026-12-06",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 1,
+     "momentum_pct": 0,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
+    }
+   ]
+  },
+  {
+   "id": "avadhut-sathe-sebi-prosecution",
+   "title": "SEBI criminal prosecution of Avadhut Sathe Trading Academy (Rs 546 cr refund, Rs 100 cr not deposited)",
+   "query": "Avadhut Sathe SEBI|अवधूत साठे",
+   "first_seen": "2026-12-06",
+   "lane": "deep",
+   "window_until": "2026-12-20",
+   "status": "active",
+   "notes": [
+    "SEBI 4 Dec"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-06",
      "desk_score": 6.0
     }
    ]
