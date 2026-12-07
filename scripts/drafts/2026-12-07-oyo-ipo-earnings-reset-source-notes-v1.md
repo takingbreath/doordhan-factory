@@ -1,0 +1,28 @@
+# OYO/PRISM earnings reset — verification notes
+
+Status: **DRAFT — NOT APPROVED**
+Verified: 7 December 2026, morning IST. Companion to the same-date hook/story v1.
+
+## Primary evidence
+
+- [Company FY26 annual report](https://www.prismlife.com/Annual_Report_FY26.pdf), reached from [PRISM governance](https://www.prismlife.com/governance.html). Physical PDF page 164, consolidated profit-and-loss statement: amounts are INR millions. Profit before tax 3,989.32; current tax 823.93; deferred-tax credit 6,776.44; net income-tax credit 5,952.51; profit after tax 9,941.83; finance costs 14,142.47. Divide by ten for crore. Thus PBT ₹398.932 crore plus net tax credit ₹595.251 crore equals PAT ₹994.183 crore. The ₹677.644 crore deferred credit is larger than the net tax credit because current tax partly offsets it. Rounded story numbers are ₹994, ₹678 and ₹1,414 crore. Page 190 sets out deferred-tax recognition policy and future-taxable-profit conditions. The directors' report also identifies finance costs as mainly borrowing interest and lease interest; do not treat them all as one repayable loan's cost.
+- [21 October addendum, SEBI-hosted](https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792987300020.pdf), one page, Issue and Objects tables: fresh issue ceiling ₹33,500 million; ₹25,125 million proposed through Oravel Stays Singapore for specified borrowings. These are ₹3,350 crore and ₹2,512.5 crore; allocation/gross ceiling = 75%. Net proceeds remain after issue expenses and are not the same denominator. This is not an OFS or proof of a completed repayment.
+- [29 June UDRHP-I, SEBI-hosted](https://www.sebi.gov.in/sebi_data/attachdocs/jun-2026/1782797745198.pdf), physical page 311 / printed page 305: prepayment rationale includes lower debt service/interest. Its quantified saving assumes the earlier, larger prepayment and MUST NOT be applied to the reduced issue. Prepayment premiums/conditions also exist. No saving percentage is used in the story.
+
+## Access and checks
+
+Actually downloaded the annual report (146,805,840 bytes) and UDRHP (14,758,844 bytes), checked PDF headers and extracted text outside the repository. The annual report's main statement is an image: rendered only page 164 and read its Tesseract extraction, checked against the directors' report for PAT and finance costs and reconciled the tax arithmetic above. Text extraction alone did not expose that statement. This is not a claim to have read every image note in the 258-page report. The relevant policy page is text-readable. Annual accounts were signed 31 July 2026; they are historical FY26 evidence, not December trading results. Web access to these two PDF URLs failed, while direct downloads succeeded. No PDFs were added to the repository.
+
+The addendum was read directly with the web tool. [PRISM's IPO kit](https://www.prismlife.com/ipo-kit) still linked the UDRHP in the returned page. No current RHP was obtained in this run; that does not prove none exists. Searches found [Moneycontrol's 7 December price-band report](https://www.moneycontrol.com/news/business/ipo/oyo-parent-prism-sets-price-band-at-rs-12-13-for-rs-3-350-crore-ipo-seeks-valuation-of-around-rs-23-000-crore-14097289.html), but its page could not be opened and its figures are not used as verified primary facts. Reconfirm current objects, share count and financial restatements from the latest RHP before the spoken version is cleared.
+
+[Priveq's document links](https://priveq.in/blog/prism-oyo-ipo-drhp-decode-issue-share-count-and-valuation) and [StopDown's filing guide](https://stopdown.in/learn/oyo-ipo-drhp-decoded) were discovery aids. Their valuations, adjusted-profit calculations and recommendations were not adopted. In particular, do not repeat the simplistic ₹994 minus ₹678 equals hotel earnings claim. No assumption that the entire tax credit is fraudulent, that all profits are non-cash or that operating cash flow is absent.
+
+## Analysis and remaining limits
+
+Reduced interest after an actual repayment is a conditional business inference supported by the stated use of funds and issuer's prepayment rationale. Its magnitude depends on debt repaid, timing, rates, charges, other funding and operations. EPS also depends on the enlarged share count and earnings attributable to equity holders. No new EPS or share-price outcome is established. Do not reuse annual-report EPS with an unverified post-IPO denominator, forecast a recurring ₹678 crore tax benefit or promise that repayment makes EPS accretive.
+
+Read LATEST and identical 7 December research, current TRACKER, collaboration checkpoints, hard rules, prosody/sequence guidance and the approved Jio script/reference. OYO is new on the tracker; gold is a new Fed-date entry; Flipkart is FLAT/steady. Gold's quoted prices were several days old and the Fed outcome remains future; Flipkart's legal/financial and appointment claims were not independently verified for this version. Neither is incorporated.
+
+The new weekly strategy recommends batching three scripts after a backlog of unapproved proposals. It does not supply human hook/story approval or supersede Akhilesh's explicit workflow. This run prepares one new proposal under the standing daily task; the previously pushed Anthropic and SpiceJet proposals remain available and unapproved. No messages to Naveen or production actions. Research is read-only; preserve the local collaboration edit and untracked human manuscripts.
+
+Explicit preference and untested engagement hypothesis are separated in the story file. This is proposal verification, not the independent editorial/final factual review of an approved manuscript. Human story, words and listening decisions remain outstanding.
