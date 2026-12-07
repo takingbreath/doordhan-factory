@@ -4357,6 +4357,18 @@
      "yt_best_vph": 1807,
      "yt_top": "5 Stocks Outperforming the Nifty 500: Deep Dive Analysis (43,369 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-07",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 14,
+     "yt_week_views": 166280,
+     "yt_best_vph": 1219,
+     "yt_top": "5 Stocks Outperforming the Nifty 500: Deep Dive Analysis (58,495 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -10588,6 +10600,18 @@
      "yt_top": "SpiceJet crisis worsens: No scheduled flights operated on Thursday (60,339 views in 48h)",
      "google_trending": [],
      "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-07",
+     "label": "HOT",
+     "news_1d": null,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 15,
+     "yt_week_views": 821563,
+     "yt_best_vph": 6507,
+     "yt_top": "SpiceJet Grounds Flights: Why Do So Many Indian Airlines Go Bust? | Th (312,336 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -12286,6 +12310,18 @@
      "yt_best_vph": 0,
      "yt_top": "",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-07",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 12,
+     "yt_week_views": 869192,
+     "yt_best_vph": 7831,
+     "yt_top": "Why is Crypto Crashing? | Bitcoin Crash Reasons (187,935 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -12414,7 +12450,7 @@
    "first_seen": "2026-11-26",
    "lane": "hot",
    "window_until": "2026-12-06",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "Delhi 24K 1,36,200 to 1,23,420",
     "2026-11-28: 28 Nov: Friday bounce to Rs 1,28,400; viral Rs 75,000 claim",
@@ -12548,8 +12584,24 @@
      "yt_best_vph": 41282,
      "yt_top": "Gold Price Drop | டிசம்பர் 9, 10-ல் தங்கம் விலை குறையும் | Anand Srini (990,767 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-07",
+     "label": "HOT",
+     "news_1d": 98,
+     "news_7d": 100,
+     "momentum_pct": 98,
+     "yt_week_videos": 8,
+     "yt_week_views": 860379,
+     "yt_best_vph": 5744,
+     "yt_top": "Today Gold Price | Latest Gold Rate | 05-12-2026 | Gold Price Today Hy (137,856 views in 24h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-07",
+    "reason": "past its window"
+   }
   },
   {
    "id": "tata-steel-apl-apollo",
@@ -12693,7 +12745,8 @@
    "status": "active",
    "notes": [
     "desk 27 Nov, 9/10 pick",
-    "2026-11-30: deep lane via Morning Context; last day 4 Dec"
+    "2026-11-30: deep lane via Morning Context; last day 4 Dec",
+    "2026-12-07: 2026-12-07: deep lane via Morning Context; Rohit Bhagat named CEO 3 Dec"
    ],
    "readings": [
     {
@@ -12808,6 +12861,19 @@
      "yt_best_vph": 1442,
      "yt_top": "CEO गया, IPO अटका… क्या Flipkart से Walmart का भरोसा उठ गया? | Kalyan  (103,840 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-07",
+     "label": "FLAT",
+     "news_1d": 0,
+     "news_7d": 51,
+     "momentum_pct": 0,
+     "yt_week_videos": 10,
+     "yt_week_views": 166431,
+     "yt_best_vph": 1088,
+     "yt_top": "CEO गया, IPO अटका… क्या Flipkart से Walmart का भरोसा उठ गया? | Kalyan  (104,406 views in 96h)",
+     "google_trending": [],
+     "desk_score": 6.0
     }
    ]
   },
@@ -12934,6 +13000,18 @@
      "yt_best_vph": 1737,
      "yt_top": "Exert Caution Now But Get Ready For A \"Phenomenal Year\" Once The Fed P (83,372 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-07",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 13,
+     "yt_week_views": 45225,
+     "yt_best_vph": 546,
+     "yt_top": "XRP OMG! WALL STREET'S TRILLION DOLLAR UPGRADE IS HAPPENING! (13,116 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -13048,6 +13126,18 @@
      "yt_week_views": 88574,
      "yt_best_vph": 705,
      "yt_top": "I Built a Grok Bot That Hunts for Money Every Day (Free Bot) (84,625 views in 120h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-07",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 9,
+     "momentum_pct": 0,
+     "yt_week_videos": 6,
+     "yt_week_views": 2866,
+     "yt_best_vph": 65,
+     "yt_top": "3 Secret Government Websites To Find Unclaimed Money Nationwide! (1,550 views in 24h)",
      "google_trending": []
     }
    ]
@@ -13209,6 +13299,18 @@
      "yt_top": "CNBC On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Up (73,711 views in 24h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-07",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": 9,
+     "momentum_pct": 11,
+     "yt_week_videos": 15,
+     "yt_week_views": 272429,
+     "yt_best_vph": 2280,
+     "yt_top": "How Big Tech IPOs Could Widen The Wealth Gap (54,726 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -13287,6 +13389,18 @@
      "yt_week_views": 647076,
      "yt_best_vph": 5220,
      "yt_top": "IPO News Latest | Tata Sons IPO News | TATA SONS IPO! आपके शेयर पर क्य (501,127 views in 96h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-07",
+     "label": "FLAT",
+     "news_1d": 4,
+     "news_7d": 47,
+     "momentum_pct": 9,
+     "yt_week_videos": 17,
+     "yt_week_views": 118531,
+     "yt_best_vph": 482,
+     "yt_top": "Tata Group 🔥 Tata Sons Listing? Separate team formed 🤔 Tata Chemicals  (11,563 views in 24h)",
      "google_trending": []
     }
    ]
@@ -13367,6 +13481,18 @@
      "yt_best_vph": 774,
      "yt_top": "Integris Medtech IPO Review | Apply Or Avoid ? | Jayesh Khatri  (18,586 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-07",
+     "label": "FLAT",
+     "news_1d": 7,
+     "news_7d": 52,
+     "momentum_pct": 13,
+     "yt_week_videos": 17,
+     "yt_week_views": 106286,
+     "yt_best_vph": 444,
+     "yt_top": "Integris Medtech IPO Review | Apply Or Avoid ? | Jayesh Khatri  (21,315 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -13433,6 +13559,18 @@
      "yt_best_vph": 404,
      "yt_top": "Air India Gets Lifeline From Singapore Air: Can Tata Save Its Airline? (29,101 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-07",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 4,
+     "momentum_pct": 0,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
     }
    ]
   },
@@ -13443,7 +13581,7 @@
    "first_seen": "2026-12-03",
    "lane": "hot",
    "window_until": "2026-12-06",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 3 Dec, 9/10, pick"
    ],
@@ -13487,8 +13625,24 @@
      "yt_best_vph": 3071,
      "yt_top": "CNBC On NVIDIA Stock, Micron Stock, Anthropic, Memory Stocks - NVDA Up (73,711 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-07",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 16,
+     "yt_week_views": 976164,
+     "yt_best_vph": 4162,
+     "yt_top": "Stock Market Timings Changed! Market to Open at Night? Big Update (599,299 views in 144h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-07",
+    "reason": "past its window"
+   }
   },
   {
    "id": "profits-vs-wages-core",
@@ -13540,6 +13694,18 @@
      "yt_week_views": 814823,
      "yt_best_vph": 10860,
      "yt_top": "The New “Buy Now, Pay Later” Trap Coming For Your Rent (781,918 views in 72h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-07",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 18,
+     "yt_week_views": 1378919,
+     "yt_best_vph": 11399,
+     "yt_top": "Who Really Profits From Farmers' Hard Work? | VOM Telugu Podcast (273,578 views in 24h)",
      "google_trending": []
     }
    ]
@@ -13629,6 +13795,18 @@
      "yt_best_vph": 1685,
      "yt_top": "Why Zoho Paused Software Admissions, Blinkit-Zepto Fees Return, OpenAI (40,451 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-07",
+     "label": "FLAT",
+     "news_1d": 1,
+     "news_7d": 29,
+     "momentum_pct": 3,
+     "yt_week_videos": 9,
+     "yt_week_views": 1681,
+     "yt_best_vph": 19,
+     "yt_top": "Razorpay Software IPO Files UDRHP | Big Mainboard IPO Coming Soon (906 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -13659,6 +13837,18 @@
      "yt_best_vph": 0,
      "yt_top": "",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-07",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": 2,
+     "momentum_pct": 50,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
     }
    ]
   },
@@ -13677,6 +13867,54 @@
     {
      "date": "2026-12-06",
      "desk_score": 6.0
+    },
+    {
+     "date": "2026-12-07",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 1,
+     "momentum_pct": 0,
+     "yt_week_videos": 4,
+     "yt_week_views": 1450,
+     "yt_best_vph": 48,
+     "yt_top": "SEBI's Big Crackdown: Criminal Prosecution Begins Against Avadhut Sath (1,140 views in 24h)",
+     "google_trending": []
+    }
+   ]
+  },
+  {
+   "id": "oyo-ipo-price-band",
+   "title": "OYO parent PRISM IPO: price band Rs 12-13, Rs 27,000 cr EV vs $12 bn asked in 2021",
+   "query": "OYO IPO|ओयो आईपीओ",
+   "first_seen": "2026-12-07",
+   "lane": "hot",
+   "window_until": "2026-12-18",
+   "status": "active",
+   "notes": [
+    "sent 7 Dec, pick, 9/10"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-07",
+     "desk_score": 9.0
+    }
+   ]
+  },
+  {
+   "id": "gold-fed-dec9",
+   "title": "Gold ~35% below January record; US Fed decision Wed 9 Dec",
+   "query": "gold price Fed|सोना फेड",
+   "first_seen": "2026-12-07",
+   "lane": "hot",
+   "window_until": "2026-12-10",
+   "status": "active",
+   "notes": [
+    "sent 7 Dec, 8/10"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-07",
+     "desk_score": 8.0
     }
    ]
   }
