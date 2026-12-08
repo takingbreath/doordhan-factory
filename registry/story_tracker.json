@@ -4369,6 +4369,18 @@
      "yt_best_vph": 1219,
      "yt_top": "5 Stocks Outperforming the Nifty 500: Deep Dive Analysis (58,495 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-08",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 13,
+     "yt_week_views": 144245,
+     "yt_best_vph": 959,
+     "yt_top": "5 Stocks Outperforming the Nifty 500: Deep Dive Analysis (69,065 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -10387,7 +10399,7 @@
    "first_seen": "2026-11-19",
    "lane": "hot",
    "window_until": "2026-12-07",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "2026-12-06: flights suspended 5-10 Dec; FY26 loss Rs 1,842.77 cr; auditor going-concern disclaimer"
    ],
@@ -10612,8 +10624,24 @@
      "yt_best_vph": 6507,
      "yt_top": "SpiceJet Grounds Flights: Why Do So Many Indian Airlines Go Bust? | Th (312,336 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-08",
+     "label": "HOT (saturated: everyone has it; needs a sharper angle)",
+     "news_1d": 100,
+     "news_7d": 100,
+     "momentum_pct": 100,
+     "yt_week_videos": 12,
+     "yt_week_views": 758522,
+     "yt_best_vph": 5219,
+     "yt_top": "SpiceJet Grounds Flights: Why Do So Many Indian Airlines Go Bust? | Th (375,786 views in 72h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-08",
+    "reason": "past its window"
+   }
   },
   {
    "id": "esds-sharon-ai",
@@ -12170,7 +12198,7 @@
    "first_seen": "2026-11-25",
    "lane": "deep",
    "window_until": "2026-12-07",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 25 Nov, 7/10"
    ],
@@ -12322,8 +12350,24 @@
      "yt_best_vph": 7831,
      "yt_top": "Why is Crypto Crashing? | Bitcoin Crash Reasons (187,935 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-08",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 12,
+     "yt_week_views": 637604,
+     "yt_best_vph": 4282,
+     "yt_top": "Why is Crypto Crashing? | Bitcoin Crash Reasons (205,531 views in 48h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-08",
+    "reason": "past its window"
+   }
   },
   {
    "id": "phonepe-ipo-revival",
@@ -12874,6 +12918,18 @@
      "yt_top": "CEO गया, IPO अटका… क्या Flipkart से Walmart का भरोसा उठ गया? | Kalyan  (104,406 views in 96h)",
      "google_trending": [],
      "desk_score": 6.0
+    },
+    {
+     "date": "2026-12-08",
+     "label": "FLAT",
+     "news_1d": 3,
+     "news_7d": 61,
+     "momentum_pct": 5,
+     "yt_week_videos": 6,
+     "yt_week_views": 128352,
+     "yt_best_vph": 877,
+     "yt_top": "Flipkart में क्या हुआ कि CEO को करना पड़ा Resign? Kalyan Krishnamurthy (105,192 views in 120h)",
+     "google_trending": []
     }
    ]
   },
@@ -13012,6 +13068,18 @@
      "yt_best_vph": 546,
      "yt_top": "XRP OMG! WALL STREET'S TRILLION DOLLAR UPGRADE IS HAPPENING! (13,116 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-08",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 18,
+     "yt_week_views": 76090,
+     "yt_best_vph": 855,
+     "yt_top": "My 5 Retirement ETFs Did Well — Here's What I'd Consider Before the Ne (20,509 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -13138,6 +13206,18 @@
      "yt_week_views": 2866,
      "yt_best_vph": 65,
      "yt_top": "3 Secret Government Websites To Find Unclaimed Money Nationwide! (1,550 views in 24h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-08",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 7,
+     "momentum_pct": 0,
+     "yt_week_videos": 5,
+     "yt_week_views": 1315,
+     "yt_best_vph": 14,
+     "yt_top": "Some people feel Colorado isn't doing enough to reunite people with un (1,299 views in 96h)",
      "google_trending": []
     }
    ]
@@ -13311,6 +13391,18 @@
      "yt_best_vph": 2280,
      "yt_top": "How Big Tech IPOs Could Widen The Wealth Gap (54,726 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-08",
+     "label": "FLAT",
+     "news_1d": 4,
+     "news_7d": 12,
+     "momentum_pct": 33,
+     "yt_week_videos": 17,
+     "yt_week_views": 349125,
+     "yt_best_vph": 1436,
+     "yt_top": "Anthropic: The Company That Could Make Us All Unemployed! (34,455 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -13401,6 +13493,18 @@
      "yt_week_views": 118531,
      "yt_best_vph": 482,
      "yt_top": "Tata Group 🔥 Tata Sons Listing? Separate team formed 🤔 Tata Chemicals  (11,563 views in 24h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-08",
+     "label": "RISING",
+     "news_1d": 19,
+     "news_7d": 48,
+     "momentum_pct": 40,
+     "yt_week_videos": 17,
+     "yt_week_views": 159845,
+     "yt_best_vph": 625,
+     "yt_top": "Tata Sons IPO தயாராகிறதா? | RBI, Tax, SpiceJet, SEBI அதிரடி Updates |  (15,000 views in 24h)",
      "google_trending": []
     }
    ]
@@ -13493,6 +13597,18 @@
      "yt_best_vph": 444,
      "yt_top": "Integris Medtech IPO Review | Apply Or Avoid ? | Jayesh Khatri  (21,315 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-08",
+     "label": "RISING",
+     "news_1d": 40,
+     "news_7d": 52,
+     "momentum_pct": 77,
+     "yt_week_videos": 17,
+     "yt_week_views": 150354,
+     "yt_best_vph": 1841,
+     "yt_top": "4 IPO Final Ranking || Encube Ethicals IPO | Integris Medtech IPO | Tm (44,178 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -13570,6 +13686,18 @@
      "yt_week_views": 0,
      "yt_best_vph": 0,
      "yt_top": "",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-08",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": 4,
+     "momentum_pct": 25,
+     "yt_week_videos": 15,
+     "yt_week_views": 32621,
+     "yt_best_vph": 253,
+     "yt_top": "Air India Gets Lifeline From Singapore Air: Can Tata Save Its Airline? (30,361 views in 120h)",
      "google_trending": []
     }
    ]
@@ -13707,6 +13835,18 @@
      "yt_best_vph": 11399,
      "yt_top": "Who Really Profits From Farmers' Hard Work? | VOM Telugu Podcast (273,578 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-08",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 11,
+     "yt_week_views": 221117,
+     "yt_best_vph": 4150,
+     "yt_top": "Nirmala Sitharaman Urges Private Companies to Hike Salaries as Corpora (199,192 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -13807,6 +13947,18 @@
      "yt_best_vph": 19,
      "yt_top": "Razorpay Software IPO Files UDRHP | Big Mainboard IPO Coming Soon (906 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-08",
+     "label": "FLAT",
+     "news_1d": 8,
+     "news_7d": 37,
+     "momentum_pct": 22,
+     "yt_week_videos": 7,
+     "yt_week_views": 1362,
+     "yt_best_vph": 13,
+     "yt_top": "Razorpay Software IPO Files UDRHP | Big Mainboard IPO Coming Soon (921 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -13849,6 +14001,18 @@
      "yt_best_vph": 0,
      "yt_top": "",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-08",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 2,
+     "momentum_pct": 0,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
     }
    ]
   },
@@ -13879,6 +14043,18 @@
      "yt_best_vph": 48,
      "yt_top": "SEBI's Big Crackdown: Criminal Prosecution Begins Against Avadhut Sath (1,140 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-08",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 9,
+     "yt_week_views": 17510,
+     "yt_best_vph": 625,
+     "yt_top": "Tata Sons IPO தயாராகிறதா? | RBI, Tax, SpiceJet, SEBI அதிரடி Updates |  (15,000 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -13891,11 +14067,25 @@
    "window_until": "2026-12-18",
    "status": "active",
    "notes": [
-    "sent 7 Dec, pick, 9/10"
+    "sent 7 Dec, pick, 9/10",
+    "2026-12-08: band Rs 12-13 confirmed; open 11-15 Dec, listing 18 Dec"
    ],
    "readings": [
     {
      "date": "2026-12-07",
+     "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-08",
+     "label": "COLD",
+     "news_1d": 41,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 1,
+     "yt_week_views": 234,
+     "yt_best_vph": 10,
+     "yt_top": "OYO IPO 2026: Loss Se Profit Tak Ka Safar! Ab Investors Ki Baari? @The (234 views in 24h)",
+     "google_trending": [],
      "desk_score": 9.0
     }
    ]
@@ -13915,6 +14105,37 @@
     {
      "date": "2026-12-07",
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-08",
+     "label": "HOT",
+     "news_1d": 1,
+     "news_7d": 1,
+     "momentum_pct": 100,
+     "yt_week_videos": 13,
+     "yt_week_views": 650353,
+     "yt_best_vph": 3241,
+     "yt_top": "Gold & Silver In 2027! How The Fed Will Set The Pace For Price (77,779 views in 24h)",
+     "google_trending": [],
+     "desk_score": 7.0
+    }
+   ]
+  },
+  {
+   "id": "spicejet-auditor-exit",
+   "title": "SpiceJet's auditor resigns after a disclaimer on FY26 accounts",
+   "query": "SpiceJet auditor|स्पाइसजेट ऑडिटर",
+   "first_seen": "2026-12-08",
+   "lane": "deep",
+   "window_until": "2026-12-11",
+   "status": "active",
+   "notes": [
+    "via ET Prime; Kalyaniwalla & Mistry quit 5 Dec"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-08",
+     "desk_score": 9.0
     }
    ]
   }
