@@ -1,0 +1,36 @@
+# Anthropic index timing — verification notes
+
+Status: **DRAFT — NOT APPROVED**
+Verified: 9 December 2026, morning IST. Companion to same-date hook/story v1.
+
+## New request: reliable reporting, not a letter personally obtained
+
+[Reuters, Ross Kerber, 8 December, republished by Euronext](https://live.euronext.com/en/financial-news/exclusive-five-us-state-leaders-want-delay-anthropics-index-entry-citing-spacex), full body opened. Reuters says it saw two letters sent Monday to Nasdaq and FTSE Russell by officials from Massachusetts, New Mexico, Maryland, Illinois and Washington; NYC's comptroller also signed the FTSE Russell letter. They ask for a pause and review of fast-entry/seasoning rules, citing volatility and other concerns. This is a request, not an index-provider decision or a ban on buying Anthropic.
+
+The desk's 'Mon 8 Dec' is a calendar error: Monday was 7 December; Reuters reported on Tuesday 8 December. [Bloomberg's independently reported letter review, republished by Yahoo](https://uk.finance.yahoo.com/news/anthropic-quick-entry-major-indexes-212606615.html) also identifies the five states and request, but the underlying signed December letters were not retrieved. Do not label a news paraphrase as a letter extract or claim government-hosted originals were read. The older Oregon November letter is a different event and is not used as substitute proof. StockAnalysis is a Reuters-based summary, not the Reuters original; the Euronext republication supplies the actual news copy read here.
+
+## Primary index checks
+
+- [Nasdaq's 3 December announcement](https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december), reopened: before US market open 21 December; Fast Entry plus annual reconstitution. No new delay confirmed by this page. [Nasdaq methodology FAQ, July 2026](https://indexes.nasdaq.com/docs/2026_NDX_Changes_FAQ.pdf), reopened: top-40 qualifying listings can enter on an accelerated timetable subject to criteria and review timing. Do not generalize this to every IPO or say every listing is admitted on its literal fifteenth day.
+- [FTSE Russell November FAQ](https://www.lseg.com/content/dam/ftse-russell/en_us/documents/policy-documents/ftse-faq-document-ipo-fast-entry-market-consultation-results.pdf), pages 3, 5–8: provider rationale is timely market representation; Anthropic's preliminary assessment aligns entry with December review, Russell US effective 14 December open, FTSE GEIS 21 December open. This FAQ's early price/size estimates are not current valuation facts. Its lock-up rules concern index float maintenance, not an instruction that all released shares must be sold.
+- [LSEG reconstitution calendar](https://www.lseg.com/en/ftse-russell/russell-reconstitution), read current page: implementation after US close 11 December. [4 December preliminary Russell 3000 additions](https://www.lseg.com/content/dam/ftse-russell/en_us/documents/other/ru3000-additions-20261204.pdf), page 1: Anthropic PBC / ANT. This supplies current planned addition evidence beyond the pre-IPO FAQ. The story says Russell index entry; do not claim this Russell 3000 list alone is a final Russell 1000 notice. Reuters separately reports the Russell US timing. All dates remain scheduled future events.
+
+## Primary sale-eligibility check and a material desk correction
+
+[Final 424B4 prospectus, filed 19 November](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm), printed pages 318–320, Shares Eligible for Future Sale. The table lists up to 174 million Class A plus 129 million Class N on 15 December: up to 303 million total. It also lists up to 315 million Class A shares eligible on 19 November. Therefore December 15 is not the first release or the first time any insider could sell. It is a further scheduled release; avoid the desk/secondary 'first unlock' framing.
+
+The table is subject to lock-up/market-standoff agreements, securities-law provisions including Rules 144/701 where relevant, affiliate limits and insider-trading policy. Class N converts to Class A on qualifying transfers. The Class N private-placement shares have separate restrictions and are not the same as this table's 129 million. Actual selling, matching counterparties and the founders' selling intentions are not established. Later staggered dates must not be summed casually into an asserted single-day supply number.
+
+[SEC submissions metadata](https://data.sec.gov/submissions/CIK0002130357.json) was checked and parsed to locate the final filing (accession 0001628280-26-074944). Actually downloaded the 14,400,535-byte HTML and extracted the relevant table, introductory qualifications and agreement/footnote text outside the repository. No massive filing or personal data was committed. This is the final prospectus, not the earlier November 10 draft. No subsequent change to a holder's trading permission was independently verified; recheck before a dated spoken release. 174 + 129 = 303 million; no dollar value inferred from stale prices.
+
+## Mechanism and interpretation
+
+A replicating fund adjusts exposure when its benchmark changes; actual trade timing, weight and methods depend on its mandate and implementation. No specific Indian AMC's December purchase was checked. The previously verified [Motilal Oswal brochure](https://www.motilaloswalmf.com/content/dam/motilal-mf/downloads/mf/leafletsbrochures/2026/oct/Index%20Fund%20Brochure%20-%20Sep%202026.pdf) is the earlier example of ETF replication/FoF exposure, not a fresh December holding confirmation. This story stays generic and conditional; no new subscription, tax or legal-recourse claim is made. Fund-unit exposure is not direct personal stock allotment.
+
+The calendar juxtaposition is editorial analysis. It does not prove that insiders will sell into index demand, a guaranteed price effect, manipulation or a transfer of losses. Officials' seasoning concern is their assessment, not our measured volatility forecast. The provider's representativeness rationale is acknowledged. Exclude JPMorgan's $12.7 billion estimate, $26.9 billion unlock value, current share returns, exact float, founder-control detail and SpaceX's price range; none is needed for this version's payoff or independently verified here.
+
+## Intake, preferences and approval
+
+Read LATEST and identical 9 December edition, TRACKER, collaboration instructions, hard rules, sequence/prosody guidance and approved Jio reference. The new index-delay tracker entry has no measured direction yet; the older Anthropic price story is COLD/fading. OYO is RISING/rising and SpiceJet auditor FLAT/new; both have pending, unapproved proposals. Research remains read-only. Today's strategy diff only changes the scoreboard timestamp; a requested shipping deadline does not approve this story or activate a production fallback. Existing human edits and drafts are preserved.
+
+Explicit preferences and untested engagement hypothesis are separated in the story file. Await human hook/story approval, then a manuscript with independent editorial/final factual checks before human voice review. Recheck index-provider responses, effective dates and sale restrictions before final words. No actual voice, measured duration, approval, production or public publishing exists.
