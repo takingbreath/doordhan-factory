@@ -4405,6 +4405,18 @@
      "yt_best_vph": 676,
      "yt_top": "5 Stocks Outperforming the Nifty 500: Deep Dive Analysis (81,155 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-11",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 12,
+     "yt_week_views": 98636,
+     "yt_best_vph": 579,
+     "yt_top": "5 Stocks Outperforming the Nifty 500: Deep Dive Analysis (83,319 views in 144h)",
+     "google_trending": []
     }
    ]
   },
@@ -12810,7 +12822,7 @@
    "first_seen": "2026-11-27",
    "lane": "hot",
    "window_until": "2026-12-10",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "desk 27 Nov, 9/10 pick",
     "2026-11-30: deep lane via Morning Context; last day 4 Dec",
@@ -12978,8 +12990,24 @@
      "yt_best_vph": 863,
      "yt_top": "How Daddy Walmart Pushed Out Flipkart CEO Who Beat Amazon | Insider Br (41,429 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-11",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 8,
+     "momentum_pct": 0,
+     "yt_week_videos": 12,
+     "yt_week_views": 77834,
+     "yt_best_vph": 627,
+     "yt_top": "Flipkart CEO Out: Insider Bribes, Losses & Hidden Fees You Paid | How  (45,112 views in 72h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-11",
+    "reason": "past its window"
+   }
   },
   {
    "id": "us-etf-premium-cap",
@@ -13152,6 +13180,18 @@
      "yt_best_vph": 695,
      "yt_top": "Forget Equal Weight S&P 500 ETFs (This Is Better.) (33,355 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-11",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 16,
+     "yt_week_views": 110924,
+     "yt_best_vph": 498,
+     "yt_top": "Forget Equal Weight S&P 500 ETFs (This Is Better.) (35,860 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -13314,6 +13354,18 @@
      "yt_week_views": 6816,
      "yt_best_vph": 284,
      "yt_top": "Billions in unclaimed money waiting for Australians | Sunrise (6,808 views in 24h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-11",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 4,
+     "momentum_pct": 0,
+     "yt_week_videos": 4,
+     "yt_week_views": 9956,
+     "yt_best_vph": 206,
+     "yt_top": "Billions in unclaimed money waiting for Australians | Sunrise (9,873 views in 48h)",
      "google_trending": []
     }
    ]
@@ -13654,6 +13706,18 @@
      "yt_best_vph": 2145,
      "yt_top": "Tata Sons IPO से पहले हलचल, Stake बेचने पर विचार कर रही हैं ये 4 बड़ी  (51,470 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-11",
+     "label": "FLAT",
+     "news_1d": 9,
+     "news_7d": 51,
+     "momentum_pct": 18,
+     "yt_week_videos": 12,
+     "yt_week_views": 106968,
+     "yt_best_vph": 1156,
+     "yt_top": "Tata Sons IPO से पहले हलचल, Stake बेचने पर विचार कर रही हैं ये 4 बड़ी  (55,486 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -13781,6 +13845,18 @@
      "yt_best_vph": 623,
      "yt_top": "Integris Medtech IPO Final Update | Medical Devices | Jayesh Khatri  (14,947 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-11",
+     "label": "RISING",
+     "news_1d": 23,
+     "news_7d": 48,
+     "momentum_pct": 48,
+     "yt_week_videos": 13,
+     "yt_week_views": 63745,
+     "yt_best_vph": 159,
+     "yt_top": "Integris Medtech IPO Review 2026 | Business, Financials & Risks (19,098 views in 120h)",
+     "google_trending": []
     }
    ]
   },
@@ -13895,6 +13971,18 @@
      "yt_best_vph": 305,
      "yt_top": "Why Is Everyone Obsessed With Singapore Airlines? (29,309 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-11",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 2,
+     "momentum_pct": 0,
+     "yt_week_videos": 20,
+     "yt_week_views": 858846,
+     "yt_best_vph": 4757,
+     "yt_top": "STAY AWAY - This Airline is SHOCKINGLY BAD! (570,809 views in 120h)",
+     "google_trending": []
     }
    ]
   },
@@ -13975,7 +14063,7 @@
    "first_seen": "2026-12-03",
    "lane": "deep",
    "window_until": "2026-12-10",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 3 Dec, 5/10"
    ],
@@ -14067,8 +14155,24 @@
      "yt_best_vph": 2408,
      "yt_top": "Nirmala Sitharaman Urges Private Companies to Hike Salaries as Corpora (231,195 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-11",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 16,
+     "yt_week_views": 439638,
+     "yt_best_vph": 1950,
+     "yt_top": "Nirmala Sitharaman Urges Private Companies to Hike Salaries as Corpora (234,048 views in 120h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-11",
+    "reason": "past its window"
+   }
   },
   {
    "id": "buffett-dies-96",
@@ -14203,6 +14307,18 @@
      "yt_best_vph": 93,
      "yt_top": "Razorpay IPO | 2,700 करोड़ जुटाने की तैयारी , मोटा पैसा कमाने का मौका? (4,441 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-11",
+     "label": "FLAT",
+     "news_1d": 0,
+     "news_7d": 19,
+     "momentum_pct": 0,
+     "yt_week_videos": 9,
+     "yt_week_views": 5633,
+     "yt_best_vph": 62,
+     "yt_top": "Razorpay IPO | 2,700 करोड़ जुटाने की तैयारी , मोटा पैसा कमाने का मौका? (4,459 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -14281,6 +14397,18 @@
      "yt_best_vph": 0,
      "yt_top": "",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-11",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
     }
    ]
   },
@@ -14347,6 +14475,18 @@
      "yt_best_vph": 0,
      "yt_top": "",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-11",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 12,
+     "yt_week_views": 21811,
+     "yt_best_vph": 161,
+     "yt_top": "Tata Sons IPO தயாராகிறதா? | RBI, Tax, SpiceJet, SEBI அதிரடி Updates |  (15,432 views in 96h)",
+     "google_trending": []
     }
    ]
   },
@@ -14361,7 +14501,8 @@
    "notes": [
     "sent 7 Dec, pick, 9/10",
     "2026-12-08: band Rs 12-13 confirmed; open 11-15 Dec, listing 18 Dec",
-    "2026-12-10: anchor book today, opens 11 Dec"
+    "2026-12-10: anchor book today, opens 11 Dec",
+    "2026-12-11: issue open 11-15 Dec"
    ],
    "readings": [
     {
@@ -14406,6 +14547,19 @@
      "yt_top": "IPO News Latest | OYO IPO Review | ₹13 का OYO IPO! पैसा बनेगा या फंसेग (38,159 views in 24h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-11",
+     "label": "HOT",
+     "news_1d": 16,
+     "news_7d": 56,
+     "momentum_pct": 29,
+     "yt_week_videos": 9,
+     "yt_week_views": 369432,
+     "yt_best_vph": 7861,
+     "yt_top": "OYO's IPO BREAKDOWN: 7 Hidden Things you need to know about PRISM IPO (188,663 views in 24h)",
+     "google_trending": [],
+     "desk_score": 9.0
     }
    ]
   },
@@ -14416,7 +14570,7 @@
    "first_seen": "2026-12-07",
    "lane": "hot",
    "window_until": "2026-12-10",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 7 Dec, 8/10",
     "2026-12-10: Fed +25bp to 4-4.25%; gold +2.1% to 3-week high then -2% in Asia"
@@ -14463,8 +14617,24 @@
      "yt_top": "Gold & Silver Urgent Update – Gold Price Analysis for 9 December Fed M (116,669 views in 24h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-11",
+     "label": "HOT",
+     "news_1d": 3,
+     "news_7d": 6,
+     "momentum_pct": 50,
+     "yt_week_videos": 11,
+     "yt_week_views": 435281,
+     "yt_best_vph": 4979,
+     "yt_top": "బంగారం ధరలు పడిపోతాయా? | US Fed Rate Decision Countdown | What Happens (119,491 views in 24h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-11",
+    "reason": "past its window"
+   }
   },
   {
    "id": "spicejet-auditor-exit",
@@ -14475,7 +14645,8 @@
    "window_until": "2026-12-11",
    "status": "active",
    "notes": [
-    "via ET Prime; Kalyaniwalla & Mistry quit 5 Dec"
+    "via ET Prime; Kalyaniwalla & Mistry quit 5 Dec",
+    "2026-12-11: BSE suspension from 10 Dec; flights grounded to 17 Dec; SAT hearing 11 Dec"
    ],
    "readings": [
     {
@@ -14506,6 +14677,19 @@
      "yt_best_vph": 4778,
      "yt_top": "BAD NEWS🔴 सब खत्म?😭 Stock 89% CRASH 🔴 Share Holders Wealth DESTROYED 🔴 (114,673 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-11",
+     "label": "FLAT",
+     "news_1d": 5,
+     "news_7d": 63,
+     "momentum_pct": 8,
+     "yt_week_videos": 17,
+     "yt_week_views": 181593,
+     "yt_best_vph": 2448,
+     "yt_top": "BAD NEWS🔴 सब खत्म?😭 Stock 89% CRASH 🔴 Share Holders Wealth DESTROYED 🔴 (117,517 views in 48h)",
+     "google_trending": [],
+     "desk_score": 8.0
     }
    ]
   },
@@ -14519,7 +14703,8 @@
    "status": "active",
    "notes": [
     "Reuters exclusive 8 Dec; Russell 11 Dec, unlock 15 Dec, Nasdaq-100 21 Dec",
-    "2026-12-10: Russell 1000 entry after close Fri 11 Dec; no reply to letters"
+    "2026-12-10: Russell 1000 entry after close Fri 11 Dec; no reply to letters",
+    "2026-12-11: Russell entry after close 11 Dec"
    ],
    "readings": [
     {
@@ -14536,6 +14721,19 @@
      "yt_week_views": 182811,
      "yt_best_vph": 817,
      "yt_top": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most? (78,415 views in 96h)",
+     "google_trending": [],
+     "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-11",
+     "label": "FLAT",
+     "news_1d": null,
+     "news_7d": 49,
+     "momentum_pct": 0,
+     "yt_week_videos": 5,
+     "yt_week_views": 131654,
+     "yt_best_vph": 674,
+     "yt_top": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most? (80,846 views in 120h)",
      "google_trending": [],
      "desk_score": 8.0
     }
