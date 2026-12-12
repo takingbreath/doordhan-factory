@@ -4417,6 +4417,18 @@
      "yt_best_vph": 579,
      "yt_top": "5 Stocks Outperforming the Nifty 500: Deep Dive Analysis (83,319 views in 144h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-12",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 18,
+     "yt_week_views": 236580,
+     "yt_best_vph": 2125,
+     "yt_top": "The fall of 5 famous stocks | What really happened? (50,992 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -13016,7 +13028,7 @@
    "first_seen": "2026-11-27",
    "lane": "deep",
    "window_until": "2026-12-11",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "The Ken 26 Nov"
    ],
@@ -13192,8 +13204,24 @@
      "yt_best_vph": 498,
      "yt_top": "Forget Equal Weight S&P 500 ETFs (This Is Better.) (35,860 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-12",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 16,
+     "yt_week_views": 171752,
+     "yt_best_vph": 474,
+     "yt_top": "Nvidia Just Missed Its SEC Filing — Here's Why I'm Still Buying (45,495 views in 96h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-12",
+    "reason": "past its window"
+   }
   },
   {
    "id": "unclaimed-assets-sc",
@@ -13366,6 +13394,18 @@
      "yt_week_views": 9956,
      "yt_best_vph": 206,
      "yt_top": "Billions in unclaimed money waiting for Australians | Sunrise (9,873 views in 48h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-12",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": 3,
+     "momentum_pct": 33,
+     "yt_week_videos": 5,
+     "yt_week_views": 13236,
+     "yt_best_vph": 151,
+     "yt_top": "Billions in unclaimed money waiting for Australians | Sunrise (10,848 views in 72h)",
      "google_trending": []
     }
    ]
@@ -13589,7 +13629,7 @@
    "first_seen": "2026-12-01",
    "lane": "hot",
    "window_until": "2026-12-11",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "new turn on tata-sons-board-nov30: board cleared listing 30 Nov",
     "2026-12-01: sent 1 Dec, pick"
@@ -13718,8 +13758,24 @@
      "yt_best_vph": 1156,
      "yt_top": "Tata Sons IPO से पहले हलचल, Stake बेचने पर विचार कर रही हैं ये 4 बड़ी  (55,486 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-12",
+     "label": "RISING",
+     "news_1d": 27,
+     "news_7d": 45,
+     "momentum_pct": 60,
+     "yt_week_videos": 7,
+     "yt_week_views": 45377,
+     "yt_best_vph": 1185,
+     "yt_top": "Why is Tata Sons being forced to go public? | The economics of panchay (28,448 views in 24h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-12",
+    "reason": "past its window"
+   }
   },
   {
    "id": "integris-medtech-ipo",
@@ -13728,7 +13784,7 @@
    "first_seen": "2026-12-01",
    "lane": "deep",
    "window_until": "2026-12-11",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "deep lane via The Ken 30 Nov",
     "2026-12-01: deep lane"
@@ -13857,8 +13913,24 @@
      "yt_best_vph": 159,
      "yt_top": "Integris Medtech IPO Review 2026 | Business, Financials & Risks (19,098 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-12",
+     "label": "RISING",
+     "news_1d": 18,
+     "news_7d": 46,
+     "momentum_pct": 39,
+     "yt_week_videos": 13,
+     "yt_week_views": 80651,
+     "yt_best_vph": 493,
+     "yt_top": "Integris Medtech IPO Listing Strategy | Buy, Hold or Sell | Encube Eth (11,827 views in 24h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-12",
+    "reason": "past its window"
+   }
   },
   {
    "id": "air-india-sia-30000cr",
@@ -13982,6 +14054,18 @@
      "yt_week_views": 858846,
      "yt_best_vph": 4757,
      "yt_top": "STAY AWAY - This Airline is SHOCKINGLY BAD! (570,809 views in 120h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-12",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 1,
+     "momentum_pct": 0,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
      "google_trending": []
     }
    ]
@@ -14319,6 +14403,18 @@
      "yt_best_vph": 62,
      "yt_top": "Razorpay IPO | 2,700 करोड़ जुटाने की तैयारी , मोटा पैसा कमाने का मौका? (4,459 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-12",
+     "label": "FLAT",
+     "news_1d": 0,
+     "news_7d": 16,
+     "momentum_pct": 0,
+     "yt_week_videos": 6,
+     "yt_week_views": 4631,
+     "yt_best_vph": 46,
+     "yt_top": "Razorpay IPO | 2,700 करोड़ जुटाने की तैयारी , मोटा पैसा कमाने का मौका? (4,461 views in 96h)",
+     "google_trending": []
     }
    ]
   },
@@ -14409,6 +14505,18 @@
      "yt_best_vph": 0,
      "yt_top": "",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-12",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 1,
+     "momentum_pct": 0,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
     }
    ]
   },
@@ -14487,6 +14595,18 @@
      "yt_best_vph": 161,
      "yt_top": "Tata Sons IPO தயாராகிறதா? | RBI, Tax, SpiceJet, SEBI அதிரடி Updates |  (15,432 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-12",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 13,
+     "yt_week_views": 22808,
+     "yt_best_vph": 129,
+     "yt_top": "Tata Sons IPO தயாராகிறதா? | RBI, Tax, SpiceJet, SEBI அதிரடி Updates |  (15,455 views in 120h)",
+     "google_trending": []
     }
    ]
   },
@@ -14558,6 +14678,19 @@
      "yt_week_views": 369432,
      "yt_best_vph": 7861,
      "yt_top": "OYO's IPO BREAKDOWN: 7 Hidden Things you need to know about PRISM IPO (188,663 views in 24h)",
+     "google_trending": [],
+     "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-12",
+     "label": "HOT",
+     "news_1d": 42,
+     "news_7d": 83,
+     "momentum_pct": 51,
+     "yt_week_videos": 10,
+     "yt_week_views": 990152,
+     "yt_best_vph": 17552,
+     "yt_top": "OYO IPO at Just ₹13 Per Share! 😱 Opportunity or Risk? (421,243 views in 24h)",
      "google_trending": [],
      "desk_score": 9.0
     }
@@ -14643,7 +14776,7 @@
    "first_seen": "2026-12-08",
    "lane": "deep",
    "window_until": "2026-12-11",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "via ET Prime; Kalyaniwalla & Mistry quit 5 Dec",
     "2026-12-11: BSE suspension from 10 Dec; flights grounded to 17 Dec; SAT hearing 11 Dec"
@@ -14690,8 +14823,24 @@
      "yt_top": "BAD NEWS🔴 सब खत्म?😭 Stock 89% CRASH 🔴 Share Holders Wealth DESTROYED 🔴 (117,517 views in 48h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-12",
+     "label": "FLAT",
+     "news_1d": 1,
+     "news_7d": 60,
+     "momentum_pct": 2,
+     "yt_week_videos": 15,
+     "yt_week_views": 23349,
+     "yt_best_vph": 75,
+     "yt_top": "SpiceJet Trading Suspended By BSE: ₹1,850 Cr Loss, Auditor Exit & ₹5,5 (1,793 views in 24h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-12",
+    "reason": "past its window"
+   }
   },
   {
    "id": "anthropic-index-delay",
@@ -14735,6 +14884,37 @@
      "yt_best_vph": 674,
      "yt_top": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most? (80,846 views in 120h)",
      "google_trending": [],
+     "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-12",
+     "label": "FLAT",
+     "news_1d": 17,
+     "news_7d": 50,
+     "momentum_pct": 34,
+     "yt_week_videos": 6,
+     "yt_week_views": 100234,
+     "yt_best_vph": 572,
+     "yt_top": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most? (82,354 views in 144h)",
+     "google_trending": [],
+     "desk_score": 9.0
+    }
+   ]
+  },
+  {
+   "id": "spicejet-sebi-probe",
+   "title": "SpiceJet: SEBI probe and share suspension",
+   "query": "SpiceJet SEBI|स्पाइसजेट सेबी",
+   "first_seen": "2026-12-12",
+   "lane": "deep",
+   "window_until": "2026-12-17",
+   "status": "active",
+   "notes": [
+    "Reuters exclusive 11 Dec; SAT order reserved"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-12",
      "desk_score": 8.0
     }
    ]
