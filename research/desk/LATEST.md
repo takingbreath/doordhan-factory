@@ -1,140 +1,139 @@
-# Doordhan desk research — Sat 12 Dec 2026
+# Doordhan desk research — Sun 13 Dec 2026
 
-Session: https://claude.ai/code/session_01PasrAu8J1fizixmEZ3Grvh
+Session: https://claude.ai/code/session_01PasrAtF14H7bjkTqStLrQ1
 
-**Pick: story 1.** Anthropic is ride #1 in this week's plan, and its script is due by Mon 14 Dec. It joined the Russell 1000 after Friday's US close, so index funds hold it from Monday's open. Up to 303 million locked shares become free to sell on Tue 15 Dec. On Mon 21 Dec it enters the Nasdaq-100, which Indian Nasdaq-100 funds track. We found no Indian Short or Reel on the unlock or the index entry, and E15 reached 12,700 people on this name. It ties with OYO at 9; Anthropic wins because it is ride #1 and its date can't move. Bets: a split-screen opener (Claude logo over '303 million shares, Tue') and a line worth sending (to the friend with a Nasdaq-100 fund). Facts only: no buy, sell or 'wait for the unlock' call, and no price chart or price levels.
+**Pick: story 1.** Anthropic is ride #1 in this week's plan, and the plan says to have its script by tomorrow, Mon 14 Dec. Up to 303 million locked shares become free to sell on Tue 15 Dec, and it enters the Nasdaq-100 (which Indian Nasdaq-100 funds track) before the open on Mon 21 Dec. Search is HOT this morning, and yesterday's checks found no Indian Short or Reel on the unlock. E15 reached 12,700 people on this name. Bets: a split-screen opener (Claude logo over the unlock date) and a line worth sending (to the friend with a Nasdaq-100 fund). Facts only: no buy, sell or 'wait for the unlock' call, and no price chart or price levels.
 
-Runner-up: 2: OYO. Its IPO closed day 1 only 0.40x subscribed, with retail at 0.47x, despite the Rs 13 pitch every reel is selling. Bidding reopens Mon 14 Dec and closes Tue 15 Dec. 3: SpiceJet (ride #4, deep lane). Reuters reports SEBI is probing its accounts, and SAT reserved its order on the share suspension. Shareholders can't sell meanwhile.
+Runner-up: 2: SpiceJet. It has three active aircraft, its shares can't trade, and it told the tribunal that its Rs 2,000 crore investor could walk away if the suspension lasts past 31 Dec. Two Reels already passed 850K, so it needs the shareholder angle. 3: PhonePe (deep lane). It made its first profit while UPI stays free for users, ahead of a Rs 12,000 crore IPO. The 'who pays for free UPI' clip of its co-founder ran at 135x this week.
 
-## 1. Anthropic is now in the Russell 1000. On Tuesday up to 303 million locked shares become free to sell, and on 21 Dec it enters the Nasdaq-100
+## 1. On Tuesday up to 303 million Anthropic shares become free to sell. Six days later, Nasdaq-100 index funds, including the ones Indians hold, have to buy
 
-Hot lane (tracked since 7 Dec; new since yesterday: it joined the Russell 1000 after Friday's close despite the five states' request); this week's plan, ride #1 (script by Mon 14 Dec) · RISING (Anthropic stock: news 36 today of 100 this week); no Indian Short or Reel on the unlock or the index entry · **9/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `anthropic-index-delay`
+Hot lane (tracked since 7 Dec; HOT on search today, up from FLAT; the unlock is on Tuesday); this week's plan, ride #1 (script by Mon 14 Dec) · HOT (Anthropic stock: news 24 today of 100 this week; YouTube 15 videos this week, 248K views); no Indian Short or Reel on the unlock found yesterday · **9/10** (momentum 3/3, stake 1/1, shareability 1/2, gap 2/2, known name 2/2) · tracker id `anthropic-index-delay`
 
-Window: Mon 14 Dec (Russell effective) to Mon 21 Dec (Nasdaq-100 entry). The dated peg is the unlock on Tue 15 Dec, so post by Mon 14 Dec evening.
+Window: Unlock Tue 15 Dec; Nasdaq-100 entry before the open Mon 21 Dec. Post by Mon 14 Dec evening to beat the unlock.
 
 ### What's happening
-- FTSE Russell added Anthropic (ANT) to the Russell 1000, the Russell Top 200 and the Russell Small Cap Completeness index after the US close on Fri 11 Dec. The change takes effect at Monday's open, 14 Dec. Five US states' financial officers had asked for a delay; the addition went ahead.
-- Index buying estimates: about $2.5 billion for the Russell entry (Storebrand, using HSBC figures; a projection) and about $12.7 billion for the Nasdaq-100 entry (J.P. Morgan). Nasdaq-100 entry is before the open on Mon 21 Dec.
-- Tue 15 Dec: up to 303 million shares come out of lock-up (up to 174 million Class A, 129 million Class N). That is a ceiling on what may be sold, not a forecast. Another 303 million follow on 5 Jan, then 353 million each on 19 Jan and 2 Feb, then up to 1.7 billion after the FY2026 results.
-- Price: $83 IPO (priced 18 Nov, traded 19 Nov). Near $118-120 on Fri 11 Dec, about 43% above the IPO price.
-- For Indian viewers: anyone holding a Nasdaq-100 fund or a US-index fund of funds will own a slice of Anthropic from 21 Dec, in the same week insiders get their first chance to sell.
+- Anthropic (ticker ANT) joined the Russell 1000 after the US close on Fri 11 Dec; the change takes effect at the open on Mon 14 Dec. Five US states' financial officers had asked for a delay; it went ahead.
+- Tue 15 Dec: up to 303 million shares come out of lock-up (174 million Class A, 129 million Class N). That is a ceiling, not a forecast of sales. More follow: up to 303 million on 5 Jan, 353 million each on 19 Jan and 2 Feb, then up to 1.7 billion after the FY2026 results.
+- Mon 21 Dec, before the open: Anthropic enters the Nasdaq-100. J.P. Morgan estimates about $12.7 billion of index-fund buying.
+- IPO price $83 (19 Nov). It closed at a record $121.04 on 4 Dec; reports put it near $118-120 on Fri 11 Dec, roughly 40% above the IPO price.
+- For Indian viewers: a Nasdaq-100 fund or a US-index fund of funds will hold Anthropic from 21 Dec, the week after insiders get their first chance to sell.
 
 ### The curiosity gap
-- On Tuesday, Anthropic's insiders get their first chance to sell. The next week, index funds, including the Nasdaq-100 funds Indians hold, have to buy. Who is selling to whom?
-- The share is up about 43% since the IPO, and up to 303 million shares unlock on one day. Do insiders sell, or hold?
-- Five US states asked the index makers to wait. They went ahead anyway. What were the states worried about?
+- On Tuesday, insiders can sell for the first time. Six days later, index funds have to buy. Who is selling to whom?
+- If you hold a Nasdaq-100 fund, you will own Anthropic from 21 Dec whether you chose to or not. At what point in the story do you come in?
+- The share is about 40% above its IPO price. Do the people who know the company best cash out?
 
 ### How hot it is
-- trends.py 'Anthropic stock': RISING, news 36 today of 100 this week (36%); YouTube 11 videos this week, 98K views, best 572/hr.
-- vidIQ YouTube search (Shorts, India, since 1 Dec, 'Anthropic share lock in expiry Nasdaq 100'): no results.
-- vidIQ Instagram outliers (India, since 28 Nov): nothing on Anthropic's stock. The nearest is the same shape on another stock: @thewealthcode08, 'NSE share lock-in opens on 21 Dec', 102K at 40x.
-- Tracker: anthropic-index-delay FLAT, rising.
+- trends.py 'Anthropic stock': HOT, news 24 today of 100 this week; YouTube 15 videos this week, 248K views, best 8,747/hr (a CNBC segment that covers Anthropic among other stocks).
+- Tracker: anthropic-index-delay FLAT yesterday, HOT today.
+- vidIQ (12 Dec, carried over; not re-run today): no Indian YouTube Short and no Indian Instagram outlier on Anthropic's unlock or index entry. Nearest same-shape reel: @thewealthcode08 on the NSE lock-in.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@thewealthcode08 (Instagram, 10K)](https://www.instagram.com/reel/Dgt87ItTVnu) | Adjacent, same shape: a lock-in expiry explained. Talking head with a headline card on the top half, 'NSE share lock-in opens on 21 December 2026' | 102K | 40x | 9 Dec |
+| [@thewealthcode08 (Instagram, 10K)](https://www.instagram.com/reel/Dgt87ItTVnu) | Adjacent, same shape: a lock-in expiry explained, headline card on the top half over a talking head ('NSE share lock-in opens on 21 December 2026') | 102K | 40x | 9 Dec |
 | [@grorealwithchiraag (Instagram, 31K)](https://www.instagram.com/reel/DgrXnGrIUhh) | Adjacent split screen: an IPO fact box above a talking head (OYO) | 317K | 28x | 8 Dec |
 
 _A lock-in expiry explained in a split screen travelled this week (NSE, 40x). Nobody in India has done it for Anthropic, the name E15's 12,700 viewers already know._
 
 ### Facts and sources
-- Added to the Russell 1000, Russell Top 200 and Russell Small Cap Completeness after the close on 11 Dec, effective at the open on Mon 14 Dec; the five states' delay request didn't stop it; Nasdaq-100 entry before the open on Mon 21 Dec; J.P. Morgan estimate of $12.7 billion of Nasdaq-100 index-fund inflows. — [stockanalysis.com, 11 Dec 2026](https://stockanalysis.com/news/anthropic-joins-russell-1000-december-reshuffle/)
-- Near $118, up about 1% on Fri 11 Dec, after +3.6% early, last near $120; about 43% above the $83 IPO price; about $2.5 billion of Russell passive buying (Storebrand/HSBC projection); up to 303 million shares eligible for sale Tue 15 Dec. — [Parameter, 11 Dec 2026](https://parameter.io/anthropic-ant-stock-joins-russell-1000-today-with-2-5b-in-buying-estimated/)
-- Unlock schedule: 15 Dec up to 303 million (174M Class A, 129M Class N); 5 Jan 2027 up to 303 million; 19 Jan and 2 Feb up to 353 million each; then up to 1.7 billion after FY2026 results; IPO price $83. — [Highwire lockup schedule, checked against filings, updated 11 Dec 2026](https://www.highwire.news/insights/anthropic-lockup-schedule)
+- Unlock schedule: 15 Dec up to 303 million (174M Class A, 129M Class N); 5 Jan up to 303 million; 19 Jan and 2 Feb up to 353 million each; then up to 1.7 billion after FY2026 results; IPO price $83. The page says 'as of December 12, 2026' the next release is 15 Dec. — [Highwire lock-up schedule (opened today)](https://www.highwire.news/insights/anthropic-lockup-schedule)
+- Added to the Russell 1000 after the close on 11 Dec, effective at the open on Mon 14 Dec; the five states' delay request didn't stop it; Nasdaq-100 entry before the open on Mon 21 Dec; J.P. Morgan estimate of $12.7 billion of Nasdaq-100 index-fund inflows. — [stockanalysis.com, 11 Dec 2026 (opened 12 Dec)](https://stockanalysis.com/news/anthropic-joins-russell-1000-december-reshuffle/)
+- Near $118-120 on Fri 11 Dec, about 43% above the $83 IPO price; about $2.5 billion of Russell passive buying (Storebrand/HSBC projection). — [Parameter, 11 Dec 2026 (opened 12 Dec)](https://parameter.io/anthropic-ant-stock-joins-russell-1000-today-with-2-5b-in-buying-estimated/)
 
 ### Watch out
 - 303 million is the most that may be sold, not what will be sold. Say 'can sell', never 'will sell'.
-- Friday's price comes from intraday reports ($118-120); we found no official close. Don't put a price level or a chart on screen (SEBI price-data rule). The % above the IPO price can be said as about 40%.
-- The $2.5 billion and $12.7 billion are estimates from HSBC/Storebrand and J.P. Morgan. Say so.
-- The state treasurers are elected politicians. Say 'five US states' in words, and keep their photos off screen.
+- We found no official Friday close. One search summary gave $88.91 for 'Friday', but that is an older date; the newest reports say $118-120. Say 'about 40% above the IPO price' and keep price levels and charts off screen (SEBI price-data rule).
+- $12.7 billion (J.P. Morgan) and $2.5 billion (Storebrand/HSBC) are estimates. Say so.
+- The five state officers are elected politicians: say 'five US states' in words, no photos.
 - No buy, sell or 'wait for the unlock' call.
 
-## 2. OYO's 'Rs 13 share' IPO closed its first day only 0.40x subscribed. Retail filled under half its quota, and two bidding days are left
+## 2. SpiceJet is down to three active aircraft, its shares can't trade, and it told the tribunal its Rs 2,000 crore rescue could collapse. About 4.5 lakh shareholders wait on one order
 
-Hot lane (tracked since 7 Dec; new since yesterday: day 1 closed only 0.40x subscribed) · HOT (news 42 today of 83 this week; YouTube best 17,552 views/hr) · **9/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `oyo-ipo-price-band`
+Hot lane (tracked since 12 Dec as deep lane; RISING on search today, news 50% today; new since yesterday: SpiceJet told SAT its Rs 2,000 crore investor could walk away if the suspension runs past 31 Dec); this week's plan, ride #4 · RISING (SpiceJet: news 50 today of 100 this week; YouTube 1.74M views this week, best 11,490/hr) · **8/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `spicejet-sebi-probe`
 
-Window: Mon 14 and Tue 15 Dec (the last two bidding days); allotment Wed 16 Dec; listing Fri 18 Dec is the follow-up.
+Window: Until SAT rules on interim relief (any day), or Thu 17 Dec when flights are due to resume. The investor's stated line is 31 Dec.
 
 ### What's happening
-- PRISM (OYO's parent) opened its Rs 3,350 crore IPO on Fri 11 Dec at Rs 12-13 a share. It is all new shares. Anchors took Rs 1,507 crore on 10 Dec (GIC, Khazanah, LIC and others).
-- End of day 1 (5:40 pm): 0.40x overall. Retail 0.47x, QIB 0.51x (excluding anchors), NII 0.14x, employees 3.06x. At 12:30 pm, bids were 24.3 crore shares against 153.6 crore on offer (16%).
-- Context from yesterday's desk (Inc42, 7 Dec): about $2.5 billion valuation at the top of the band, against about $12 billion targeted in 2021. Of the Rs 994.2 crore FY26 net profit, Rs 677.6 crore was a deferred-tax credit.
-- Bidding reopens Mon 14 Dec and closes Tue 15 Dec. Listing on BSE and NSE on Fri 18 Dec.
+- BSE suspended trading in SpiceJet shares from 10 Dec because the airline missed its deadline for results. Its March-quarter results came on 6 Dec; the June-quarter results are still pending. The statutory auditor (Kalyaniwalla & Mistry) resigned, citing an inability to obtain audit evidence.
+- At the Securities Appellate Tribunal on Fri 11 Dec, SpiceJet asked for trading to resume and said a proposed Rs 2,000 crore investment could collapse: the investor could wait until 31 Dec but might withdraw if the suspension lasts beyond that. SEBI opposed a stay. SAT reserved its order. About 4.5 lakh shareholders are affected.
+- Under BSE's rules, delivery-only trading is allowed after 15 days, on the first trading day of each week, for six months.
+- Operations: scheduled flights are suspended until 17 Dec; the DGCA told it to stop new bookings during a maintenance probe. Business Today counts three active aircraft (two 737s, one Q400), against about 100 in March 2020 and 24 in March 2025.
 
 ### The curiosity gap
-- Every reel sold OYO as 'just Rs 13 a share', and almost a million people watched one. So why did retail fill less than half its quota on day 1?
-- OYO's own employees bid for 3x their quota; the public bid for under half of theirs. What do the employees see?
-- Does a 'cheap' share price mean a cheap company? At Rs 13, OYO is still valued at about Rs 23,000 crore.
+- An airline with three working planes says an investor is ready to put in Rs 2,000 crore, but only if the shares start trading again by 31 Dec. Why would trading decide a rescue?
+- 4.5 lakh people own SpiceJet shares and can't sell them. What happens to a share when the exchange switches it off?
+- 100 planes in 2020, three today. Where did the airline go?
 
 ### How hot it is
-- trends.py 'OYO IPO': HOT, news 42 today of 83 this week (51%); YouTube 10 videos this week, 982K views, best 17,552/hr ('OYO IPO at Just Rs 13 Per Share! Opportunity or Risk?', 421K in 24 h).
-- vidIQ keyword research (India, yesterday): 'oyo ipo' about 33,800 searches a month, competition 45.
-- vidIQ Instagram outliers (India, since 28 Nov): @hisaabkibaat 996K (108x), @trganesh_official 310K (86x), @grorealwithchiraag 317K (28x), @etnow 107K (31x).
-- Tracker: oyo-ipo-price-band HOT, rising.
+- trends.py 'SpiceJet': RISING, news 50 today of 100 this week; YouTube 18 videos this week, 1.74M views, best 11,490/hr ('WTF Is Wrong With SpiceJet? How an Airline Bought for Rs 2...', 1.1M in 96 h).
+- vidIQ Instagram outliers (India, since 29 Nov): five SpiceJet reels, from 94K to 1.6M (below).
+- vidIQ YouTube Shorts (India, since 5 Dec, by views): the suspension explainers run 9K-58K; none above 60K.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@hisaabkibaat (Instagram, 7.2K)](https://www.instagram.com/reel/DgrQiHDoklB) | Animated: 'one share only Rs 13, put in Rs 14,989, how much profit?' | 996K | 108x | 8 Dec |
-| [@trganesh_official (Instagram, 3.3K)](https://www.instagram.com/reel/DguqbFMA_sd) | Presenter over a hotel lobby, 'OYO IPO share price Rs 13', debt and legal cases as a checklist | 310K | 86x | 9 Dec |
-| [@grorealwithchiraag (Instagram, 31K)](https://www.instagram.com/reel/DgrXnGrIUhh) | Split screen: IPO fact box over a talking head, 'Loss? or big opportunity?' | 317K | 28x | 8 Dec |
+| [@gaurav_karan_chaudhary (Instagram, 336K)](https://www.instagram.com/reel/DgkGYqchIr8) | 'Why Indian airlines keep collapsing': B-roll of SpiceJet planes plus talking head and charts, the industry angle | 1.6M | 17x | 5 Dec |
+| [@financewizardcl (Instagram, 1.2M)](https://www.instagram.com/reel/DgiKPiBSuTz) | 'Is SpiceJet shutting down?': split screen, presenter over plane clips and headlines | 852K | 18.6x | 4 Dec |
+| [@investwithnaman_ (Instagram, 3K)](https://www.instagram.com/reel/DgxIckLMeTm) | Breaking-news card over a reaction face: 'Your shares aren't zero yet, but your exit route just got blocked' | 383K | 6.9x | 10 Dec |
+| [@cnbcawaaz (Instagram, 2.3M)](https://www.instagram.com/reel/Dgwysuohp7h) | Newsroom presenter: flights stopped, now trading stopped too; what it means for shareholders | 142K | 4.3x | 10 Dec |
+| [@caharsh_insta (Instagram, 35K)](https://www.instagram.com/reel/DgpPkZfxbP2) | The auditor's resignation and the '4,000 CR+' number, talking head with screenshots | 94K | 4.2x | 7 Dec |
 
-_Every breakout was made before the issue opened and sells the Rs 13 price. Nobody has reported what happened once bidding opened: the public held back while OYO's employees bid 3x._
+_The collapse and the suspension are both well covered (two reels past 850K). Nobody has done the new turn from SAT: the Rs 2,000 crore rescue hangs on the shares trading again by 31 Dec._
 
 ### Facts and sources
-- Day 1 at 5:40 pm, 11 Dec: overall 0.40x; QIB (ex-anchor) 0.51x; NII 0.14x (bNII 0.15x, sNII 0.11x); retail 0.47x; employees 3.06x; anchors Rs 1,507 crore on 10 Dec; bidding resumes Mon 14 Dec, closes 15 Dec; allotment 16 Dec; listing 18 Dec. — [IPO Guru, 11 Dec 2026](https://www.ipoguru.in/news/oravel-stays-ltd-oyo-ipo-subscription-status)
-- 12:30 pm day 1: 24,31,01,979 shares bid of 1,53,58,67,422 offered (16%); band Rs 12-13; lot 1,153 shares; Rs 3,350 crore; anchors Rs 1,507 crore incl. GIC, Khazanah, LIC. — [Upstox, 11 Dec 2026](https://upstox.com/news/market-news/ipo/oyo-ipo-day-1-issue-subscribed-16-so-far-check-price-band-lot-size-other-details/article-204892/)
-- Valuation nearly Rs 23,000 crore (about $2.5 bn) at the top of the band; cut from Rs 6,650 crore; FY26 net profit Rs 994.2 crore incl. Rs 677.6 crore deferred-tax credit. — [Inc42, 7 Dec 2026 (verified on yesterday's desk)](https://inc42.com/buzz/oyo-parent-prism-sets-₹12-13-ipo-price-band-eyes-₹23000-cr-valuation/)
+- Rs 2,000 crore proposed investment could collapse; investor could wait until 31 Dec and might withdraw after; about 4.5 lakh shareholders; BSE suspension from 10 Dec for delayed results; March-quarter results filed 6 Dec, June quarter pending; auditor resigned 5 Dec; SAT reserved its order; SEBI opposed a stay; delivery trading after 15 days on the first trading day of each week for six months. — [NewsX, 12 Dec 2026](https://newsx.com/india/will-spicejet-shut-down-airline-tells-sat-rs-2000-crore-investment-could-collapse-as-45-lakh-shareholders-face-trading-ban-298521)
+- Three active aircraft (two 737s, one Q400), down from six; about 100 aircraft in March 2020 and 24 in March 2025; scheduled flights suspended until 17 Dec; DGCA halted fresh bookings amid a maintenance probe; auditor Kalyaniwalla & Mistry resigned citing inability to obtain audit evidence; market share 0.6% in Sept, 1% in Oct. — [Business Today, 10 Dec 2026](https://www.businesstoday.in/latest/corporate/story/grounded-and-shrinking-spicejet-now-has-just-three-active-aircraft-572422-2026-12-10)
 
 ### Watch out
-- Day 1 is a snapshot, and big IPOs usually fill on the last day. Monday's and Tuesday's numbers may change the story, so re-check before scripting.
-- No apply or skip call. Don't use the GMP as a listing forecast.
-- Ritesh Agarwal's photo is fine (a founder, not a politician).
+- Sources differ on SpiceJet's last share price (Rs 8.01 in one, Rs 31.70 on another page). Leave the price out; it's also the SEBI price-data rule.
+- The investor is unnamed in what we opened. Say 'an investor'.
+- Chairman Ajay Singh is a businessman, not a politician, so his photo is allowed; keep the aviation minister and any MP out of frame.
+- No 'sell when it reopens' or 'buy the dip' call.
 
-## 3. Reuters: SEBI is probing SpiceJet's accounts. The tribunal has reserved its order on the share suspension, so shareholders can't sell meanwhile
+## 3. UPI is free for you, yet PhonePe just made its first profit: Rs 201 crore in six months, ahead of a Rs 12,000 crore IPO. Where did the money come from?
 
-Deep lane (Reuters exclusive, 11 Dec: SEBI probes SpiceJet); this week's plan, ride #4 · FLAT to COLD on search (SpiceJet SEBI: news 3 today of 6; YouTube best 557/hr), but no reel tells it from the shareholder's side · **8/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `spicejet-sebi-probe`
+Deep lane (The Arc, 'PhonePe's turn to profit in four charts', 12 Dec; filing reported 9 Dec) · FLAT on search (PhonePe IPO: news 0 today of 10 this week); the adjacent 'who pays for free UPI' clip of its co-founder ran at 135x this week · **8/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `phonepe-first-profit`
 
-Window: Until SAT rules (any day) or Thu 17 Dec (planned flight restart), whichever comes first. SpiceJet says it will file the pending results by 31 Dec.
+Window: Through 31 Dec: updated IPO papers are expected by month-end, and NPCI's 30% UPI market-share deadline is 31 Dec (reports say it is likely to be extended again).
 
 ### What's happening
-- Reuters (11 Dec, two people familiar): SEBI is examining SpiceJet's accounts and results over roughly the past two years, including how funds were used, for possible disclosure violations and financial irregularities. It is preliminary, with no findings. SpiceJet says it has received no notice from SEBI.
-- The airline's own figures: auditors lacked evidence for Rs 61.1 crore of expenses and advances. Consolidated cash on 31 Mar 2026 was Rs 35.62 crore. It says revival depends on raising Rs 5,500 crore.
-- BSE suspended trading from 10 Dec because the June and September quarter results are unfiled. The March quarter results, due in May, came only on 6 Dec. SpiceJet asked for time to 31 Dec, and BSE did not respond.
-- At SAT on Fri 11 Dec, SEBI's counsel said the airline has had no CFO for about six months, and that more time 'could open a Pandora's box' for other companies. SpiceJet's counsel said shareholders who want to exit should be able to sell. SAT reserved its order.
-- Flights are cancelled until 17 Dec.
+- PhonePe posted its first consolidated net profit: Rs 201.2 crore for April-September 2026 (H1 FY27), against a Rs 1,249.7 crore loss a year earlier. In FY26 it lost Rs 2,792 crore.
+- Revenue rose about 25% to Rs 4,889 crore. Lending revenue rose 143% to Rs 902 crore; merchant revenue rose 45% to Rs 2,161 crore, 44% of the total. UPI transfers stay free for users.
+- The IPO is expected to be an offer for sale of about Rs 12,000 crore, so existing shareholders sell and PhonePe gets no new money. Valuation estimates are $12-15 billion. No dates yet.
+- NPCI's 30% UPI market-share cap is due on 31 Dec. Reports on 10 Dec say NPCI will likely extend it again; PhonePe and Google Pay together hold under 78% of UPI transactions.
 
 ### The curiosity gap
-- Your SpiceJet shares are in your demat, the exchange won't let you sell them, and now the regulator is looking at the books. What happens to a share in limbo?
-- A listed airline has had no CFO for six months, and its last results were signed by a deputy. How did nobody notice?
-- SpiceJet says the suspension scares off the investor who could save it. SEBI says letting it slide would open a Pandora's box. Who's right?
+- Nobody pays PhonePe to send money on UPI, yet it made Rs 201 crore in six months. What is it actually selling?
+- Last year it lost Rs 2,792 crore. Six months later it is profitable, just before the IPO. What changed?
+- When it lists, the money goes to Walmart and the other early investors, not to PhonePe. Who is cashing out?
 
 ### How hot it is
-- trends.py 'SpiceJet SEBI': COLD, news 3 today of 6 this week; YouTube 8 videos this week (6 in the last 24 h), 25K views, best 557/hr ('BSE suspends trading in airline's shares').
-- Yesterday's vidIQ Instagram outliers on SpiceJet were all about the grounding and an Adani rescue: @drekoaviation 3.2M (266x), @marketswithjayant 727K (229x), @igr_media 919K (56x).
-- Deep leads: ET Prime 'The SpiceJet File: 7 years, 3 auditors, 1 warning' (7 Dec); The Core 'An airline failure puts the spotlight on massive infra investments' (11 Dec).
+- trends.py 'PhonePe IPO': FLAT, news 0 today of 10 this week; YouTube 7 videos this week, 83K views.
+- vidIQ Instagram outliers (India, since 29 Nov): the co-founder's 'UPI is free for you, so who pays for it?' podcast clip, reposted by two pages: 711K (135x) and 870K (20x). No reel on the profit itself.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@marketswithjayant (Instagram, 521K)](https://www.instagram.com/reel/DgpWMQpRL9Z) | Talking head with headline overlays: 'SpiceJet's debt, from the taxpayer's pocket?' | 727K | 229x | 7 Dec |
-| [@drekoaviation (Instagram, 24K)](https://www.instagram.com/reel/Dgf0VpasRmZ) | Static shot of a SpiceJet plane, text 'SpiceJet grounds all flights as airline runs out of funds' | 3.2M | 266x | 3 Dec |
+| [@run.startup (Instagram, 110K)](https://www.instagram.com/reel/DgkmQ02gBaH) | Podcast clip: PhonePe's co-founder explains who pays for 'free' UPI | 711K | 135x | 5 Dec |
+| [@venturetalkshow (Instagram, 162K)](https://www.instagram.com/reel/Dgh5lc9vCyr) | The same clip, original podcast | 870K | 20x | 4 Dec |
 
-_The breakouts covered the grounding. Nobody has told shareholders about the SEBI probe or the share limbo, or the missing CFO._
+_Free UPI and who pays for it pulled 1.5 million views in a week. Nobody has followed it with the answer the filing gives: lending and merchants, and the first profit, just before an IPO where only the old investors sell._
 
 ### Facts and sources
-- SEBI probe reported by Reuters (two people familiar), preliminary, no findings; accounts and results of about two years and fund use; SpiceJet: no notice from SEBI; Rs 61.1 crore of expenses and advances lacked audit evidence; cash Rs 35.62 crore on 31 Mar 2026 (Rs 38.82 crore a year earlier); Rs 5,500 crore fundraise; flights suspended to 17 Dec; results by 31 Dec. — [ETV Bharat (ANI, citing Reuters), 11 Dec 2026](https://www.etvbharat.com/en/business/sebi-probing-spicejet-over-possible-disclosure-violations-financial-irregularities-report-enn26121103775)
-- SAT heard the appeal on 11 Dec and reserved its order; suspension from 10 Dec over unfiled June and September quarter results; March quarter results filed only 6 Dec; BSE's 9 Nov letter set 7 Dec for Rs 17 lakh in fines and the results; SpiceJet asked to 31 Dec; SEBI's counsel: no CFO for about six months, March results signed by the deputy CFO, 'Pandora's box'; SpiceJet's counsel: shareholders who want to exit should be able to sell. — [India.com (PTI), 11 Dec 2026](https://www.india.com/business/spicejet-tells-sat-bse-suspension-threatens-airlines-revival-4-5-lakh-investors-8552435/)
+- H1 FY27 net profit Rs 201.2 crore vs a Rs 1,249.7 crore loss in H1 FY26; revenue Rs 4,889 crore, +24.89%; lending revenue Rs 901.9 crore, +142.7%; merchant revenue Rs 2,161.1 crore, +44.6%, 44.2% of revenue; FY26 loss Rs 2,792 crore; IPO papers 'in the next few weeks'. — [Inc42, 9 Dec 2026](https://inc42.com/buzz/phonepe-turns-profitable-posts-profit-of-₹201-cr-in-h1-fy27/)
+- IPO of about Rs 12,000 crore, expected to be entirely an offer for sale by existing shareholders; valuation estimate $12-15 billion (merchant bankers). — [Free Press Journal, 9 Dec 2026](https://freepressjournal.in/business/phonepe-enters-profit-territory-for-the-first-time-fintech-giant-sets-sights-on-12000-crore-ipo)
+- NPCI likely to extend the 31 Dec 2026 deadline for the 30% UPI market-share cap, possibly for a shorter period; PhonePe and Google Pay together below 78%, from about 85% in Dec 2024. — [Free Press Journal, 10 Dec 2026](https://freepressjournal.in/business/npci-likely-to-extend-30-upi-market-share-cap-deadline-again)
 
 ### Watch out
-- The SEBI probe is a Reuters report from unnamed sources, and SpiceJet denies getting any notice. Say 'Reuters reports', never 'SEBI found'.
-- The '4.5 lakh investors' figure is in India.com's headline but not in its body. Leave it out unless it's checked.
-- Yesterday's sources disagreed on which quarters are unfiled. The SAT hearing reports say June and September, with March filed late on 6 Dec; use those.
-- SAT may rule any day. Re-check before scripting. No price level on screen, no 'exit now' call. Keep the aviation minister off screen.
+- We could not open The Arc's article text (paywalled); every number above comes from open pages. Credit 'via The Arc' only if the angle is taken from it.
+- One outlet gives the prior-year H1 loss as Rs 1,444.4 crore; Inc42 and FPJ give Rs 1,249.7 crore. Use 1,249.7 or leave it out.
+- PhonePe's own UPI share for October 2026 (a search summary said 45.1%) is not on any page we opened. Don't use it.
+- IPO facts only; no apply or skip call. The co-founder's podcast clip is someone else's footage; his photo is allowed, his invented words are not.
 
 ## Stories we're tracking
 
@@ -142,25 +141,25 @@ Full board: research/desk/TRACKER.md
 
 | Story | Now | Direction | Day | Status |
 |---|---|---|---|---|
-| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | rising | 56 | active |
-| SC closes unclaimed-money PIL; Rs 86,917 crore in RBI's DEA Fund (`unclaimed-assets-sc`) | COLD | rising | 15 | active |
-| Air India Rs 30,000 cr equity raise; SIA up to Rs 8,700 cr for 25.1% (`air-india-sia-30000cr`) | COLD | fading | 11 | active |
-| Razorpay UDRHP: Rs 77 cr cyber frauds; RBI net worth Rs 190 cr vs Rs 737 cr (`razorpay-udrhp-fraud`) | FLAT | steady | 9 | active |
-| Garuda Aerospace (Dhoni-backed) IPO pitch has holes (Morning Context) (`garuda-aerospace-ipo`) | COLD | steady | 8 | active |
-| SEBI criminal prosecution of Avadhut Sathe Trading Academy (Rs 546 cr refund, Rs 100 cr not deposited) (`avadhut-sathe-sebi-prosecution`) | COLD | steady | 7 | active |
-| OYO parent PRISM IPO: price band Rs 12-13, Rs 27,000 cr EV vs $12 bn asked in 2021 (`oyo-ipo-price-band`) | HOT | rising | 6 | active |
-| Five US states ask to delay Anthropic's index entry (`anthropic-index-delay`) | FLAT | rising | 4 | active |
-| SpiceJet: SEBI probe and share suspension (`spicejet-sebi-probe`) | - | new | 1 | active |
+| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | steady | 57 | active |
+| Air India Rs 30,000 cr equity raise; SIA up to Rs 8,700 cr for 25.1% (`air-india-sia-30000cr`) | COLD | rising | 12 | active |
+| Razorpay UDRHP: Rs 77 cr cyber frauds; RBI net worth Rs 190 cr vs Rs 737 cr (`razorpay-udrhp-fraud`) | FLAT | steady | 10 | active |
+| Garuda Aerospace (Dhoni-backed) IPO pitch has holes (Morning Context) (`garuda-aerospace-ipo`) | COLD | steady | 9 | active |
+| SEBI criminal prosecution of Avadhut Sathe Trading Academy (Rs 546 cr refund, Rs 100 cr not deposited) (`avadhut-sathe-sebi-prosecution`) | COLD | rising | 8 | active |
+| OYO parent PRISM IPO: price band Rs 12-13, Rs 27,000 cr EV vs $12 bn asked in 2021 (`oyo-ipo-price-band`) | HOT | rising | 7 | active |
+| Five US states ask to delay Anthropic's index entry (`anthropic-index-delay`) | FLAT | fading | 5 | active |
+| SpiceJet: SEBI probe and share suspension (`spicejet-sebi-probe`) | COLD | new | 2 | active |
+| PhonePe's first profit ahead of its Rs 12,000 crore IPO (`phonepe-first-profit`) | - | new | 1 | active |
 
 ## Also on the wire
-- Gold after the Fed: the US Fed raised rates 25 bps (9 Dec). The two biggest Indian outliers this week are on it: @thakurvstomarr 'Gold crash & bottom alert' 10M (518x) and @verified_by_ca 'Fed ka faisla aa gaya' 5.2M (645x). Both make price calls, and the angle is covered, so it isn't scored today (tracker retired gold-fed-dec9 yesterday). Gold is still on track for a weekly loss (Reuters, 11 Dec).
-- Deep lane, also seen: The Arc, 'PhonePe's turn to profit in four charts' (12 Dec). PhonePe posted its first consolidated profit, Rs 201.2 crore for H1 FY27, against a Rs 2,792 crore FY26 loss, under zero-MDR UPI, ahead of a reported Rs 12,000 crore IPO. A known name, but no IPO date yet. Also seen: Reliance will pay the government about $1.8 billion (Rs 16,370 crore) to settle the KG-D6 gas dispute, with no admission of liability (COLD on search).
-- Markets: Indian shares logged a weekly gain as lower crude offset US rate worries (Reuters, 11 Dec). No well-known stock moved 10% in a day with a clear cause in what we checked.
-- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits this morning: 20 (three Instagram outlier searches, one YouTube search).
+- On the board, not in today's three: OYO (PRISM) IPO is HOT on search (news 22 today of 91; YouTube 1.46M views this week, best 11,708/hr). Day 1 closed 0.40x (sent yesterday); bidding resumes Mon 14 Dec and closes Tue 15 Dec, listing Fri 18 Dec. No new number since yesterday because markets were shut; Monday's day-2 figure is the next turn.
+- Gold after the Fed: the US Fed raised rates 25 bps to 4-4.25% (9 Dec). Gold search is HOT (news 51% today, YouTube best 13,410/hr), but the big reels make price calls ('kya Rs 85,000 tak girega sona?'), so it isn't scored; dates and mechanism only if Akhilesh wants it.
+- Markets: the Sensex fell 673 points on Thu 10 Dec (RIL and financials); no well-known stock moved 10% in a day with a clear cause in what we checked. Also seen: India tightened SIM-binding rules for WhatsApp-type apps (Reuters, 12 Dec), not a money story.
+- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits this morning: 15 (two Instagram outlier searches, one YouTube search).
 
 ## Where we stand
 
-791 followers (+0 this week)  
+790 followers (-1 this week)  
 Last reel (Space and semiconductor sectors for long-term investors: Centum, MTAR (space); CG Power, Kaynes (semis); read the chart setup before entry): 389 plays so far, 64% swiped away in the first 3 s  
 What every reel is testing:  
 - A line worth sending: shares per 1,000 plays 4.6 now, target 8 (4 of 4 reels in)

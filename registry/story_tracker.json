@@ -4429,6 +4429,18 @@
      "yt_best_vph": 2125,
      "yt_top": "The fall of 5 famous stocks | What really happened? (50,992 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-13",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 17,
+     "yt_week_views": 285615,
+     "yt_best_vph": 1518,
+     "yt_top": "India's Metro Boom Depends on Parts It Doesn't Make (109,297 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -13230,7 +13242,7 @@
    "first_seen": "2026-11-28",
    "lane": "deep",
    "window_until": "2026-12-12",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 28 Nov, 8/10 (pick)"
    ],
@@ -13407,8 +13419,24 @@
      "yt_best_vph": 151,
      "yt_top": "Billions in unclaimed money waiting for Australians | Sunrise (10,848 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-13",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": 4,
+     "momentum_pct": 25,
+     "yt_week_videos": 4,
+     "yt_week_views": 11708,
+     "yt_best_vph": 120,
+     "yt_top": "Billions in unclaimed money waiting for Australians | Sunrise (11,548 views in 96h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-13",
+    "reason": "past its window"
+   }
   },
   {
    "id": "groww-84508-refund",
@@ -14067,6 +14095,18 @@
      "yt_best_vph": 0,
      "yt_top": "",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-13",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 1,
+     "momentum_pct": 0,
+     "yt_week_videos": 8,
+     "yt_week_views": 204173,
+     "yt_best_vph": 1789,
+     "yt_top": "Stressful Journey To Kolkata, India 🇮🇳 (171,775 views in 96h)",
+     "google_trending": []
     }
    ]
   },
@@ -14415,6 +14455,18 @@
      "yt_best_vph": 46,
      "yt_top": "Razorpay IPO | 2,700 करोड़ जुटाने की तैयारी , मोटा पैसा कमाने का मौका? (4,461 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-13",
+     "label": "FLAT",
+     "news_1d": 1,
+     "news_7d": 17,
+     "momentum_pct": 6,
+     "yt_week_videos": 2,
+     "yt_week_views": 4470,
+     "yt_best_vph": 37,
+     "yt_top": "Razorpay IPO | 2,700 करोड़ जुटाने की तैयारी , मोटा पैसा कमाने का मौका? (4,463 views in 120h)",
+     "google_trending": []
     }
    ]
   },
@@ -14517,6 +14569,18 @@
      "yt_best_vph": 0,
      "yt_top": "",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-13",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 1,
+     "momentum_pct": 0,
+     "yt_week_videos": 0,
+     "yt_week_views": 0,
+     "yt_best_vph": 0,
+     "yt_top": "",
+     "google_trending": []
     }
    ]
   },
@@ -14607,6 +14671,18 @@
      "yt_best_vph": 129,
      "yt_top": "Tata Sons IPO தயாராகிறதா? | RBI, Tax, SpiceJet, SEBI அதிரடி Updates |  (15,455 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-13",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 14,
+     "yt_week_views": 51109,
+     "yt_best_vph": 582,
+     "yt_top": "Truth Over Rumours: Conducting Sessions as usual at Gurukul & Online | (27,914 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -14693,6 +14769,18 @@
      "yt_top": "OYO IPO at Just ₹13 Per Share! 😱 Opportunity or Risk? (421,243 views in 24h)",
      "google_trending": [],
      "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-13",
+     "label": "HOT",
+     "news_1d": 22,
+     "news_7d": 92,
+     "momentum_pct": 24,
+     "yt_week_videos": 14,
+     "yt_week_views": 1440222,
+     "yt_best_vph": 11708,
+     "yt_top": "OYO IPO at Just ₹13 Per Share! 😱 Opportunity or Risk? (561,967 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -14853,7 +14941,8 @@
    "notes": [
     "Reuters exclusive 8 Dec; Russell 11 Dec, unlock 15 Dec, Nasdaq-100 21 Dec",
     "2026-12-10: Russell 1000 entry after close Fri 11 Dec; no reply to letters",
-    "2026-12-11: Russell entry after close 11 Dec"
+    "2026-12-11: Russell entry after close 11 Dec",
+    "2026-12-13: HOT today; unlock Tue 15 Dec"
    ],
    "readings": [
     {
@@ -14898,6 +14987,19 @@
      "yt_top": "Anthropic And SpaceX IPOs Created Huge Fortunes. Who Benefits Most? (82,354 views in 144h)",
      "google_trending": [],
      "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-13",
+     "label": "FLAT",
+     "news_1d": 13,
+     "news_7d": 54,
+     "momentum_pct": 24,
+     "yt_week_videos": 7,
+     "yt_week_views": 9939,
+     "yt_best_vph": 94,
+     "yt_top": "Is Anthropic Stock an Undervalued AI Stock to Buy Right Now in Decembe (6,763 views in 72h)",
+     "google_trending": [],
+     "desk_score": 9.0
     }
    ]
   },
@@ -14910,11 +15012,43 @@
    "window_until": "2026-12-17",
    "status": "active",
    "notes": [
-    "Reuters exclusive 11 Dec; SAT order reserved"
+    "Reuters exclusive 11 Dec; SAT order reserved",
+    "2026-12-13: RISING; Rs 2,000 cr investor could walk if suspension past 31 Dec; 3 active aircraft"
    ],
    "readings": [
     {
      "date": "2026-12-12",
+     "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-13",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": 3,
+     "momentum_pct": 33,
+     "yt_week_videos": 18,
+     "yt_week_views": 32686,
+     "yt_best_vph": 292,
+     "yt_top": "Breaking | Fresh Blow To SpiceJet: BSE SUSPENDS Trading In Airline's S (14,017 views in 48h)",
+     "google_trending": [],
+     "desk_score": 8.0
+    }
+   ]
+  },
+  {
+   "id": "phonepe-first-profit",
+   "title": "PhonePe's first profit ahead of its Rs 12,000 crore IPO",
+   "query": "PhonePe IPO|फोनपे आईपीओ",
+   "first_seen": "2026-12-13",
+   "lane": "deep",
+   "window_until": "2026-12-31",
+   "status": "active",
+   "notes": [
+    "H1 FY27 profit Rs 201.2 cr; OFS ~Rs 12,000 cr; NPCI cap 31 Dec"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-13",
      "desk_score": 8.0
     }
    ]
