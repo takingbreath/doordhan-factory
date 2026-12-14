@@ -52,7 +52,7 @@ _A lock-in expiry explained in a split screen travelled this week (NSE, 40x), an
 
 ## 2. The US Fed raised rates and gold rose 2% the same night, then fell more than 3% in India over the next two days. Why does a US rate decision move the gold in your cupboard?
 
-Hot lane (new on the board; the Fed's hike on 9 Dec, gold's two-day fall on 10-11 Dec); this week's plan, ride #2, draft of 10 Dec ready for a yes or no · HOT, saturated (gold rate: news 100% today; YouTube 1.73M views this week, best 26,386/hr); 6 of 10 Indian money outliers last week were on gold after the Fed, nearly all making price calls · **8/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 1/2) · tracker id `gold-after-fed-hike`
+Hot lane (new on the board; the Fed's hike on 9 Dec, gold's two-day fall on 10-11 Dec); this week's plan, ride #2, draft of 10 Dec ready for a yes or no · HOT (saturated: gold rate news 100% today; YouTube 1.73M views this week, best 26,386/hr); 4 of the 10 biggest Indian money outliers since 8 Dec are on gold after the Fed, nearly all making price calls · **8/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 1/2) · tracker id `gold-after-fed-hike`
 
 Window: This week, while the hike and the fall are fresh. Gold has led the outliers for eight weeks, so the topic itself is not short-lived.
 
@@ -98,7 +98,7 @@ _The topic is everywhere and travels on small accounts (536x, 220x), but every b
 
 ## 3. UPI is free for you, yet PhonePe just made its first profit: Rs 201 crore in six months, ahead of a Rs 12,000 crore IPO. Where did the money come from?
 
-Deep lane (The Arc, 'PhonePe's turn to profit in four charts', 12 Dec; The Ken, 13 Dec, on Walmart and Flipkart's CEO); tracked since 13 Dec; draft of 13 Dec ready · FLAT on search (PhonePe IPO: trends.py says RISING, news 25 today against 22 for the week, which looks like a counting glitch); the 'who pays for free UPI' clip of its co-founder ran at 135x · **8/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `phonepe-first-profit`
+Deep lane (The Arc, 'PhonePe's turn to profit in four charts', 12 Dec; The Ken, 13 Dec, on Walmart and Flipkart's CEO); tracked since 13 Dec; draft of 13 Dec ready · FLAT on search (PhonePe IPO: news 2 today of 14 this week); the 'who pays for free UPI' clip of its co-founder ran at 135x · **8/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `phonepe-first-profit`
 
 Window: Through 31 Dec: updated IPO papers are expected by month-end, and NPCI's 30% UPI market-share deadline is 31 Dec (reports say it is likely to be extended again).
 
@@ -116,7 +116,7 @@ Window: Through 31 Dec: updated IPO papers are expected by month-end, and NPCI's
 - Walmart owns both. The man steering PhonePe to its IPO is being moved to fix Flipkart. What does that say about which one is ready?
 
 ### How hot it is
-- trends.py 'PhonePe IPO': FLAT, news 0 today of 10 this week; YouTube 7 videos this week, 83K views.
+- trends.py 'PhonePe IPO' (tracker): FLAT, news 2 today of 14 this week. A separate run of the same phrase read news 25 today against 22 for the week, which looks like a counting glitch, so it isn't scored as rising.
 - vidIQ Instagram outliers (India, since 29 Nov): the co-founder's 'UPI is free for you, so who pays for it?' podcast clip, reposted by two pages: 711K (135x) and 870K (20x). No reel on the profit itself.
 
 ### What others are making
