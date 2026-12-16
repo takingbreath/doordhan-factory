@@ -1,108 +1,104 @@
-# Doordhan desk research — Tue 15 Dec 2026
+# Doordhan desk research — Wed 16 Dec 2026
 
-Session: https://claude.ai/code/session_01PasrArf9a7RidDD5dBzMdP
+Session: https://claude.ai/code/session_01PasrAqzMCUPYALGyREn1Tr
 
-**Pick: story 1.** Today is the Anthropic date. From 6:00 am US Eastern (4:30 pm IST) up to 303 million locked shares can be sold for the first time, and on Mon 21 Dec Anthropic joins the Nasdaq-100. It is ride #1 in this week's plan, the follow-up E15's 12,700 viewers were promised, and the hook-and-story draft of 9 Dec is still waiting for your yes or no. Search moved from FLAT to RISING overnight (66% of the week's news landed today), and we still found no Indian Reel or Short on the unlock. Bets: a split-screen opener (Claude logo over the unlock date) and a line worth sending. Facts only: no buy, sell or 'wait for the unlock' call, and no price chart. This week's plan: if no script is approved by 14:00 IST today, Naveen brings his own story and script through /make-reel and it is produced the same day.
+**Pick: story 1.** Anthropic has a new turn. On unlock day (Tue 15 Dec), when up to 303 million early-holder shares became sellable, the stock hit an all-time intraday high of $131.84 instead of falling: up as much as about 7%, $128.64 at 11:13 am ET, and morning volume of about 82 million shares against 153 million for all of Monday. No Form 144 sale notices were on file by late morning. The last dated peg is the Nasdaq-100 entry before the open on Mon 21 Dec (index funds expected to buy at Friday 18 Dec's close; J.P. Morgan estimates about $12.7 billion). It is ride #1 in this week's plan, the follow-up E15's 12,700 viewers were promised, search is RISING (40% of the week's news landed today), and we still found no Indian Reel or Short on it. Tests this reel carries: a split-screen opener (Claude logo over the unlock headline) and a line worth sending. Facts only: no buy, sell or wait call, and no price chart or price levels on screen. The plan's Tue 14:00 fallback passed with no approved script, so Naveen's own /make-reel script is the backup if this one doesn't move today; the plan wanted a reel out by today.
 
-Runner-up: 2: The Microsoft Azure outage (8/10, new, HOT). It grounded 287 IndiGo flights and 51,264 passengers on Monday, sent same-day fares to Rs 60,000-92,000, and the DGCA had told airlines to prepare for IT outages only four days earlier. Kotak Mahindra Bank's app and UPI were down the same day over 'suspicious activity' in its cloud. Big news pages have the event; nobody has the DGCA warning. 3: PhonePe (deep lane, 8/10), unchanged since yesterday. Gold after the Fed is on the wire below; its draft is also ready.
+Runner-up: 2: OYO lists Fri 18 Dec (8/10). The IPO closed 1.74x subscribed after two undersubscribed days; allotment is today. At Rs 13 it values OYO at about $2.5 billion, roughly 75% below its $10 billion 2019 peak, and below the Rs 16.29 a share SoftBank's vehicle paid on average. 3: PhonePe (deep lane, 8/10), unchanged for a third day. On the wire: SEBI's proposal to freeze demat accounts idle for five years (11% of accounts are zero-balance and idle 7+ years), and today's IPL auction.
 
-## 1. Today up to 303 million Anthropic shares can be sold for the first time. Six days later Nasdaq-100 funds, including ones Indians hold, have to buy
+## 1. Up to 303 million Anthropic shares were freed for sale yesterday. Instead of falling, the stock hit an all-time high. Five days later index funds have to buy
 
-Hot lane (tracked since 7 Dec; RISING today, FLAT yesterday); unlock is today; this week's plan, ride #1, draft of 9 Dec ready for a yes or no · RISING (Anthropic stock: news 66 today of 100 this week; YouTube 9 videos this week, 48.5K views, best 430/hr, all US English); still no Indian Reel or Short on the unlock · **8/10** (momentum 2/3, stake 1/1, shareability 1/2, gap 2/2, known name 2/2) · tracker id `anthropic-index-delay`
+Hot lane (tracked since 7 Dec; RISING today); unlock happened yesterday, Nasdaq-100 entry Mon 21 Dec; this week's plan, ride #1; draft of 9 Dec ready for a yes or no · RISING (Anthropic stock: news 40 today of 100 this week; YouTube 12 videos this week, 81K views, best 465/hr, all US English); still no Indian Reel or Short on it · **8/10** (momentum 2/3, stake 1/1, shareability 1/2, gap 2/2, known name 2/2) · tracker id `anthropic-index-delay`
 
-Window: Unlock today, Tue 15 Dec (6:00 am US Eastern, 4:30 pm IST); index funds reportedly buy at Friday 18 Dec's close; Nasdaq-100 entry Mon 21 Dec. Post tonight to ride the unlock, or by Sun 20 Dec for the index entry.
+Window: Nasdaq-100 entry before the open on Mon 21 Dec; index funds expected to buy at Fri 18 Dec's close. Post by Sun 20 Dec. Next unlock: up to 303 million more on Tue 5 Jan.
 
 ### What's happening
-- Anthropic (ticker ANT) listed on 19 Nov at an IPO price of $83. It closed at $121.64 on 11 Dec. On Mon 14 Dec it fell about 3.5% overnight before the unlock, then rose above $131 during the day and closed near $123 (Regards of Wall Street).
-- Today: up to 303 million Class A and Class N shares held by early holders can be sold. That is about 21% of the roughly 1.44 billion shares already tradable, but only about 2.3% of all 13.4 billion shares. At Monday's close it is about $37 billion of stock.
-- Reports disagree on who holds this tranche: one says early investors and VC firms (employees unlocked earlier, on 19 Nov); another says employees and early investors. Say 'early holders'.
-- More follow: 303 million on 5 Jan, 353 million on 19 Jan, 353 million on 2 Feb, about 1.7 billion after the FY2026 results, and the last release by 18 Nov 2027.
-- Mon 21 Dec: Anthropic joins the Nasdaq-100 before the open; index funds reportedly buy at Friday's close. A Nasdaq-100 fund held in India will own it from then.
-- New pressure since yesterday: OpenAI released GPT-6.3 Astra on Fri 11 Dec and says it beat Claude on a coding test at 90% lower cost per task (OpenAI's own claim; an independent index scores them 64 and 65).
+- Tue 15 Dec: Anthropic's first post-IPO lock-up ended, making up to 303 million shares (174 million Class A, 129 million Class N) held by early holders sellable for the first time.
+- The stock rose instead. It opened at $125.62 against Monday's $123.21 close, dipped to $123.31, then hit $131.84 around 10:20 am ET, an all-time intraday high (up about 7%). At 11:13 am ET it was $128.64, up about 4.4%.
+- Little selling showed: about 82 million shares had traded by 11:13 am ET, against about 153 million for all of Monday. No Form 144 sale notices were on EDGAR by late morning. Reports say Amazon, Google and Nvidia are not expected to sell, and a batch of underwriters' buy ratings landed as the quiet period ended.
+- The close was not reported on any page we could open at desk time (the US session ended at 2:30 am IST).
+- Next: Anthropic joins the Nasdaq-100 before the open on Mon 21 Dec; index funds are expected to buy at Fri 18 Dec's close. J.P. Morgan estimated about $12.7 billion of index buying (about 105 million shares at the 3 Dec price). Then more unlocks: up to 303 million on 5 Jan and 353 million on 19 Jan. First results as a public company are expected in February.
+- Context: IPO price $83 (19 Nov); the stock fell below $83 in its first week before recovering.
 
 ### The curiosity gap
-- Today the early holders can sell. Six days later index funds have to buy. Who is selling to whom?
-- If you hold a Nasdaq-100 fund, you will own Anthropic from 21 Dec whether you chose it or not, the week after the people who know the company best got their first exit.
-- Today's 303 million is the small one. About 1.7 billion more unlock after the first results. Why does the schedule run for a whole year?
+- Everyone expected the early holders to dump their shares the day they could. The stock hit a record instead. Why didn't the people who know the company best sell?
+- On Monday Nasdaq-100 index funds, including ones sold in India, have to buy an estimated $12.7 billion of it, at whatever price it is. Who sold to them?
+- Yesterday's 303 million was the first of seven unlocks running to November 2027. The next is 5 January.
 
 ### How hot it is
-- trends.py 'Anthropic stock': RISING, news 66 today of 100 this week; YouTube 9 videos this week, 48,508 views, best 430/hr ('Anthropic's $37 Billion Share Unlock Could Shake the AI Stock Market!', 20.7K in 48h; English, US).
-- Tracker: anthropic-index-delay RISING today (24/59 on the tracker's own phrase), FLAT yesterday, HOT on 13 Dec.
-- vidIQ Instagram/TikTok outliers (India, since 8 Dec): no reel on Anthropic. The nearest are the NSE lock-in explainer below (40x) and @greygold__'s 'The crash begins?' on AI-bubble cracks (998K, 1.8x).
+- trends.py 'Anthropic stock': RISING, news 40 today of 100 this week; YouTube 12 videos this week (7 in the last 24 h), 81,340 views, best 465/hr ('303 Million Anthropic Shares Unlocking: What You Need To Know', 11.2K in 24 h; English, US).
+- Tracker: anthropic-index-delay FLAT on its own phrase yesterday, RISING on 15 Dec, HOT on 13 Dec.
+- vidIQ Instagram/TikTok outliers (India, since 9 Dec): no reel on Anthropic. The nearest are a lock-in expiry explainer (NSE, 40x) and an AI-bubble crash reel (998K).
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@thewealthcode08 (Instagram, 10K)](https://www.instagram.com/reel/Dgt87ItTVnu) | Adjacent, same shape: a lock-in expiry explained, headline card on the top half over a talking head ('NSE share lock-in opens on 21 December 2026') | 102K | 40x | 9 Dec |
-| [@greygold__ (Instagram, 1.1M)](https://www.instagram.com/reel/Dg0PjbspHto) | Adjacent: 'Markets are ready to crash like cards', AI-bubble cracks and rates, split screen with a falling chart on top | 998K | 1.8x | 11 Dec |
+| [@thewealthcode08 (Instagram, 10K)](https://www.instagram.com/reel/Dgt87ItTVnu) | Adjacent, same shape: NSE's lock-in expiry on 21 Dec explained, headline card on the top half over a talking head | 102K | 40x | 9 Dec |
+| [@greygold__ (Instagram, 1.1M)](https://www.instagram.com/reel/Dg0PjbspHto) | Adjacent: 'Markets are ready to crash like cards', AI-bubble cracks, split screen with a falling chart on top | 998K | 1.7x | 11 Dec |
 
-_A lock-in expiry told in a split screen travelled this month (NSE, 40x), and AI-bubble fear is pulling a million views. Nobody in India has told the Anthropic unlock, the name E15's 12,700 viewers already know._
+_Lock-in expiries travel in a split screen (NSE, 40x) and AI-bubble fear pulls a million views. Nobody in India has told the Anthropic unlock, and nobody anywhere has the turn: the selling everyone feared didn't show up._
 
 ### Facts and sources
-- Up to 303 million shares sellable from 6:00 am ET Tue 15 Dec; about 21% of ~1.44 billion tradable shares, about 2.3% of 13.4 billion outstanding; later releases 5 Jan (303M), 19 Jan (353M), 2 Feb (353M), ~1.7 billion after FY2026 results, final by 18 Nov 2027; IPO $83; 11 Dec close $121.64; 14 Dec above $131 intraday, close about $123; about $37.3 billion at that close; index funds buy at the 18 Dec close; Nasdaq-100 entry 21 Dec. — [Regards of Wall Street, updated 14 Dec 2026, 7:20 pm ET (opened today)](https://www.regardsofwallstreet.com/news/anthropic-ant-lock-up-expiration-december-15-303-million-shares)
-- Down 3.5% at $117.35 overnight on 14 Dec (as much as 4%), still about 41% above the $83 IPO price; about $36 billion at that price; OpenAI's GPT-6.3 Astra released 11 Dec, OpenAI claims it beat Claude on Terminal-Bench at 90% lower cost per task; Artificial Analysis 64 vs 65. — [stockanalysis.com, 14 Dec 2026, 4:06 am ET (opened today)](https://stockanalysis.com/news/anthropic-falls-ahead-of-lockup-expiry/)
-- 22V Research: the release could raise the public float by about 21%; J.P. Morgan: about $12.7 billion of index buying. — [The Wealth Advisor, 10 Dec 2026 (opened 14 Dec)](https://www.thewealthadvisor.com/article/303-million-anthropic-shares-are-about-unlock-how-many-insiders-will-cash-out)
+- Up to 303 million shares (174M Class A, 129M Class N) eligible from 15 Dec; open $125.62 vs Monday close $123.21; dip to $123.31; intraday high $131.84 about 10:20 am ET; $128.64 at 11:13 am ET, up about 4.4%; about 82 million shares by 11:13 am vs about 153 million all of Monday; no Form 144 on EDGAR by late morning; Nasdaq-100 before the open 21 Dec; next unlocks 303M on 5 Jan, 353M on 19 Jan; IPO $83. — [Chip Dispatch, 15 Dec 2026 (opened today)](https://chipdispatch.com/articles/303-million-shares-unlock-as-anthropic-stock-rises-4-4-on-lockup-day)
+- Up 3.8% at 11:08 am ET after as much as 7% earlier; 'an all-time high'; more than 50% above the $83 IPO price; volume 79 million vs 234.2 million average; Amazon, Google and Nvidia not expected to sell; buy ratings as the quiet period ended; first earnings expected in February. — [Yahoo Finance (Motley Fool), 15 Dec 2026 (opened today)](https://finance.yahoo.com/markets/stocks/articles/why-anthropic-stock-climbing-again-170149993.html)
+- Nasdaq-100 entry before the open Mon 21 Dec (Nasdaq, 3 Dec); index funds expected to trade at the 18 Dec close; J.P. Morgan: about $12.7 billion of index buying, about 105 million shares at the 3 Dec close; full unlock table to 18 Nov 2027. — [Admirals, 4 Dec 2026 (context; opened today)](https://admiralmarkets.com/analytics/traders-blog/anthropic-stock-nasdaq-100-inclusion-lock-up-key-dates)
 
 ### Watch out
-- 303 million is the most that may be sold, not what will be sold. Say 'can sell', never 'will sell'.
-- Dollar values differ ($26.9B at November prices, $36B overnight, $37.3B at Monday's close). If one goes on screen, say 'about $37 billion at Monday's price'.
-- Who holds this tranche differs between reports (employees or not). Say 'early holders'.
-- Today's real price move happens after 7 pm IST, after the 14:00 deadline. Don't script a move that hasn't happened; keep price levels and charts off screen (SEBI price-data rule).
-- $12.7 billion (J.P. Morgan) and the 21% (22V Research) are estimates; say so. OpenAI's benchmark win is OpenAI's own claim.
-- No buy, sell or 'wait for the unlock' call.
+- The 15 Dec close wasn't on any page we opened. The safe claim is 'hit an all-time high on unlock day'; don't script the close or how it ended the week.
+- 303 million is the most that could be sold, not what was sold. Selling shows up later in filings; 'no Form 144 by late morning' is not 'nobody sold'.
+- Volume comparisons differ: 79 million vs a 234 million average (Yahoo) or 82 million vs 153 million for Monday (Chip Dispatch). Use one with its basis, or say 'lighter than usual'.
+- $12.7 billion is J.P. Morgan's estimate; say so.
+- SEBI price-data rule: no price chart or price levels on screen; the move can be said as news. No buy, sell or 'buy before the index' call.
 
-## 2. One Microsoft cloud outage grounded 287 IndiGo flights and 51,000 passengers. Four days earlier, the DGCA had told airlines to prepare for exactly this
+## 2. OYO's IPO filled only on the last day, 1.74 times. It lists Friday at about $2.5 billion, a quarter of its $10 billion peak, and below what SoftBank paid
 
-Hot lane (new today; the outage was Mon 14 Dec) · HOT (saturated: news 100% today; YouTube Shorts up to 420K in a day); every news page has the event, nobody has the warning · **8/10** (momentum 3/3, stake 0/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `azure-outage-indigo-kotak`
+Hot lane (tracked since 7 Dec; HOT); IPO closed yesterday, allotment today, listing Fri 18 Dec · HOT on the tracker (YouTube 2M views this week, best 6,320/hr); many 'apply or avoid' reels before the IPO, none yet on what the price says · **8/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `oyo-ipo-price-band`
 
-Window: Today and tomorrow while schedules settle (IndiGo expected normal by 15 Dec). Fades fast unless the DGCA or SEBI acts, or IndiGo or Kotak gives a cost.
+Window: Allotment today (Wed 16 Dec); listing on BSE and NSE Fri 18 Dec. Post Thu 17 Dec evening or Friday morning before the open; listing-day follow-up possible.
 
 ### What's happening
-- Early on Mon 14 Dec a global Microsoft Azure outage hit IndiGo's reservation and check-in systems. Problems began around midnight; systems were back around 6 am. Microsoft said it was not a cyberattack.
-- IndiGo cancelled 287 of its 2,253 scheduled flights (12.7%), per the civil aviation ministry. 51,264 passengers were affected: 31,134 rebooked and 3,497 took refunds. Delhi lost about 90 IndiGo flights, Mumbai 53, Kolkata 48, Bengaluru 46.
-- Same-day fares jumped: Air India non-stop Delhi-Bengaluru Rs 60,270; a Mumbai-Bengaluru economy fare of about Rs 82,000 (Millennium Post) and a connecting one at Rs 92,185 (The Core); Mumbai-Delhi non-stops above Rs 27,000-32,000. One passenger paid Rs 50,000 for an Akasa Delhi-Mumbai seat after paying Rs 17,000 for two IndiGo tickets.
-- The DGCA had asked airlines on 10 Dec, four days earlier, to strengthen their preparedness for IT outages (Millennium Post). Railways ran six special trains.
-- Same day, separately: Kotak Mahindra Bank shut net banking, its apps and UPI from late Sunday night to Monday evening after its systems flagged 'suspicious activity in parts of its cloud infrastructure'. It says no customer data or money was lost, and has not named the cloud provider. Whether it was the same Azure outage is unconfirmed.
+- PRISM, OYO's parent, closed its Rs 3,350 crore IPO on Tue 15 Dec at 1.74 times overall after two undersubscribed days: retail 2.64x, QIB 1.58x, NII 1.46x, employees 13.11x (Inc42, 20:17 IST).
+- It is all fresh issue, no offer for sale: Rs 2,512.5 crore goes to repay borrowings of its Singapore subsidiary. Price band Rs 12-13; at Rs 13 the company is valued at about Rs 23,000 crore, about $2.5 billion.
+- OYO was valued at about $10 billion in 2019, so the IPO price is about 75% lower. SoftBank's vehicle (SVF India Holdings) holds at an average cost of Rs 16.29 a share, so Rs 13 is about 20% below what it paid; Ritesh Agarwal's holding company's average cost is Rs 49.09 (DSIJ).
+- The business has turned: FY26 revenue Rs 9,357.98 crore (FY25 Rs 6,252.83 crore); FY26 reported profit Rs 994.18 crore, of which Rs 677.64 crore is a deferred-tax credit; Q1 FY27 profit Rs 353.02 crore. Borrowings Rs 8,476.07 crore at September 2026.
+- Allotment is due today; listing Fri 18 Dec. The grey-market premium was Rs 0.10 on 15 Dec (Goodreturns), an unofficial number that is never to be shown as a forecast.
 
 ### The curiosity gap
-- India's biggest airline runs 2,200 flights a day on computers it rents from one US company. When that company hiccupped for six hours, 51,000 people were stuck. Who carries that risk?
-- The regulator warned airlines about IT outages on 10 Dec. Four days later it happened. What did the warning change?
-- The seat IndiGo cancelled cost a few thousand rupees. The same seat on a rival that evening cost Rs 60,000 or more. Who made money from the outage?
+- OYO was a $10 billion company in 2019. On Friday the market gets to price it at $2.5 billion. Where did $7.5 billion go?
+- SoftBank is letting its own company list below what it paid. Why would the biggest investor agree to that?
+- It is now profitable, yet the IPO barely filled. What do the people bidding know?
 
 ### How hot it is
-- trends.py 'IndiGo flights cancelled': HOT (saturated), news 100 today of 100 this week; YouTube 145K views this week, best 3,794/hr.
-- trends.py 'Kotak Mahindra Bank outage': RISING, news 19 today of 20 this week; YouTube 1 video, 1.3K views.
-- vidIQ YouTube Shorts (India, since 13 Dec): Aditya Gautam 'Indigo server out? Passport leak?' 420K in a day (28,000/hr); The Lallantop 212K; Tamil and Malayalam news Shorts 75-110K; Vipin Saroha 'what happens when one company controls 70% of the market' 43K.
-- vidIQ Instagram outliers (India, since 8 Dec): six reels on it, all posted 14 Dec (below).
+- Tracker: oyo-ipo-price-band HOT, steady (news 41 today of 89 this week; YouTube 2.01M views this week, best 6,320/hr).
+- trends.py 'OYO IPO allotment': COLD on news for that phrase; YouTube 252K views this week, best 2,213/hr (an IPO allotment roundup).
+- vidIQ Instagram outliers (India, since 5 Dec): five OYO reels, all pre-IPO 'should you apply' explainers (below).
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@coachsagarsinha (Instagram, 3.5M)](https://www.instagram.com/reel/Dg7tS-Tks4i) | 'One button of the digital world goes off and everything stops': flights and banking apps, split screen with an IndiGo plane on top, ends with money-safety tips | 1M | 1.0x | 14 Dec |
-| [@awareurself1 (Instagram, 539K)](https://www.instagram.com/reel/Dg7mpmXoI1L) | 'IndiGo or data theft?': split screen, hack-or-not angle | 680K | 1.3x | 14 Dec |
-| [@timesnow (Instagram, 1.7M)](https://www.instagram.com/reel/Dg6YaVBskgb) | Breaking-news anchor segment on the cancellations | 256K | 18.5x | 14 Dec |
-| [@bharat24liv (Instagram, 934K)](https://www.instagram.com/reel/Dg72HTEyW9N) | Anchor split screen: flights grounded, railways step in | 134K | 15.9x | 14 Dec |
-| [Aditya Gautam (YouTube Shorts, 1.3M subs)](https://www.youtube.com/shorts/xCBOL1usN0w) | 'Who is doing this? IndiGo server out? Passport leak?' | 420K | n/a | 14 Dec |
+| [@trganesh_official (Instagram, 3.5K)](https://www.instagram.com/reel/DguqbFMA_sd) | 'OYO IPO share price Rs 13': fast B-roll breakdown of price, debt and legal cases | 310K | 86x | 9 Dec |
+| [@chahalvermaa (Instagram, 746K)](https://www.instagram.com/reel/DgxhFp5T7_I) | 'OYO's IPO is finally coming': talking head, warns not to trust a low share price | 500K | 2.6x | 10 Dec |
+| [@etnow (Instagram, 286K)](https://www.instagram.com/reel/DgpJSilCz2O) | Ritesh Agarwal interview on halving the issue size | 107K | 31x | 7 Dec |
+| [@hello.titlee (Instagram, 21K)](https://www.instagram.com/reel/Dg2dIFbtPCx) | 'Will OYO aka PRISM IPO be a good game?' with charts over her head | 82K | 5.9x | 12 Dec |
 
-_Every split-screen news page has the cancellations, and two creators took the 'one software, everything stops' and 'was it a hack' angles. Nobody has the DGCA's warning four days earlier, or the fare that a rival charged the same evening._
+_Before the IPO, the '₹13 share' and apply-or-avoid angles travelled (310K at 86x). Nobody has the after: a $10 billion company pricing at $2.5 billion, below SoftBank's own cost, and filling only on the last day._
 
 ### Facts and sources
-- 287 of 2,253 IndiGo flights cancelled (12.7%, ministry); 51,264 passengers, 31,134 rebooked, 3,497 refunds; disruption nearly six hours, restored around 6 am; Microsoft: 'not a cyberattack'; Air India Mumbai-Bengaluru economy about Rs 82,000, business near Rs 1.2 lakh; Mumbai-Delhi non-stop from Rs 27,940, some above Rs 32,000; DGCA asked airlines on 10 Dec to strengthen preparedness for IT outages; six special trains. — [Millennium Post, 15 Dec 2026, 1:11 am IST (opened today)](https://www.millenniumpost.in/big-stories/microsoft-azure-outage-grounds-287-indigo-flights-sends-fares-soaring-686997)
-- Delhi 92, Mumbai 53, Kolkata 48, Bengaluru 46 cancellations; Mumbai-Bengaluru connecting Rs 92,185; Air India Delhi-Bengaluru non-stop Rs 60,270; a passenger paid Rs 50,000 on Akasa Delhi-Mumbai vs Rs 17,000 for two IndiGo tickets booked earlier; IndiGo expects schedules normal by 15 Dec. (The headline's 'Delhi-Mumbai Rs 82,000' is not in the article body.) — [The Core, 15 Dec 2026, 6:00 am IST (opened today)](https://www.thecore.in/business/indigo-flight-cancellations-airfares-surge-passengers-stranded-875582)
-- Kotak: net banking, the new app, Kotak 811 and UPI down from Sunday night, restored Monday evening; 'suspicious activity in parts of its cloud infrastructure'; provider not named; no data compromise or financial loss identified so far. — [BusinessToday, 14 Dec 2026, 8:52 pm IST (opened today)](https://www.businesstoday.in/industry/banks/story/hours-of-disruption-failed-upi-payments-what-went-wrong-at-kotak-bank-573241-2026-12-14)
+- Closed 1.74x (268 crore bids vs 153.59 crore shares); employees 13.11x, retail 2.64x, QIB 1.58x, NII 1.46x; price band Rs 12-13; Rs 3,350 crore, all fresh issue; Rs 2,512.5 crore to repay Oravel Stays Singapore borrowings; about Rs 23,000 crore (about $2.5 bn) at the upper band; listing 18 Dec on BSE and NSE. — [Inc42, 15 Dec 2026, 20:17 IST (opened today)](https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/)
+- Peak valuation about $10 bn (2019); IPO about $2.5 bn, about 75% lower; SVF India Holdings average cost Rs 16.29 (Rs 13 is about 20.2% below); RA Hospitality Holdings average cost Rs 49.09; FY26 revenue Rs 9,357.98 crore vs Rs 6,252.83 crore; FY26 profit Rs 994.18 crore incl. Rs 677.64 crore deferred-tax credit; Q1 FY27 profit Rs 353.02 crore; borrowings Rs 8,476.07 crore (Sep 2026). — [DSIJ, IPO-week analysis, 11-15 Dec 2026 (opened today)](https://insights.dsij.in/dsijarticledetail/oyo-ipo-at-rs-13-a-75-per-cent-valuation-fall-a-softbank-discount-and-a-profit-twist-60939)
+- Basis of allotment finalised Wed 16 Dec; check on NSE (PRISMOYO) or MUFG Intime. — [Upstox, 15 Dec 2026 (search result; not opened)](https://upstox.com/news/market-news/ipo/oyo-ipo-fully-subscribed-on-day-3-check-allotment-date-and-steps/article-205049/)
 
 ### Watch out
-- Kotak's outage is not confirmed as the same Azure outage. Present it as 'the same day', never 'the same cause'.
-- The Rs 82,000 fare is Mumbai-Bengaluru (Millennium Post), not Delhi-Mumbai as The Core's headline says. Fares are indicative booking-platform prices.
-- Flight counts differ (268, 282, 287, 299 at different hours); use the ministry's 287 of 2,253.
-- Stake scores 0: it is a travel and banking pain, not an investor story, unless the reel turns on IndiGo or Kotak as listed companies (company facts only, no price chart or call).
-- No minister's footage or photo (no politicians on screen); IndiGo's and Microsoft's logos are fine for a reel about them.
+- Final subscription figures differ by outlet (QIB 1.48-1.60x, retail 2.36-2.64x). Inc42's 20:17 IST update is the newest we opened; use it or say 'about 1.7 times'.
+- The $10 bn peak is 2019; one outlet says about $9 bn in 2021. Say 'about $10 billion in 2019'.
+- FY26 profit is mostly a one-off tax credit (Rs 677.64 of Rs 994.18 crore). Don't call it Rs 994 crore of operating profit.
+- GMP is unofficial: never as a listing forecast. No apply, hold or sell call; listing-day price as news only, no chart.
 
 ## 3. UPI is free for you, yet PhonePe just made its first profit: Rs 201 crore in six months, ahead of a Rs 12,000 crore IPO. Where did the money come from?
 
-Deep lane (The Arc, 'PhonePe's turn to profit in four charts', 12 Dec; The Ken, 12 Dec, on what companies tell you before an IPO); tracked since 13 Dec; draft of 13 Dec ready · FLAT on search (PhonePe IPO: news 1 today of 14 this week); nothing new on open pages since yesterday · **8/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `phonepe-first-profit`
+Deep lane (The Arc, 'PhonePe's turn to profit in four charts', 12 Dec; The Ken, 12 Dec); tracked since 13 Dec; nothing new on open pages for a third day; draft of 13 Dec ready · FLAT on search (tracker: news 4 today of 15 this week); no new open-page facts since 13 Dec · **8/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `phonepe-first-profit`
 
 Window: Through 31 Dec: updated IPO papers are expected by month-end, and NPCI's 30% UPI market-share deadline is 31 Dec (reports say it is likely to be extended again).
 
@@ -120,7 +116,8 @@ Window: Through 31 Dec: updated IPO papers are expected by month-end, and NPCI's
 - Walmart owns both. The man steering PhonePe to its IPO is being moved to fix Flipkart. What does that say about which one is ready?
 
 ### How hot it is
-- trends.py 'PhonePe IPO' (tracker): FLAT, news 2 today of 14 this week. A separate run of the same phrase read news 25 today against 22 for the week, which looks like a counting glitch, so it isn't scored as rising.
+- Tracker check today: phonepe-first-profit FLAT, news 4 today of 15 this week; YouTube this week 6.07M views across PhonePe videos, best 41,885/hr (none on the profit itself).
+- No new PhonePe filing or result found on open pages on 15-16 Dec; the updated IPO papers are still expected by month-end.
 - vidIQ Instagram outliers (India, since 29 Nov): the co-founder's 'UPI is free for you, so who pays for it?' podcast clip, reposted by two pages: 711K (135x) and 870K (20x). No reel on the profit itself.
 
 ### What others are making
@@ -151,29 +148,30 @@ Full board: research/desk/TRACKER.md
 
 | Story | Now | Direction | Day | Status |
 |---|---|---|---|---|
-| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | steady | 59 | active |
-| Air India Rs 30,000 cr equity raise; SIA up to Rs 8,700 cr for 25.1% (`air-india-sia-30000cr`) | COLD | rising | 14 | active |
-| Razorpay UDRHP: Rs 77 cr cyber frauds; RBI net worth Rs 190 cr vs Rs 737 cr (`razorpay-udrhp-fraud`) | COLD | fading | 12 | active |
-| Garuda Aerospace (Dhoni-backed) IPO pitch has holes (Morning Context) (`garuda-aerospace-ipo`) | COLD | steady | 11 | active |
-| SEBI criminal prosecution of Avadhut Sathe Trading Academy (Rs 546 cr refund, Rs 100 cr not deposited) (`avadhut-sathe-sebi-prosecution`) | COLD | steady | 10 | active |
-| OYO parent PRISM IPO: price band Rs 12-13, Rs 27,000 cr EV vs $12 bn asked in 2021 (`oyo-ipo-price-band`) | HOT | rising | 9 | active |
-| Five US states ask to delay Anthropic's index entry (`anthropic-index-delay`) | RISING | rising | 7 | active |
-| SpiceJet: SEBI probe and share suspension (`spicejet-sebi-probe`) | COLD | steady | 4 | active |
-| PhonePe's first profit ahead of its Rs 12,000 crore IPO (`phonepe-first-profit`) | FLAT | steady | 3 | active |
-| Gold after the Fed's 9 Dec hike: up 2% that night, then down about Rs 4,000 per 10 g in India (`gold-after-fed-hike`) | HOT | new | 2 | active |
-| Microsoft Azure outage grounds IndiGo; Kotak cloud shutdown (`azure-outage-indigo-kotak`) | - | new | 1 | active |
+| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | steady | 60 | active |
+| Air India Rs 30,000 cr equity raise; SIA up to Rs 8,700 cr for 25.1% (`air-india-sia-30000cr`) | COLD | fading | 15 | active |
+| Razorpay UDRHP: Rs 77 cr cyber frauds; RBI net worth Rs 190 cr vs Rs 737 cr (`razorpay-udrhp-fraud`) | COLD | rising | 13 | active |
+| Garuda Aerospace (Dhoni-backed) IPO pitch has holes (Morning Context) (`garuda-aerospace-ipo`) | COLD | rising | 12 | active |
+| SEBI criminal prosecution of Avadhut Sathe Trading Academy (Rs 546 cr refund, Rs 100 cr not deposited) (`avadhut-sathe-sebi-prosecution`) | COLD | steady | 11 | active |
+| OYO parent PRISM IPO: price band Rs 12-13, Rs 27,000 cr EV vs $12 bn asked in 2021 (`oyo-ipo-price-band`) | HOT | steady | 10 | active |
+| Five US states ask to delay Anthropic's index entry (`anthropic-index-delay`) | FLAT | fading | 8 | active |
+| SpiceJet: SEBI probe and share suspension (`spicejet-sebi-probe`) | COLD | rising | 5 | active |
+| PhonePe's first profit ahead of its Rs 12,000 crore IPO (`phonepe-first-profit`) | FLAT | rising | 4 | active |
+| Gold after the Fed's 9 Dec hike: up 2% that night, then down about Rs 4,000 per 10 g in India (`gold-after-fed-hike`) | HOT | steady | 3 | active |
+| Microsoft Azure outage grounds IndiGo; Kotak cloud shutdown (`azure-outage-indigo-kotak`) | HOT | new | 2 | active |
 
 ## Also on the wire
-- Gold after the Fed (tracked, HOT, saturated): still the hottest money topic on Indian Reels, with three new outliers since 11 Dec: @createwithai.bharti 'Gold crash?' 324K at 220x (an 'I told you so' call), @simplywithak 235K at 271x, @markettimestv 187K at 34x. Reuters (14 Dec headline): gold fell again on dollar strength and hawkish Fed bets. Retail 24K this morning is quoted between Rs 12,469 and Rs 12,949 a gram depending on the site, so no single figure is safe. The 10 Dec hook-and-story draft is ready for a yes or no. Also seen: @tv9delhincr's 'gold loan crisis' (786K, 38x), which we skip because loans are a rested topic.
-- OYO (PRISM) IPO closes today. At 7:30 pm on 14 Dec it stood at 0.80x overall (QIB 0.82x, NII 0.40x, retail 1.33x, employees 7.51x; IPO Guru), so the Rs 3,350 crore issue rests on today's institutional bids. Allotment 16 Dec, listing Fri 18 Dec. Grey-market premium Rs 0.25 on a Rs 13 share, an unofficial number never to be shown as a forecast. The listing on Fri 18 Dec, or an undersubscribed book, is the next turn.
-- Inflation: November CPI was 6.17% (October 6.09%), food 9.04%, the second month above the RBI's 6% ceiling (DD India, 14 Dec). Few Shorts on it (best 24K).
-- SpiceJet (tracked, HOT on news, 92% today): named SRGA & Co its statutory auditor from 13 Dec, after Kalyaniwalla & Mistry resigned on 5 Dec and disclaimed its FY26 results (Business Standard and ANI headlines; both pages blocked to us, so unverified beyond the headline). SAT's order on the trading suspension is still reserved; flights paused until 17 Dec.
-- Also seen: Reuters, 14-15 Dec: the US and India signed a trade deal that the US President says is worth $500 billion (any reel would have to keep both governments' leaders off screen); Nvidia invests $24 million in L&T's AI infrastructure unit; Maharashtra's FDA flags hospital drug markups of up to about 32 times cost (Moneylife's 3,092% figure not found on an open page).
-- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits this morning: 20 (three outlier searches, one YouTube search).
+- SEBI proposes freezing debits in demat accounts idle for five years (consultation paper 14 Dec; comments until 4 Jan 2027): dormancy after 24 months instead of 12; zero-balance accounts with no linked trading account closed after seven years; about 11% of demat accounts were zero-balance with no transactions for over seven years at 31 Aug 2026 (Upstox, opened). Strong viewer stake; @financebyankita posted it on 15 Dec (205K, 1.6x) and @amarujala's 'close your extra demat' explainer did 285K at 46x. Search is still COLD on news, so it's here rather than in a slot.
+- IPL 2027 auction is today in Goa (HOT, YouTube best 79,692/hr). Pant's Rs 27 crore record stands; the overseas pay cap is reported at Rs 18 crore, so only an Indian player can break it. No investor stake, and every page will have it by tonight.
+- Gold after the Fed (tracked, HOT, saturated): still leading Indian finance Shorts (YouTube best 7,935/hr this week). New TikTok outlier: @volumestrategy1 'gold, silver warning' 98K at 6.3x. Retail rates differ by site; no single figure is safe. The 10 Dec draft is ready.
+- IndiGo/Azure (tracked, fading): ET Prime asked on 15 Dec 'Can India afford to let critical services depend on one cloud?' (paywalled). Akhilesh's 15 Dec draft notes that IndiGo did switch to backup check-in at 00:30, so a negligence angle isn't supported.
+- SpiceJet (tracked, FLAT): Moneylife headline 15 Dec: 'SpiceJet loses SAT battle to restore share trading; BSE suspension over financial disclosures stays' (headline only; article not opened). About 4.5 lakh shareholders can't sell on BSE.
+- Markets 15 Dec: Sensex -0.17% at 84,460, Nifty -0.12% at 25,901 as trade-deal optimism faded against 6.17% November inflation. No well-known stock moved 10% on a clear cause. Ixigo-Yatra deal reports conflict (Yatra denied an earlier stake report), so it's left out. The Ken (14 Dec): Jio's Rs 1,500 JioBharat phone works only with a Jio SIM, which Airtel calls a 'walled garden'; few open facts so far.
+- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits this morning: 15 (three outlier searches).
 
 ## Where we stand
 
-791 followers (+0 this week)  
+790 followers (-1 this week)  
 Last reel (Space and semiconductor sectors for long-term investors: Centum, MTAR (space); CG Power, Kaynes (semis); read the chart setup before entry): 392 plays so far, 64% swiped away in the first 3 s  
 What every reel is testing:  
 - A line worth sending: shares per 1,000 plays 4.6 now, target 8 (4 of 4 reels in)
