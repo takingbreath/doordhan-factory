@@ -4477,6 +4477,18 @@
      "yt_best_vph": 860,
      "yt_top": "India's Metro Boom Depends on Parts It Doesn't Make (123,835 views in 144h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-17",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 14,
+     "yt_week_views": 212494,
+     "yt_best_vph": 691,
+     "yt_top": "The fall of 5 famous stocks | What really happened? (99,518 views in 144h)",
+     "google_trending": []
     }
    ]
   },
@@ -14003,7 +14015,7 @@
    "first_seen": "2026-12-02",
    "lane": "deep",
    "window_until": "2026-12-16",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "Reuters 1 Dec"
    ],
@@ -14179,8 +14191,24 @@
      "yt_best_vph": 169,
      "yt_top": "Air India's First Airbus A350-1000 Arrives In India | Key Features & F (20,312 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-17",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 14,
+     "yt_week_views": 687460,
+     "yt_best_vph": 3658,
+     "yt_top": "Meet our First A350-1000! (175,608 views in 48h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-17",
+    "reason": "past its window"
+   }
   },
   {
    "id": "sebi-us-stocks-stockal",
@@ -14575,6 +14603,18 @@
      "yt_best_vph": 14,
      "yt_top": "BigBasket Ends bbDaily in 18 Cities. Why Is Quick Commerce Changing? (1,729 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-17",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": 2,
+     "momentum_pct": 50,
+     "yt_week_videos": 6,
+     "yt_week_views": 2097,
+     "yt_best_vph": 12,
+     "yt_top": "PhonePe’s First Profit, Zomato on ₹200 Orders & OYO’s ₹23,000 Cr IPO V (1,732 views in 144h)",
+     "google_trending": []
     }
    ]
   },
@@ -14725,6 +14765,18 @@
      "yt_best_vph": 7,
      "yt_top": "Garuda Aerospace IPO| Part 2: 6 Big Risks,Chinese Parts & Valuation in (158 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-17",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 2,
+     "yt_week_views": 1447,
+     "yt_best_vph": 13,
+     "yt_top": "🔥 82% Sales Growth… అయినా Net Loss! ₹100 లోపు ఈ 3 Stocksలో అసలేం జరుగు (1,202 views in 96h)",
+     "google_trending": []
     }
    ]
   },
@@ -14863,6 +14915,18 @@
      "yt_best_vph": 257,
      "yt_top": "Truth Over Rumours: Conducting Sessions as usual at Gurukul & Online | (30,842 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-17",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": 1,
+     "momentum_pct": 100,
+     "yt_week_videos": 10,
+     "yt_week_views": 35309,
+     "yt_best_vph": 218,
+     "yt_top": "Truth Over Rumours: Conducting Sessions as usual at Gurukul & Online | (31,371 views in 144h)",
+     "google_trending": []
     }
    ]
   },
@@ -14880,7 +14944,8 @@
     "2026-12-10: anchor book today, opens 11 Dec",
     "2026-12-11: issue open 11-15 Dec",
     "2026-12-14: day 1 0.44x; closes Tue",
-    "2026-12-16: closed 1.74x; allotment 16 Dec; lists 18 Dec at ~$2.5bn vs $10bn 2019 peak"
+    "2026-12-16: closed 1.74x; allotment 16 Dec; lists 18 Dec at ~$2.5bn vs $10bn 2019 peak",
+    "2026-12-17: 2026-12-17: lists Fri 18 Dec 10 am; HOT 16,263/hr; pick"
    ],
    "readings": [
     {
@@ -15001,6 +15066,19 @@
      "yt_top": "OYO IPO Review: ₹23,000 Crore Valuation! Opportunity or Risk? | CA Rah (455,031 views in 72h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-17",
+     "label": "HOT",
+     "news_1d": 25,
+     "news_7d": 98,
+     "momentum_pct": 26,
+     "yt_week_videos": 18,
+     "yt_week_views": 3016925,
+     "yt_best_vph": 16263,
+     "yt_top": "From Near Collapse To IPO | Will Ritesh Agarwal’s OYO Have A Smoother  (1,170,912 views in 72h)",
+     "google_trending": [],
+     "desk_score": 9.0
     }
    ]
   },
@@ -15165,7 +15243,8 @@
     "2026-12-13: HOT today; unlock Tue 15 Dec",
     "2026-12-14: unlock Tue 15 Dec; float +21% (22V)",
     "2026-12-15: unlock today 4:30 pm IST; RISING",
-    "2026-12-16: unlock day 15 Dec: record intraday high $131.84, light volume; Nasdaq-100 21 Dec"
+    "2026-12-16: unlock day 15 Dec: record intraday high $131.84, light volume; Nasdaq-100 21 Dec",
+    "2026-12-17: 2026-12-17: no new turn; Nasdaq-100 Mon 21 Dec"
    ],
    "readings": [
     {
@@ -15262,6 +15341,19 @@
      "yt_top": "Nasdaq-100 Just Changed! Anthropic Is IN | What It Means for QNDX (488 views in 72h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-17",
+     "label": "FLAT",
+     "news_1d": 14,
+     "news_7d": 62,
+     "momentum_pct": 23,
+     "yt_week_videos": 7,
+     "yt_week_views": 34486,
+     "yt_best_vph": 248,
+     "yt_top": "303 Million Anthropic Shares Unlocking: What You Need To Know (11,888 views in 48h)",
+     "google_trending": [],
+     "desk_score": 7.0
     }
    ]
   },
@@ -15332,6 +15424,18 @@
      "yt_best_vph": 1677,
      "yt_top": "SpiceJet's ₹30,000 Crore Rescue: Who Is Cow Group and Where Is The Mon (160,990 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-17",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 3,
+     "momentum_pct": 0,
+     "yt_week_videos": 19,
+     "yt_week_views": 29902,
+     "yt_best_vph": 106,
+     "yt_top": "Breaking | Fresh Blow To SpiceJet: BSE SUSPENDS Trading In Airline's S (15,224 views in 144h)",
+     "google_trending": []
     }
    ]
   },
@@ -15392,6 +15496,18 @@
      "yt_top": "How to Use PhonePe Invest App (Complete Step-by-Step Walkthrough) (6,031,511 views in 144h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-17",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 6,
+     "momentum_pct": 0,
+     "yt_week_videos": 11,
+     "yt_week_views": 3923,
+     "yt_best_vph": 17,
+     "yt_top": "Top 3 Upcoming IPOs This Week! 🚨 Apply Or Avoid? | December Best IPO (821 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -15434,6 +15550,18 @@
      "yt_best_vph": 7934,
      "yt_top": "Gold Price में बड़ा उछाल आने वाला है? समझिए अगले 60 दिनों का खेल! (380,849 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-17",
+     "label": "HOT (saturated: everyone has it; needs a sharper angle)",
+     "news_1d": 100,
+     "news_7d": 100,
+     "momentum_pct": 100,
+     "yt_week_videos": 9,
+     "yt_week_views": 1510628,
+     "yt_best_vph": 12664,
+     "yt_top": "Gold Rate Today | Gold Price Today | அதிரடியாக குறைந்தது தங்கம் விலை - (303,938 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -15464,6 +15592,54 @@
      "yt_best_vph": 32295,
      "yt_top": "🚨 WhatsApp Down, IndiGo Flights Cancelled & Meta Down | Microsoft Outa (775,088 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-17",
+     "label": "HOT",
+     "news_1d": 18,
+     "news_7d": 100,
+     "momentum_pct": 18,
+     "yt_week_videos": 18,
+     "yt_week_views": 1493150,
+     "yt_best_vph": 16510,
+     "yt_top": "🚨 WhatsApp Down, IndiGo Flights Cancelled & Meta Down | Microsoft Outa (792,464 views in 48h)",
+     "google_trending": []
+    }
+   ]
+  },
+  {
+   "id": "india-eu-fta-signed",
+   "title": "EU-India trade deal signed: 'half-price BMW' vs a capped, phased 10% car duty",
+   "query": "India EU trade deal|भारत यूरोप व्यापार समझौता",
+   "first_seen": "2026-12-17",
+   "lane": "hot",
+   "window_until": "2026-12-23",
+   "status": "active",
+   "notes": [
+    "signed Brussels 16 Dec; EP consent pending; 2027"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-17",
+     "desk_score": 8.0
+    }
+   ]
+  },
+  {
+   "id": "carlsberg-india-ipo",
+   "title": "Carlsberg India IPO: Rs 3,673 cr, all OFS to the Danish parent",
+   "query": "Carlsberg IPO|कार्ल्सबर्ग आईपीओ",
+   "first_seen": "2026-12-17",
+   "lane": "hot",
+   "window_until": "2026-12-24",
+   "status": "active",
+   "notes": [
+    "bids 17-21 Dec; lists 24 Dec"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-17",
+     "desk_score": 8.0
     }
    ]
   }
