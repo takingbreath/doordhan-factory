@@ -1,136 +1,140 @@
-# Doordhan desk research — Thu 17 Dec 2026
+# Doordhan desk research — Fri 18 Dec 2026
 
-Session: https://claude.ai/code/session_01PasrAtMu39SUT1R6bM7pS4
+Session: https://claude.ai/code/session_01PasrAud9bupXKbmMFEwTdU
 
-**Pick: story 1.** OYO lists tomorrow, Fri 18 Dec at 10 am, and it is the hottest story we track: YouTube 3.0 million views this week, best 16,263 views an hour (a 'From near collapse to IPO' video at 1.17 million in 72 hours). Every reel so far asked 'should you apply'; nobody has told the after: a company valued at about $10 billion in 2019 lists at about $2.5 billion, below the Rs 16.29 a share SoftBank's vehicle paid, after an IPO that filled only on the last day. It opens on a name every viewer knows, carries the split-screen opener (OYO logo over the listing headline) and a line worth sending. Post tonight or before 10 am Friday; a listing-day follow-up is possible. Anthropic (plan ride #1) has no new turn today and stays on the board for Monday's Nasdaq-100 entry. Facts only: no apply, hold or sell call, no GMP as a forecast, no price chart.
+**Pick: story 1.** Anthropic is plan ride #1, and today is its last trading day before it joins the Nasdaq-100 (before the open on Mon 21 Dec). Index funds have to own it by tonight's close: J.P. Morgan estimates about $12.7 billion of buying. The new turn for our viewers: Indians who hold the Motilal Oswal Nasdaq 100 FoF (Rs 7,533 crore) own Anthropic from Monday through its ETF, yet the FoF lists SIP and lumpsum as 'not allowed', so new money can't get in. No Indian reel we found has this angle. It follows up E15 (12,700 plays), the follow-up promised in its seventh week. The open-a-new-reel window is today to Sunday. Facts only: no buy, hold or sell call on the stock or the fund.
 
-Runner-up: 2: The EU-India trade deal was signed in Brussels yesterday (8/10, RISING, 95% of the week's news today). 'BMW and Mercedes at half price' reels are flying (797K at 106x), but the 10% duty is capped at 2.5 lakh cars a year, phased in, and not in force until after the European Parliament votes, expected in 2027. 3: Carlsberg India's IPO opens today (8/10): Rs 3,673 crore, all offer for sale, so every rupee goes to the Danish parent's holding company and none to the company that brews Tuborg.
+Runner-up: 2: OYO (PRISM) lists today at 10 am (8/10). Every Indian reel so far was pre-IPO 'apply or avoid' (up to 183K, 23x). The listing price is unknown at desk time; the after-story (about $10 bn in 2019, about $2.5 bn at the IPO price, below SoftBank's Rs 16.29 cost) is ready, and the listing number drops in at 10 am. 3: Adani is in talks with IndiGo co-founder Rakesh Gangwal on a new airline (Reuters exclusive, 17 Dec; 6/10). 'Adani airline' reels already ran to 442K at 174x on 12 Dec; Gangwal is the new turn.
 
-## 1. OYO lists tomorrow at about $2.5 billion: a quarter of its 2019 value, and below what SoftBank paid. The IPO filled only on its last day
+## 1. Anthropic joins the Nasdaq-100 on Monday. Index funds must buy about $12.7 billion of it by tonight, and Indians holding a Nasdaq 100 fund will own it too, though that fund takes no new money
 
-Hot lane (tracked since 7 Dec; HOT, rising); listing Fri 18 Dec, 10 am; plan ride #3 · HOT (tracker: YouTube 3.0M views this week, best 16,263/hr; news 25 today of 98 this week). Indian reels so far are all pre-IPO 'apply or avoid' · **9/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `oyo-ipo-price-band`
+Hot lane (tracked since 9 Dec; FLAT, rising); joins the Nasdaq-100 before the open Mon 21 Dec; plan ride #1 · FLAT on news (tracker: 63 stories this week; YouTube 92K views, best 2,390/hr), but no Indian reel on the index entry; E15's follow-up audience · **8/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `anthropic-index-delay`
 
-Window: Listing on BSE and NSE Fri 18 Dec at 10 am. Post Thu 17 Dec evening or Fri before 10 am; a listing-day follow-up is possible on Fri evening.
+Window: Today is the last session before entry (index funds buy at Fri 18 Dec's close). Post Fri evening to Sun 20 Dec; Mon 21 Dec is entry day.
 
 ### What's happening
-- PRISM, OYO's parent, closed its Rs 3,350 crore IPO on Tue 15 Dec at 1.74 times after two undersubscribed days: retail 2.64x, QIB 1.58x, NII 1.46x, employees 13.11x (Inc42, reopened today). Allotment was due Wed 16 Dec; listing Fri 18 Dec on BSE and NSE (symbol PRISMOYO).
-- All fresh issue, no offer for sale. Price band Rs 12-13; at Rs 13 the company is valued at about Rs 23,000 crore, about $2.5 billion.
-- OYO was valued at about $10 billion in 2019, so the IPO price is about 75% lower. SoftBank's vehicle (SVF India Holdings) holds at an average cost of Rs 16.29 a share, so Rs 13 is about 20% below what it paid (DSIJ).
-- The business has turned: FY26 revenue Rs 9,357.98 crore (FY25 Rs 6,252.83 crore); FY26 reported profit Rs 994.18 crore, of which Rs 677.64 crore is a deferred-tax credit (DSIJ).
-- Grey-market premium was Rs 0.10 at 11:28 am on 15 Dec (Goodreturns): unofficial, and never to be shown as a forecast.
+- Nasdaq said on 3 Dec that Anthropic will join the Nasdaq-100 before the market opens on Mon 21 Dec 2026, under its Fast Entry rule, folded into the annual December reconstitution (Admirals, 4 Dec; Yahoo Finance, 4 Dec).
+- Fast Entry: a newly listed company can join after 15 trading days if it ranks among the index's 40 largest members (Motley Fool, 17 Dec).
+- Index funds tracking the Nasdaq-100, led by Invesco QQQ, must own it at the Dec 18 close. J.P. Morgan's estimate: about $12.7 billion of buying (Admirals); Motley Fool reports 'more than $12 billion'; earlier estimates were about $6 billion (Yahoo, 4 Dec). Starting weight about 1% (J.P. Morgan note, 1 Dec).
+- Price: IPO at $83 on 18 Nov; record close $129.22 on Dec 15, about 56% above the IPO price, on the day up to 303 million locked-up shares became eligible for sale (Motley Fool, 17 Dec).
+- India angle: the Motilal Oswal Nasdaq 100 FoF (AUM Rs 7,532.91 crore on 17 Dec) holds about 100% in the Motilal Oswal NASDAQ 100 ETF, which tracks the index; its SIP and lumpsum are listed as 'not allowed' (Tickertape, 17 Dec). So existing holders will own Anthropic through the ETF once it rebalances, while new money can't come in through the FoF. (That the ETF will hold Anthropic is our inference from it tracking the index; no page names Anthropic in its holdings yet.)
+- History (Motley Fool): SpaceX rose about 6% before joining the Nasdaq-100 on 7 Jul, then fell nearly 7% on its first day in the index; Tesla fell about 6% on its first day in the S&P 500 (21 Dec 2020); one study found added companies trailed comparable ones by 28% a year later.
 
 ### The curiosity gap
-- OYO was a $10 billion company in 2019. Tomorrow the market prices it at about $2.5 billion. Where did $7.5 billion go?
-- SoftBank is letting its own company list below what it paid. Why would the biggest investor agree to that?
-- It is profitable on paper, yet the IPO barely filled. Most of that profit is a one-off tax credit.
+- You probably never bought Anthropic, but if you own a Nasdaq 100 fund in India, from Monday you do. How did a six-week-old IPO get into your fund?
+- Funds have to buy about $12.7 billion of one stock at one closing bell, whatever the price. Who sells it to them?
+- History says the stock often falls on its first day in the index (SpaceX nearly 7%, Tesla about 6%). Why does the 'good news' day so often go the other way?
 
 ### How hot it is
-- Tracker today: HOT, rising (news 25 today of 98 this week; YouTube 18 videos, 3.02M views, best 16,263/hr: 'From Near Collapse To IPO | Will Ritesh Agarwal's OYO Have A Smoother...' 1.17M in 72 h).
-- vidIQ Instagram outliers (India, since 10 Dec): OYO reels are 3 of the top 10 Indian finance outliers this week, all pre-IPO.
+- Tracker today: FLAT, rising (news 63 this week; YouTube 92,526 views, best 2,390/hr).
+- trends.py 'Anthropic Nasdaq 100': COLD (8 news this week; YouTube 17 videos, best 117/hr: 'ANT Taps Record High... NDX Soon After').
+- vidIQ Instagram outliers (India, since 4 Dec): no Indian reel on Anthropic's index entry. The India top 6 are IPO reels (OYO, Fibe, Atomberg, Lalbaba) and one AI-bubble crash reel (@greygold__ 1.1M, split screen).
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@chahalvermaa (Instagram, 745K)](https://www.instagram.com/reel/DgxhFp5T7_I) | 'OYO's IPO opens tomorrow. Here's my view': talking head, warns against trusting a low share price | 500K | 2.6x | 10 Dec |
-| [@manishonmoney (Instagram, 4.9K)](https://www.instagram.com/reel/DgxdlG7BXVZ) | 'Oyo's share is at just Rs 13. Is it cheap?': how capital engineering kept the share price low, animated graphics | 199K | 74.5x | 10 Dec |
-| [@_soniashenoy (Instagram, 436K)](https://www.instagram.com/reel/Dgy6OGaz7HO) | 'PRISM IPO opens today': numbered facts and risks, talking head | 211K | 1.6x | 11 Dec |
-| [@trganesh_official (Instagram, 3.5K)](https://www.instagram.com/reel/DguqbFMA_sd) | 'OYO IPO share price Rs 13': fast B-roll breakdown of price, debt and legal cases | 310K | 86x | 9 Dec |
+| [@greygold__ (Instagram, 1.1M followers)](https://www.instagram.com/reel/Dg0PjbspHto) | 'Markets are ready to crash like cards': AI-bubble cracks and rates, split screen with a falling chart on top | 1.1M | 1.6x | 11 Dec |
+| [@dailychriscamillo (TikTok, 22.8K)](https://www.tiktok.com/@dailychriscamillo/video/7715497951845485838) | 'Early investing in private companies cooked?': how public investors get exposure to private AI companies | 56.9K | 13.9x | 4 Dec |
+| [@trajectoryfinance (TikTok, 8.9K)](https://www.tiktok.com/@trajectoryfinance/video/7716684193245170983) | 'Send this to a friend who missed AI stocks': animated explainer on AI infrastructure | 160K | 2.6x | 7 Dec |
 
-_The 'Rs 13 share: cheap or not?' angle travelled before the IPO (74-86x on small accounts). Nobody has the listing-day angle: $10 billion to $2.5 billion, below SoftBank's own cost, after a last-day fill._
+_Nobody in India has made the index-entry reel, and nobody anywhere has the Indian holder's angle (your Nasdaq 100 FoF will own it; new money can't get in). E15 opened on Claude's logo and reached 12,700; this is its promised follow-up._
 
 ### Facts and sources
-- Closed 1.74x (268 crore bids vs 153.59 crore shares); QIB 1.58x, retail 2.64x, NII 1.46x, employees 13.11x; Rs 3,350 crore, all fresh issue; band Rs 12-13; about Rs 23,000 crore (about $2.5 bn) at the upper band; listing 18 Dec on BSE and NSE. — [Inc42, 15 Dec 2026 (reopened today)](https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/)
-- Peak valuation about $10 bn (2019); IPO about 75% lower; SVF India Holdings average cost Rs 16.29; FY26 revenue Rs 9,357.98 crore vs Rs 6,252.83 crore; FY26 profit Rs 994.18 crore incl. Rs 677.64 crore deferred-tax credit. — [DSIJ, IPO week (opened 16 Dec)](https://insights.dsij.in/dsijarticledetail/oyo-ipo-at-rs-13-a-75-per-cent-valuation-fall-a-softbank-discount-and-a-profit-twist-60939)
-- GMP Rs 0.10 at 11:28 am 15 Dec; allotment Wed 16 Dec; listing Fri 18 Dec on NSE and BSE, symbol PRISMOYO; anchor book Rs 1,507 crore at Rs 13 (LIC, Government of Singapore, Khazanah). — [Goodreturns, 15 Dec 2026 12:22 IST (opened today)](https://www.goodreturns.in/news/oyo-ipo-day-3-rs-3-350-crore-issue-fully-subscribed-but-gmp-slips-to-rs-0-10-muted-listing-ahea-1553955.html)
+- Entry before the open Mon 21 Dec 2026 under Fast Entry; last session Fri 18 Dec; J.P. Morgan: about $12.7 bn of index buying, starting weight about 1%; float about 7.4%; lock-up tranches 15 Dec (303M), 5 Jan, 19 Jan, 26 Feb. — [Admirals, 4 Dec 2026 (opened today)](https://admiralmarkets.com/analytics/traders-blog/anthropic-stock-nasdaq-100-inclusion-lock-up-key-dates)
+- 15 trading days and top-40 rule; QQQ-led funds buy at the Dec 18 close, J.P. Morgan 'more than $12 billion'; IPO $83; record close $129.22 on Dec 15 (+56%); SpaceX -7% and Tesla -6% on their first index days; added firms trailed peers by 28% after a year. — [Motley Fool, 17 Dec 2026](https://fool.com/investing/2026/12/17/anthropic-joins-the-nasdaq-100-before-the-end-of-the-year-history-says-this-is-what-happens-next)
+- Motilal Oswal Nasdaq 100 FoF: about 100.16% in the Motilal Oswal NASDAQ 100 ETF; benchmark Nasdaq-100; AUM Rs 7,532.91 crore and NAV Rs 61.48 on 17 Dec; SIP and lumpsum 'Not allowed'. — [Tickertape, data 17 Dec 2026](https://www.tickertape.in/mutualfunds/motilal-oswal-nasdaq-100-fof-M_MOT1)
+- Earlier estimate (context): passive funds about $6 bn, about $4.5 bn from QQQ; initial weight about 0.8%. — [Yahoo Finance, 4 Dec 2026](https://finance.yahoo.com/markets/stocks/articles/anthropic-shares-rise-nasdaq-100-110022330.html)
 
 ### Watch out
-- Final subscription differs by outlet: Inc42 1.74x (retail 2.64x); one report found today says 1.89x (retail 2.88x). Say 'about 1.7 times' or 'filled only on the last day'.
-- The listing price is unknown until 10 am Friday. If posting before that, script around the IPO price, not a listing gain or loss.
-- FY26 profit is mostly a one-off tax credit (Rs 677.64 of Rs 994.18 crore); don't call it operating profit.
-- GMP is unofficial: never a listing forecast. No apply, hold or sell call; no price chart.
+- Buying estimates differ: about $6 bn (early Dec) to J.P. Morgan's $12.7 bn; say 'about $12 billion, by J.P. Morgan's estimate'. Weight: 0.8% to 1%.
+- That the Motilal ETF will hold Anthropic is inferred from it tracking the index; say 'a Nasdaq 100 fund follows the index', not that a named fund has bought it. Other Indian Nasdaq 100 funds may differ.
+- The FoF's 'not allowed' status is from Tickertape's page, not the AMC's notice; check the AMC page before naming the fund on screen.
+- Lock-up dates differ by source (Admirals: 26 Feb; Motley Fool: 2 Feb for the fourth tranche). Leave them out or say 'more unlocks in January and February'.
+- No buy, hold or sell call on Anthropic or on any fund; no price chart (SEBI price-data rule).
 
-## 2. The EU-India trade deal was signed yesterday. Reels say BMW and Mercedes at half price. The 10% duty is capped at 2.5 lakh cars a year, phased in, and not in force yet
+## 2. OYO lists today at 10 am. It was worth about $10 billion in 2019, IPO'd at about $2.5 billion, below what SoftBank paid. Every reel so far asked 'apply or avoid'; nobody has the after
 
-Hot lane (new); signed in Brussels Wed 16 Dec · RISING (news 95 today of 100 this week); Instagram 'half-price BMW' reel at 797K, 106x · **8/10** (momentum 3/3, stake 0/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `india-eu-fta-signed`
+Hot lane (tracked since 7 Dec); listing today, Fri 18 Dec, 10 am; plan ride #3 · Tracker COLD on news today, but YouTube 1.08M views this week (best 3,960/hr); Instagram OYO reels to 183K (23x) · **8/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `oyo-ipo-price-band`
 
-Window: This week, while the signing is news. The next peg is the European Parliament vote; the deal is expected to apply in 2027.
+Window: Today only for the listing-day reel: post Fri evening once the opening and close are known.
 
 ### What's happening
-- Wed 16 Dec: the EU and India signed their free trade agreement at the EU-India Leaders' meeting in Brussels. It still needs the European Parliament's consent (European Commission press release IP/26/2838).
-- The Commission says it cuts or removes tariffs on 96.6% of EU goods exports to India and saves about EUR 4 billion a year in duties. Talks began in 2007 and concluded in January 2026.
-- Cars: India's duty on European cars is set to fall from 110% to 10%, within an annual quota of 2.5 lakh vehicles (Oneindia, 16 Dec); the cut is gradual (Euronews, January, context).
-- Wine: premium wines from 150% to 20%, medium-range to 30% (Oneindia, 16 Dec). Beer is named among the gainers, with no rate on any page we opened.
-- Timing: expected to apply 'foreseeably in 2027' after the European Parliament approves it (Ara, 16 Dec).
+- PRISM, OYO's parent, closed its Rs 3,350 crore IPO (all fresh issue) on 15 Dec at 1.74 times: retail 2.64x, QIB 1.58x, NII 1.46x, employees 13.11x. Price band Rs 12-13; about Rs 23,000 crore (about $2.5 bn) at Rs 13. Listing 18 Dec on BSE and NSE (Inc42, 15 Dec, reopened today).
+- OYO was valued at about $10 billion in 2019; SoftBank's vehicle holds at an average cost of Rs 16.29 a share, about 20% above the IPO price (DSIJ, opened 16-17 Dec).
+- FY26 profit Rs 994.18 crore, of which Rs 677.64 crore is a deferred-tax credit; revenue Rs 9,357.98 crore (DSIJ).
+- The listing price is not known at desk time (7:36 IST). Fibe, which listed yesterday, opened 0.59% below its issue price on NSE (Lapaas Voice), a sign of a cool week for listings.
 
 ### The curiosity gap
-- Half-price BMW? The duty cut is real, but it's capped, phased and not in force yet. What actually changes in your showroom next year?
-- A deal that took 19 years, and the reels are about cars. What does India get in return?
+- Everyone asked whether to apply. Today the market answers, and SoftBank is already under water at the IPO price. What did the first day say?
+- A Rs 13 share 'looks cheap'. The company was worth four times as much in 2019. Which number is the real OYO?
 
 ### How hot it is
-- trends.py 'India EU trade deal': RISING, news 95 today of 100 this week; no YouTube videos on that phrase yet.
-- vidIQ Instagram outliers (India, since 3 Dec): car-price reels lead (797K at 106x; 79K at 4.5x); Palki Sharma's signing explainer 53K at 3.7x.
+- trends.py 'OYO listing': COLD on news, YouTube 10 videos this week, 1.08M views, best 3,960/hr ('OYO Case Study: Rs 23,000 Crore Valuation', 475K in 120 h).
+- vidIQ Instagram outliers (India, since 12 Dec): 6 of 6 are pre-IPO or IPO-comparison reels; none on the listing yet.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@news18rajasthanofficial (Instagram, 94K)](https://www.instagram.com/reel/Dg2ZRyDNmHq) | 'BMW and Mercedes in India at half price': anchor to camera, headline claim | 797K | 106x | 12 Dec |
-| [@tv7bharat (Instagram, 318K)](https://www.instagram.com/reel/Dg5NIPLSHFV) | 'Buying a Mercedes or BMW will get easier': anchor plus car B-roll | 79K | 4.5x | 13 Dec |
-| [@igr_media (Instagram, 580K)](https://www.instagram.com/reel/DhBIUjxCi_t) | Palki Sharma: 'India-EU FTA signed: who benefits?', anchor with tariff graphics | 53K | 3.7x | 16 Dec |
+| [@priyanka_guglani17 (Instagram, 24.2K)](https://www.instagram.com/reel/DgrznS4RKzQ) | 'OYO IPO at Rs 13?': talking head with infographics, ends asking for your decision | 183K | 23x | 8 Dec |
+| [@diya.bafnaa (Instagram, 373K)](https://www.instagram.com/reel/Dg7zKShICVk) | 'It's not the share price, it's the valuation': split screen, podcast clip on top | 139K | 4x | 14 Dec |
+| [@hello.titlee (Instagram, 21.6K)](https://www.instagram.com/reel/Dg2dIFbtPCx) | 'Will OYO aka PRISM IPO be a good game?': charts above her head | 89K | 6.4x | 12 Dec |
+| [@divyanshoncharts (Instagram, 141K)](https://www.instagram.com/reel/Dg4fQMjyNmk) | 'OYO IPO live update': split screen with news headline, LIC as an anchor | 86K | 6.6x | 13 Dec |
 
-_The half-price car claim is what travels (106x). Nobody has checked it: the quota, the phasing and the 2027 start._
+_The 'Rs 13 is not cheap, valuation is' angle is taken. The listing-day result, set against the $10 billion of 2019 and SoftBank's Rs 16.29, is untaken until 10 am today._
 
 ### Facts and sources
-- Signed 16 Dec in Brussels by Sefcovic and Goyal; tariffs cut or removed on 96.6% of EU goods exports; about EUR 4 bn a year saved in duties; needs European Parliament consent; talks began 2007, concluded January 2026. — [European Commission press release IP/26/2838, 16 Dec 2026 (opened today)](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2838)
-- Car duty expected to fall from 110% to 10% with an annual quota of 2.5 lakh vehicles; premium wine 150% to 20%, medium-range wine 30%; beer among products to benefit (no rate). — [Oneindia, 16 Dec 2026 17:38 IST (opened today)](https://www.oneindia.com/international/india-eu-fta-explained-cars-wine-chocolates-and-olive-oil-which-products-will-get-cheaper-8291183.html)
-- Expected to apply 'foreseeably in 2027' after the European Parliament's approval. — [Ara, 16 Dec 2026 (opened today)](https://en.ara.cat/international/after-19-years-of-negotiations-the-eu-opens-up-to-india-to-not-depend-the-and-china_1_5945798.html)
-- Car duty 'from 110% to 10% under a quota system', reduced gradually. — [Euronews, 27 Jan 2026 (context only; opened today)](https://www.euronews.com/2026/01/27/eu-inks-mother-of-all-deals-with-india-trade-agreement-amid-global-turmoil)
+- 1.74x (268 crore bids vs 153.59 crore shares); retail 2.64x, QIB 1.58x, NII 1.46x, employees 13.11x; Rs 3,350 crore fresh; band Rs 12-13; about Rs 23,000 crore (about $2.5 bn); listing 18 Dec BSE and NSE. — [Inc42, 15 Dec 2026 20:17 IST (reopened today)](https://inc42.com/buzz/oyo-parent-prisms-ipo-crosses-full-subscription-on-final-day/)
+- About $10 bn in 2019, IPO about 75% lower; SVF India Holdings average cost Rs 16.29; FY26 profit Rs 994.18 crore incl. Rs 677.64 crore deferred-tax credit. — [DSIJ, IPO week (opened 16-17 Dec)](https://insights.dsij.in/dsijarticledetail/oyo-ipo-at-rs-13-a-75-per-cent-valuation-fall-a-softbank-discount-and-a-profit-twist-60939)
+- Fibe opened at Rs 177.95 on NSE, 0.59% below its Rs 179 issue price (BSE Rs 175.10, -2.18%) on 17 Dec. — [Lapaas Voice, 17 Dec 2026 (search result; not reopened)](https://lapaasvoice.com/fibe-ipo-listing-social-worth-technologies-opens-below-%E2%82%B9179-issue-price)
 
 ### Watch out
-- No politicians on screen (E16): the signing photos show the PM and ministers. Use cars, flags and the EC press release text instead.
-- Two claims we could not verify on an opened page: a EUR 15,000 minimum import price for the car quota, and beer falling to 50%. Leave them out or verify first.
-- Phasing years are not on any page we opened; say 'gradually', not a year count.
-- Show-room prices depend on more than the import duty (most European brands also assemble in India); we have no opened source on that, so don't script a price.
+- The listing price arrives at 10 am: script around the IPO price until then, and check the NSE/BSE number before any line on gain or loss.
+- Subscription differs by outlet (1.74x Inc42; 1.89x elsewhere). Say 'about 1.7 times'.
+- FY26 profit is mostly a one-off tax credit; don't call it operating profit.
+- No apply, hold or sell call; no GMP as a forecast; no price chart.
 
-## 3. Carlsberg India's IPO opens today: Rs 3,673 crore, and the company that sells one in five beers in its key states gets none of it
+## 3. Adani is in talks with IndiGo's co-founder Rakesh Gangwal to start a new airline. The man who built India's biggest airline may help the owner of Mumbai airport build its rival
 
-Deep lane (Reuters exclusive on the anchor book, 16 Dec, plus the prospectus terms); IPO opens today. The usual deep stories have nothing new (PhonePe a fourth day) · RISING on news (38% of the week's coverage today), YouTube 5 videos in 24 h; Instagram detail reel 54K at 20.8x · **8/10** (momentum 2/3, stake 1/1, shareability 1/2, gap 2/2, known name 2/2) · tracker id `carlsberg-india-ipo`
+Deep lane (Reuters exclusive, 17 Dec); new · New turn on a story that already travelled: 'Adani airline' reels at 442K (174x) and 200K (74x) in early December · **6/10** (momentum 1/3, stake 0/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `adani-gangwal-airline`
 
-Window: Bidding Thu 17 to Mon 21 Dec; allotment 22 Dec; listing Thu 24 Dec.
+Window: A few days, while the Reuters report is news; the next peg is any government approval or a company statement.
 
 ### What's happening
-- Carlsberg India, wholly owned by Denmark's Carlsberg Group, opens its IPO today (17-21 Dec) at Rs 404-425 a share (Business Today).
-- It is entirely an offer for sale of up to 8.64 crore shares by the promoter, South Asian Breweries: about Rs 3,672.8 crore at the top of the band goes to the seller, none to the company. Valuation at the top: Rs 24,485.35 crore.
-- Brands: Carlsberg, Tuborg and 1664 Blanc. FY26 market share 21.91% across 16 key states and union territories, which are 74-76% of India's beer volume (CRISIL, in the prospectus).
-- FY26: revenue fell 2.2% to Rs 8,708.8 crore while profit rose 22% to Rs 534.5 crore. April-September 2026: revenue +23% to Rs 5,496.5 crore, profit +5.4% to Rs 306.4 crore.
-- Anchor book opened 16 Dec; Reuters reports SBI and BlackRock among anchors in a $119.7 million book (headline; article not opened). Lot 35 shares; listing 24 Dec.
+- Reuters reported on 17 Dec, citing three people with direct knowledge, that the Adani Group is in exploratory talks with IndiGo co-founder Rakesh Gangwal about an airline venture; Gangwal could take an equity stake, Adani is expected to keep a majority, and nothing is final (Business Today, 17 Dec).
+- Adani Enterprises' airport business runs eight airports, including Mumbai; existing contractual restrictions on cross-ownership of airports and airlines are a hurdle (Business Today).
+- In July Reuters reported Adani was considering an airline; the group first denied it, then its CFO said it had approached the government for permission to invest in aviation (Business Today; The Federal says the CFO's statement came last month).
+- IndiGo MD Rahul Bhatia said on 23 Jul that airport operators owning airlines would create a 'massive conflict of interest' (Business Today).
+- Gangwal co-founded IndiGo with Bhatia about two decades ago, fell out over governance, quit the InterGlobe board in Feb 2022 and has cut his stake; he was CEO of US Airways (1998-2001) and sits on Southwest's board (The Federal, Business Today).
 
 ### The curiosity gap
-- You've drunk a Tuborg. Now you can own a piece of the company, but the Rs 3,673 crore you pay goes to the Danish parent, not to the brewery.
-- Sales fell last year but profit jumped 22%. How does a beer company sell less and earn more?
+- The man who built IndiGo may now help build its rival, with the owner of the airport IndiGo flies from. Is that allowed?
+- IndiGo's own boss called this a 'massive conflict of interest' in July. What did he see coming?
 
 ### How hot it is
-- trends.py 'Carlsberg IPO': news 3 today of 8 this week (38%); YouTube 9 videos this week, 5 in the last 24 h, 104K views, best 1,196/hr (an IPO roundup).
-- vidIQ Instagram outliers: one Carlsberg reel so far (54K at 20.8x); IPO roundups of the same week reach 160-310K.
+- trends.py 'Adani airline Gangwal': COLD (no news or YouTube on that exact phrase yet; the Reuters story is 1 day old).
+- vidIQ Instagram outliers (India, since 18 Nov): 'Adani airline' and adjacent aviation reels broke out in early December (below).
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@charul.trades (Instagram, 1.2K)](https://www.instagram.com/reel/DhAsg2JTOYa) | 'Carlsberg India IPO details': opens with a hand holding a Carlsberg can, split screen with data | 54K | 20.8x | 16 Dec |
-| [@ipo360.in (Instagram, 7.6K)](https://www.instagram.com/reel/Dg2QT7zuy4V) | Adjacent: 'Atomberg vs Lalbaba: which one to apply?', logos split screen | 162K | 97.4x | 12 Dec |
-| [@thepublic.records (Instagram, 31.6K)](https://www.instagram.com/reel/Dgy6dBBTjUf) | Adjacent: '6 IPOs open, which to apply' list with GMP verdicts | 312K | 3.3x | 11 Dec |
+| [@forumshah24 (Instagram, 25.9K)](https://www.instagram.com/reel/Dg2jSwnpqHc) | 'Is India about to get a new airline?': split screen with a plane and a bold headline | 442K | 174x | 12 Dec |
+| [@sumirajappan (Instagram, 4.1K)](https://www.instagram.com/reel/Dgkp7ByToYx) | 'Is Adani buying SpiceJet?': split screen, Adani photo and a SpiceJet plane | 200K | 74x | 5 Dec |
+| [@financebyankita (Instagram, 489K)](https://www.instagram.com/reel/DgsU0mcSpdZ) | 'Adani in airline business': talking head with a static graphic | 390K | 3.8x | 8 Dec |
+| [@indiamoneylive (Instagram, 26K)](https://www.instagram.com/reel/DgkWS9ypTvp) | 'Kingfisher served wine, IndiGo served cold sandwiches. Who won?' | 258K | 67x | 6 Dec |
 
-_IPO reels this month are 'which one to apply' lists. Nobody has said where Carlsberg's money goes, or how sales fell while profit rose._
+_'Adani is starting an airline' is taken. Nobody has the Gangwal turn yet: IndiGo's co-founder switching sides, and the airport-owner conflict IndiGo's own MD warned about._
 
 ### Facts and sources
-- Wholly owned by Carlsberg Group; anchor 16 Dec; bidding 17-21 Dec; allotment 22 Dec; listing 24 Dec; band Rs 404-425; all OFS of up to 8.64 crore shares by South Asian Breweries; Rs 3,672.8 crore; valuation Rs 24,485.35 crore; lot 35; brands Carlsberg, Tuborg, 1664 Blanc; FY26 share 21.91% in 16 key states/UTs (74-76% of India's beer volume); FY26 profit Rs 534.5 crore (+22%), revenue Rs 8,708.8 crore (-2.2%); H1 FY27 revenue Rs 5,496.5 crore (+23%), profit Rs 306.4 crore (+5.4%). — [Business Today, 14 Dec 2026 (opened today)](https://businesstoday.in/markets/ipo-corner/story/carlsberg-ipo-opens-on-december-17-check-price-band-issue-size-valuation-key-details-572987-2026-12-14)
+- Reuters, 17 Dec: exploratory talks, Gangwal may take equity, Adani majority; eight airports incl. Mumbai; cross-ownership restrictions; July denial then CFO confirmation; Bhatia's 23 Jul 'massive conflict of interest'; Gangwal quit InterGlobe board Feb 2022. — [Business Today, 17 Dec 2026 19:55 IST](https://www.businesstoday.in/latest/corporate/story/adani-in-talks-with-indigo-co-founder-rakesh-gangwal-to-launch-new-airline-report-574137-2026-12-17)
+- Gangwal: US Airways CEO 1998-2001, Air France and United, Southwest board; CFO's approval statement 'last month'. — [The Federal, 17 Dec 2026 20:38 IST](https://thefederal.com/category/business/flight-insight/adani-group-explores-airline-venture-with-indigo-cofounder-rakesh-gangwal-266550)
 
 ### Watch out
-- 'One in five beers' holds only for its 16 key states (21.91%), not all of India.
-- The Reuters anchor figure ($119.7 million) is from the headline only; open the article before using it.
-- Alcohol: keep it a company story; no drinking shown as aspirational. No apply or skip call; GMP never as a forecast.
+- Sources-based report; no company statement. Say 'in talks, Reuters reports'.
+- Gautam Adani is a businessman, not a politician, so the no-politicians rule doesn't bar his photo; keep any minister or aviation-policy footage out.
+- No call on Adani Enterprises or IndiGo shares.
 
 ## Stories we're tracking
 
@@ -138,30 +142,29 @@ Full board: research/desk/TRACKER.md
 
 | Story | Now | Direction | Day | Status |
 |---|---|---|---|---|
-| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | fading | 61 | active |
-| Razorpay UDRHP: Rs 77 cr cyber frauds; RBI net worth Rs 190 cr vs Rs 737 cr (`razorpay-udrhp-fraud`) | COLD | steady | 14 | active |
-| Garuda Aerospace (Dhoni-backed) IPO pitch has holes (Morning Context) (`garuda-aerospace-ipo`) | COLD | rising | 13 | active |
-| SEBI criminal prosecution of Avadhut Sathe Trading Academy (Rs 546 cr refund, Rs 100 cr not deposited) (`avadhut-sathe-sebi-prosecution`) | COLD | steady | 12 | active |
-| OYO parent PRISM IPO: price band Rs 12-13, Rs 27,000 cr EV vs $12 bn asked in 2021 (`oyo-ipo-price-band`) | HOT | rising | 11 | active |
-| Five US states ask to delay Anthropic's index entry (`anthropic-index-delay`) | FLAT | rising | 9 | active |
-| SpiceJet: SEBI probe and share suspension (`spicejet-sebi-probe`) | COLD | fading | 6 | active |
-| PhonePe's first profit ahead of its Rs 12,000 crore IPO (`phonepe-first-profit`) | COLD | fading | 5 | active |
-| Gold after the Fed's 9 Dec hike: up 2% that night, then down about Rs 4,000 per 10 g in India (`gold-after-fed-hike`) | HOT | rising | 4 | active |
-| Microsoft Azure outage grounds IndiGo; Kotak cloud shutdown (`azure-outage-indigo-kotak`) | HOT | steady | 3 | active |
-| EU-India trade deal signed: 'half-price BMW' vs a capped, phased 10% car duty (`india-eu-fta-signed`) | - | new | 1 | active |
-| Carlsberg India IPO: Rs 3,673 cr, all OFS to the Danish parent (`carlsberg-india-ipo`) | - | new | 1 | active |
+| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | fading | 62 | active |
+| Razorpay UDRHP: Rs 77 cr cyber frauds; RBI net worth Rs 190 cr vs Rs 737 cr (`razorpay-udrhp-fraud`) | COLD | fading | 15 | active |
+| Garuda Aerospace (Dhoni-backed) IPO pitch has holes (Morning Context) (`garuda-aerospace-ipo`) | COLD | steady | 14 | active |
+| SEBI criminal prosecution of Avadhut Sathe Trading Academy (Rs 546 cr refund, Rs 100 cr not deposited) (`avadhut-sathe-sebi-prosecution`) | COLD | fading | 13 | active |
+| OYO parent PRISM IPO: price band Rs 12-13, Rs 27,000 cr EV vs $12 bn asked in 2021 (`oyo-ipo-price-band`) | COLD | fading | 12 | active |
+| Five US states ask to delay Anthropic's index entry (`anthropic-index-delay`) | FLAT | rising | 10 | active |
+| PhonePe's first profit ahead of its Rs 12,000 crore IPO (`phonepe-first-profit`) | COLD | steady | 6 | active |
+| Gold after the Fed's 9 Dec hike: up 2% that night, then down about Rs 4,000 per 10 g in India (`gold-after-fed-hike`) | HOT | fading | 5 | active |
+| Microsoft Azure outage grounds IndiGo; Kotak cloud shutdown (`azure-outage-indigo-kotak`) | HOT | fading | 4 | active |
+| EU-India trade deal signed: 'half-price BMW' vs a capped, phased 10% car duty (`india-eu-fta-signed`) | HOT | new | 2 | active |
+| Carlsberg India IPO: Rs 3,673 cr, all OFS to the Danish parent (`carlsberg-india-ipo`) | HOT | new | 2 | active |
+| Adani in talks with IndiGo co-founder Gangwal on a new airline (`adani-gangwal-airline`) | - | new | 1 | active |
 
 ## Also on the wire
-- Anthropic (tracked, plan ride #1, FLAT today: news 14 today of 62; YouTube best 248/hr): no new turn since unlock day. Still no report of Form 144 sales. The dated peg is the Nasdaq-100 entry before the open on Mon 21 Dec (index funds buy at Fri 18 Dec's close). The draft from 16 Dec is in the repo; post by Sun 20 Dec.
-- Gold after the Fed (tracked, HOT but saturated: news 100% today, YouTube best 12,664/hr, a Tamil gold-rate video at 304K in 24 h). ET Prime (16 Dec, paywalled): 'Australia sells, China buys: what central bank moves mean for gold'. The 10 Dec draft is ready.
-- IndiGo/Azure (tracked, HOT on YouTube, news fading: 18 of 100 today). No new turn.
-- Deep leads, headlines only: The Ken (14 Dec) 'Jio eyes 340 million users as AI eats phone chips and SIM rules tighten' (the JioBharat phone, launched at Rs 999 in 2023, now Rs 1,499); The Morning Context (16 Dec) 'Blackstone's impatience at ASK is making a bad situation worse'; Moneylife (16 Dec) Income Tax examining fund transfers across Anand Rathi group businesses. None has open-page facts yet.
-- Markets: The Core (17 Dec) says hopes of a global Santa rally are fading; Moneylife's 16 Dec close says Sensex and Nifty ended lower on drought and inflation worries. No well-known stock moved 10% on a clear cause that we could verify.
+- Carlsberg India IPO (tracked, HOT: news 15 today of 22): day 1 closed 0.80x (QIB 0.22x, NII 1.46x, retail 0.85x; IPO Watch, 17 Dec); closes 21 Dec. Band Rs 404-425, Rs 3,672.80 crore, all offer for sale (sent 17 Dec). Day 2 bidding is on today.
+- Gold (tracked, HOT: news 42 today of 79; YouTube best 4,257/hr, 'Will gold get cheaper, to 70,000?' 204K in 48 h): MCX February gold fell about 2.2% to about Rs 1,24,400 per 10 g on 16 Dec on worries about further Fed hikes (Upstox tracker and reports in search results; not reopened). The 10 Dec draft is in the repo.
+- Markets, 17 Dec: Nifty flat at 25,660; IT the weakest sector (about -2.1%), Infosys and TCS down 2-3% (Angel One). No well-known stock moved 10% on a clear cause we could verify.
+- Deep leads, headlines only: The Arc (18 Dec) 'Fibe's discount debut'; Reuters (17 Dec) music labels seek to overturn OpenAI's court win in India; Tata Motors PV to raise prices next year; The Core (18 Dec) 'The jobs that disappeared in 2026'. Google Trends India has 'radhakishan damani' at 500+ searches (DMart's rice-flour prosecution, 14 Dec, and a $452M portfolio fall in 2026); not verified on an open page.
 - Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits this morning: 15 (three outlier searches).
 
 ## Where we stand
 
-789 followers (-3 this week)  
+788 followers (-3 this week)  
 Last reel (Space and semiconductor sectors for long-term investors: Centum, MTAR (space); CG Power, Kaynes (semis); read the chart setup before entry): 392 plays so far, 64% swiped away in the first 3 s  
 What every reel is testing:  
 - A line worth sending: shares per 1,000 plays 4.6 now, target 8 (4 of 4 reels in)
