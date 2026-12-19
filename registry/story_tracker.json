@@ -4501,6 +4501,18 @@
      "yt_best_vph": 2969,
      "yt_top": "64% వరకు పడ్డ 5 Famous Stocks | 5 Famous Stocks Down upto 64% (71,252 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-19",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 11,
+     "yt_week_views": 109309,
+     "yt_best_vph": 2062,
+     "yt_top": "64% వరకు పడ్డ 5 Famous Stocks | 5 Famous Stocks Down upto 64% (98,972 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -14463,7 +14475,7 @@
    "first_seen": "2026-12-04",
    "lane": "deep",
    "window_until": "2026-12-18",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 4 Dec, 8/10, via Morning Context"
    ],
@@ -14639,8 +14651,24 @@
      "yt_best_vph": 0,
      "yt_top": "A Major Setback for Razorpay Before Its IPO (23 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-19",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 1,
+     "momentum_pct": 0,
+     "yt_week_videos": 6,
+     "yt_week_views": 643,
+     "yt_best_vph": 11,
+     "yt_top": "PE, VC Exit Crunch In 2027? $87 Bn Of Investments Sit Unsold | N18V (543 views in 48h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-19",
+    "reason": "past its window"
+   }
   },
   {
    "id": "garuda-aerospace-ipo",
@@ -14813,6 +14841,18 @@
      "yt_best_vph": 10,
      "yt_top": "🔥 82% Sales Growth… అయినా Net Loss! ₹100 లోపు ఈ 3 Stocksలో అసలేం జరుగు (1,207 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-19",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 2,
+     "yt_week_views": 1509,
+     "yt_best_vph": 8,
+     "yt_top": "🔥 82% Sales Growth… అయినా Net Loss! ₹100 లోపు ఈ 3 Stocksలో అసలేం జరుగు (1,210 views in 144h)",
+     "google_trending": []
     }
    ]
   },
@@ -14975,6 +15015,18 @@
      "yt_best_vph": 22,
      "yt_top": "Trading Guru: Real or Fake? (2,630 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-19",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 1,
+     "momentum_pct": 0,
+     "yt_week_videos": 10,
+     "yt_week_views": 4106,
+     "yt_best_vph": 18,
+     "yt_top": "Trading Guru: Real or Fake? (2,632 views in 144h)",
+     "google_trending": []
     }
    ]
   },
@@ -14985,7 +15037,7 @@
    "first_seen": "2026-12-07",
    "lane": "hot",
    "window_until": "2026-12-18",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 7 Dec, pick, 9/10",
     "2026-12-08: band Rs 12-13 confirmed; open 11-15 Dec, listing 18 Dec",
@@ -15141,8 +15193,24 @@
      "yt_top": "OYO का ₹13 का शेयर ! | मौका या बड़ा धोखा ? | IPO से पहले समझिए पूरा गण (692,814 views in 120h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-19",
+     "label": "FLAT",
+     "news_1d": 11,
+     "news_7d": 71,
+     "momentum_pct": 15,
+     "yt_week_videos": 12,
+     "yt_week_views": 1677292,
+     "yt_best_vph": 4880,
+     "yt_top": "OYO का ₹13 का शेयर ! | मौका या बड़ा धोखा ? | IPO से पहले समझिए पूरा गण (702,773 views in 144h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-19",
+    "reason": "past its window"
+   }
   },
   {
    "id": "gold-fed-dec9",
@@ -15307,7 +15375,8 @@
     "2026-12-15: unlock today 4:30 pm IST; RISING",
     "2026-12-16: unlock day 15 Dec: record intraday high $131.84, light volume; Nasdaq-100 21 Dec",
     "2026-12-17: 2026-12-17: no new turn; Nasdaq-100 Mon 21 Dec",
-    "2026-12-18: desk 18 Dec"
+    "2026-12-18: desk 18 Dec",
+    "2026-12-19: 2026-12-19: closed >$2T, +12.8% to $155.07 Fri; Nasdaq-100 Mon 21 Dec"
    ],
    "readings": [
     {
@@ -15430,6 +15499,19 @@
      "yt_top": "A $1.7 Trillion Stock DUMP Is Coming in 2027 (57,350 views in 24h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-19",
+     "label": "FLAT",
+     "news_1d": 19,
+     "news_7d": 61,
+     "momentum_pct": 31,
+     "yt_week_videos": 4,
+     "yt_week_views": 22580,
+     "yt_best_vph": 154,
+     "yt_top": "Anthropic's $37 Billion Share Unlock Could Shake the AI Stock Market! (22,134 views in 144h)",
+     "google_trending": [],
+     "desk_score": 9.0
     }
    ]
   },
@@ -15612,6 +15694,18 @@
      "yt_best_vph": 12,
      "yt_top": "Top 3 Upcoming IPOs This Week! 🚨 Apply Or Avoid? | December Best IPO (858 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-19",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 7,
+     "momentum_pct": 0,
+     "yt_week_videos": 12,
+     "yt_week_views": 46399,
+     "yt_best_vph": 880,
+     "yt_top": "Dead Investors Made the Most Money. Here's Why | Gajendra Kothari x Ki (42,227 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -15624,7 +15718,8 @@
    "window_until": "2026-12-20",
    "status": "active",
    "notes": [
-    "plan ride #2; draft 2026-12-10 gold-fed-expectations"
+    "plan ride #2; draft 2026-12-10 gold-fed-expectations",
+    "2026-12-19: 2026-12-19: RBA sold ~36t (45%); PBOC 25th month; COMEX low $3,661 18 Dec"
    ],
    "readings": [
     {
@@ -15678,6 +15773,19 @@
      "yt_best_vph": 4192,
      "yt_top": "Gold Rate Today in Bengaluru: Gold Prices Fall | 24K Gold ₹12,845, 22K (201,237 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-19",
+     "label": "HOT (saturated: everyone has it; needs a sharper angle)",
+     "news_1d": 100,
+     "news_7d": 100,
+     "momentum_pct": 100,
+     "yt_week_videos": 8,
+     "yt_week_views": 822755,
+     "yt_best_vph": 7992,
+     "yt_top": "Gold Price Crash..! ಚಿನ್ನದ ಬೆಲೆಯಲ್ಲಿ BIG ಕುಸಿತ ಖರೀದಿಗೆ ಇದೇ ಬೆಸ್ಟ್‌ ಸಮಯ (191,817 views in 24h)",
+     "google_trending": [],
+     "desk_score": 8.0
     }
    ]
   },
@@ -15688,7 +15796,7 @@
    "first_seen": "2026-12-15",
    "lane": "hot",
    "window_until": "2026-12-18",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "287 of 2,253 cancelled, DGCA warned 10 Dec"
    ],
@@ -15732,8 +15840,24 @@
      "yt_best_vph": 4432,
      "yt_top": "Passengers Stranded, Long Queues:More than 300 IndiGo Flights Cancelle (319,086 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-19",
+     "label": "FLAT",
+     "news_1d": 2,
+     "news_7d": 100,
+     "momentum_pct": 2,
+     "yt_week_videos": 19,
+     "yt_week_views": 1309147,
+     "yt_best_vph": 4988,
+     "yt_top": "Delhi Worst Hit! 269 IndiGo Flights Cancelled After Microsoft's Azure  (478,833 views in 96h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-19",
+    "reason": "past its window"
+   }
   },
   {
    "id": "india-eu-fta-signed",
@@ -15762,6 +15886,18 @@
      "yt_best_vph": 68398,
      "yt_top": "Watch PM Modi's Reaction As Piyush Goyal Accidentally Drops MoU At Ind (1,641,551 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-19",
+     "label": "HOT",
+     "news_1d": 46,
+     "news_7d": 100,
+     "momentum_pct": 46,
+     "yt_week_videos": 12,
+     "yt_week_views": 2942895,
+     "yt_best_vph": 20304,
+     "yt_top": "Who is really behind the massive EU-India trade deal? | DW News (974,586 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -15774,7 +15910,8 @@
    "window_until": "2026-12-24",
    "status": "active",
    "notes": [
-    "bids 17-21 Dec; lists 24 Dec"
+    "bids 17-21 Dec; lists 24 Dec",
+    "2026-12-19: 2026-12-19: day 2 2.32x; closes Mon 21 Dec; all OFS"
    ],
    "readings": [
     {
@@ -15792,6 +15929,19 @@
      "yt_best_vph": 3429,
      "yt_top": "Carlsberg, Svatantra & 5 More Latest IPOs (Don't Apply Blindly!) | Dip (82,305 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-19",
+     "label": "HOT",
+     "news_1d": 5,
+     "news_7d": 23,
+     "momentum_pct": 22,
+     "yt_week_videos": 15,
+     "yt_week_views": 568720,
+     "yt_best_vph": 6417,
+     "yt_top": "Carlsberg India IPO: Apply करें या Avoid? जानिए Anil Singhvi की राय (154,014 views in 24h)",
+     "google_trending": [],
+     "desk_score": 8.0
     }
    ]
   },
@@ -15811,6 +15961,18 @@
     {
      "date": "2026-12-18",
      "desk_score": 6.0
+    },
+    {
+     "date": "2026-12-19",
+     "label": "RISING",
+     "news_1d": 20,
+     "news_7d": 27,
+     "momentum_pct": 74,
+     "yt_week_videos": 2,
+     "yt_week_views": 1792,
+     "yt_best_vph": 10,
+     "yt_top": "Why Adani Wants Into India's Skies | Adani vs Indigo explained (1,228 views in 120h)",
+     "google_trending": []
     }
    ]
   }
