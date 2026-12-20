@@ -1,145 +1,145 @@
-# Doordhan desk research — Sat 19 Dec 2026
+# Doordhan desk research — Sun 20 Dec 2026
 
-Session: https://claude.ai/code/session_01PasrAssitowJw87b5Ejndb
+Session: https://claude.ai/code/session_01PasrAteia8BqaavxeRoDPZ
 
-**Pick: story 1.** Anthropic is plan ride #1, and it has a new turn since yesterday's email: on Friday, the last session before it joins the Nasdaq-100, it rose about 12% to a record $155.07 and closed above a $2 trillion market value for the first time, 87% above its $83 IPO price of a month ago. It enters the index before Monday's open (21 Dec), so the reel can go up this weekend or on entry day. This is the follow-up E15's 12,700 viewers were promised, now in its eighth week; still no Indian reel on it (one 2-view English Short on YouTube). Facts only: no buy, hold or sell call on the stock or any fund; no price chart.
+**Pick: story 1.** Sahara is the money reel India is actually watching this week: a Sahara refund news reel did 2.4M plays at 483x its creator's usual (18 Dec), the biggest multiple in this week's Indian finance outliers. The Supreme Court released another Rs 5,000 crore on 17 Dec and moved the refund deadline to 31 Dec 2027. The numbers inside the story don't add up: depositors have claimed about Rs 1.02 lakh crore, about Rs 9,718 crore has been paid, and the refund account held about Rs 21,846 crore before this transfer. Every news channel has reported the release; nobody has shown that gap. A known name in frame one, the viewer's family's money, and no buy or sell call anywhere near it.
 
-Runner-up: 2: Carlsberg India's IPO (8/10) is the hottest money topic on Indian Reels this week (542K and 359K at 16x), closes Mon 21 Dec, and the company gets none of the Rs 3,673 crore: it all goes to the Danish parent. 3: Australia's central bank quietly sold almost half its gold while China bought for a 25th month (8/10; deep lane via ET Prime; gold is plan ride #2). Also seen: OYO listed at Rs 13.50 (+3.85%) on 18 Dec and closed at Rs 14.47 on NSE; its listing-day window has passed.
+Runner-up: 2: Anthropic (8/10) joins the Nasdaq-100 before Monday's US open, and that is the plan's ride #1 and its last dated peg. If Akhilesh wants the plan's order, this is the one to script today for a Monday post. 3: SpiceJet's would-be rescuer (9/10, deep lane via The Ken and Mint): a little-known US firm called Cow Group has offered Rs 540 crore now and about Rs 30,000 crore later, while SpiceJet told its unpaid crew 'do not stay behind'. The same founder once agreed to buy 49% of Truejet and defaulted on the first payment (Business Today).
 
-## 1. Anthropic closed above $2 trillion on Friday, up about 12% in a day and 87% above its IPO price, on the eve of joining the Nasdaq-100 on Monday
+> **Correction:** Yesterday's Anthropic watch-out said no page we opened gave $18.7 billion of index buying. CNBC (18 Dec, opened today) does: J.P. Morgan estimates $18.7 billion of inflows, mostly through QQQ. StockAnalysis cited J.P. Morgan at about $12.7 billion. The two pages disagree, so say 'more than $12 billion' or quote CNBC's $18.7 billion with CNBC named.
 
-Hot lane (tracked since 9 Dec; FLAT, rising); joins the Nasdaq-100 before the open Mon 21 Dec; plan ride #1 · New turn overnight: CNBC, Yahoo, MarketWatch, ET and Mint all ran '$2 trillion' between 17:26 and 01:43 IST; no Indian reel on it yet · **9/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `anthropic-index-delay`
+## 1. The Supreme Court released another Rs 5,000 crore for Sahara depositors and gave them until Dec 2027. Claims are about Rs 1 lakh crore; about Rs 9,700 crore has been paid
 
-Window: Post Sat 19 to Mon 21 Dec (entry day, before the US open). After Monday the index-entry peg is gone; the $2 trillion number stays usable while it holds.
+Hot lane (new); Supreme Court order 17 Dec; the week's biggest Indian finance outlier · 2.4M plays at 483x on one Sahara news reel (18 Dec); 'sahara refund' about 1.6 lakh YouTube searches a month in India (vidIQ); HOT on trends.py · **9/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `sahara-refund-5000cr`
+
+Window: This week. The order came on 17 Dec; the refund deadline is now 31 Dec 2027, so later pegs are the next tranche or a property auction. Post by Wed 23 Dec while the outlier wave is running.
 
 ### What's happening
-- Anthropic (ticker ANT) closed at a record $155.07 on Fri 18 Dec, up 12.8% on the day (CNBC rounds it to 12%), its sixth gain in a row and 33% over that run. Market value about $2.07 trillion on 13.37 billion shares, up from $1.84 trillion on Thursday: the first close above $2 trillion (StockAnalysis; CNBC).
-- IPO price $83 on 18-19 Nov: Friday's close is 87% above it. It debuted at about a $1.8 trillion valuation (CNBC). Volume on Friday about 554 million shares, four times Thursday's (StockAnalysis).
-- It joins the Nasdaq-100 before the market opens on Mon 21 Dec under the Fast Entry rule. Index funds were to own it at Friday's close; J.P. Morgan's estimate of that buying is about $12.7 billion (StockAnalysis, citing J.P. Morgan).
-- CNBC: only two down days since 25 Nov; Piper Sandler started coverage on Wednesday (we don't quote targets or ratings: SEBI price-data rule). Co-founder Daniela Amodei is now worth about $32 billion, which CNBC calls the richest self-made woman in America.
-- India angle (from yesterday's desk, unchanged): Indians holding a Nasdaq 100 fund own Anthropic from Monday through the index; the Motilal Oswal Nasdaq 100 FoF lists SIP and lumpsum as 'not allowed' (Tickertape, 17 Dec).
+- On 17 Dec a Supreme Court bench led by CJI Surya Kant approved moving another Rs 5,000 crore from the Sahara-SEBI Refund Account to the Central Registrar of Cooperative Societies (CRCS), to repay depositors of four Sahara cooperative societies (Sahara Credit, Saharayan Universal Multipurpose, Humara India Credit, Stars Multipurpose). It is the third Rs 5,000 crore tranche; the first two sent Rs 10,000 crore. The refund deadline moves a year, to 31 Dec 2027 (IBTimes, Indian Cooperative).
+- Paid so far: Rs 9,718.32 crore to 44,45,065 verified depositors (government figures, IBTimes).
+- Claimed: by 31 Oct the refund portal had more than 1.50 crore applications, claiming Rs 1,01,959.29 crore; 16,74,339 applications worth Rs 11,359.04 crore were still being processed (IBTimes, Indian Cooperative).
+- In the account: Rs 21,845.55 crore in the Sahara-SEBI Refund Account before this transfer, per government submissions (IBTimes). SEBI questioned whether there would be enough for competing claims; the court said a shortfall could be met by auctioning Sahara Group properties (IBTimes).
+- Our arithmetic from those figures: paid so far is under 10% of what has been claimed, and claims are more than four times what was in the account.
 
 ### The curiosity gap
-- A company that IPO'd a month ago is now worth more than $2 trillion. What did the market just decide a chatbot company is worth, and what was it worth on day one?
-- Index funds had to buy it at Friday's close, whatever the price, and the price jumped 12% that day. Did the 'passive' money just pay the top?
-- If you hold a Nasdaq 100 fund in India, you own it from Monday without ever choosing it.
+- Depositors have claimed about Rs 1 lakh crore. The account that pays them held about Rs 22,000 crore. Where does the rest come from, and who gets paid first?
+- 1.5 crore people applied; 44 lakh have been paid. If your parents or an uncle had a Sahara passbook, are they in the 44 lakh or the other one crore?
+- Everyone reported 'Rs 5,000 crore more approved' as good news. Nobody has said what Rs 5,000 crore is against the size of the hole.
 
 ### How hot it is
-- Tracker today: FLAT, rising (news 19 of 61 this week; YouTube 22,580 views, best 154/hr).
-- trends.py 'Anthropic 2 trillion': COLD on the phrase (2 today of 3 this week; YouTube 6 videos, best 93/hr). Google News for 'Anthropic shares', last 2 days: 9 stories from CNBC, Yahoo, MarketWatch, Barron's, Quartz, ET, Livemint, TechCrunch between 17:26 IST Fri and 01:43 IST Sat.
-- vidIQ YouTube (since 14 Dec, all languages): one Short on 'Anthropic $2 trillion' (Stock Market 101, 2 views). vidIQ Instagram/TikTok outliers in India since 17 Dec: none on Anthropic; the week's India outliers are IPO reels.
+- trends.py 'Sahara refund': HOT (news 0 today / 7 this week; YouTube this week 16 videos, 479,808 views, best 3,475/hr: 'Sahara Refund Update: Do This Within a Year...' 166,807 views in 48h).
+- vidIQ keyword research (India): 'sahara refund' about 158,000 searches a month, competition 72 (high), demand down 57% on the month; 'sahara refund portal' about 35,000, 'sahara refund process' about 22,000.
+- vidIQ Instagram outliers (India, since 15 Dec): the top Indian finance outlier of the week is a Sahara refund reel at 483x.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@abhishekkarofficial (Instagram, 3.8M)](https://www.instagram.com/reel/DhCVzfxtvP5) | Adjacent: 'Ananya Birla's IPO': a famous name's company IPO, talking head with text | 797K | 1.2x | 17 Dec |
-| [@bright_angle_5 (Instagram, 11.2K)](https://www.instagram.com/reel/Dg12JnxNB-7) | Adjacent: 'Why is Ananya Birla suddenly everywhere?': famous name, then the Rs 2,115 crore IPO number on screen | 170K | 16x | 12 Dec |
-| [Stock Market 101 (YouTube Shorts, 95 subscribers)](https://www.youtube.com/watch?v=0sPSQAMrji0) | 'Finance Daily: Anthropic Tops $2 Trillion': English news roundup | 2 | - | 19 Dec |
+| [@news11bharat (Instagram, 227K)](https://www.instagram.com/reel/DhFJ_wrBHb4) | News anchor, split screen: a photo of depositors with papers on top, 'Sahara investors are getting money, Rs 5,000 crore approved' on screen, anchor below | 2.4M | 483x | 18 Dec |
+| [Dainik Jagran (YouTube, 11.1M)](https://www.youtube.com/watch?v=HjhARti5Dqc) | 'Rs 5,000 crore and the new 31 Dec update': Hindi news explainer with the Rs 9,718 crore paid figure | 19K | - | 17 Dec |
+| [Paisa Live / ABP (YouTube, 856K)](https://www.youtube.com/watch?v=NBjcMOUTBug) | 'Will your money stuck in Sahara come back? How to apply': how-to on the CRCS portal | 5K | 4x | 17 Dec |
 
-_Nobody in India has made the $2 trillion or the index-entry reel; the only Short we found has 2 views. The famous-name-plus-one-number shape is what travels this week (Ananya Birla 797K and 170K at 16x). E15 opened on Claude's logo and reached 12,700; this is its follow-up._
+_Every reel on it is good news plus how to apply. Nobody has put the claims (about Rs 1 lakh crore) next to the money (about Rs 22,000 crore in the account) or said what share of applicants has been paid. The 483x reel was a plain split screen with the rupee number on top: the cheapest version of our split-screen bet._
 
 ### Facts and sources
-- Close $155.07, +12.8%, six straight gains (+33%), market cap about $2.07T on 13.37B shares (from $1.84T Thursday); IPO $83, +87%; volume about 554M; Nasdaq-100 entry before the open Mon 21 Dec; J.P. Morgan about $12.7B of index buying. — [StockAnalysis, 18 Dec 2026 (opened today)](https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/)
-- Closed up 12%, above $2 trillion for the first time after a six-day rally; debuted at a $1.8 trillion market cap; two down days since 25 Nov; joins the index at Monday's open; Daniela Amodei about $32 billion. — [CNBC, 18 Dec 2026, 4:24 pm ET (opened today)](https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html)
-- Motilal Oswal Nasdaq 100 FoF: about 100% in the Motilal Oswal NASDAQ 100 ETF; AUM Rs 7,532.91 crore; SIP and lumpsum 'Not allowed'. — [Tickertape, data 17 Dec 2026 (opened yesterday; context)](https://www.tickertape.in/mutualfunds/motilal-oswal-nasdaq-100-fof-M_MOT1)
+- SC (CJI Surya Kant's bench) approves a third Rs 5,000 crore tranche to the CRCS; deadline 31 Dec 2027; Rs 9,718.32 crore paid to 44,45,065 depositors; 1.50 crore+ applications claiming Rs 1,01,959.29 crore by 31 Oct; 16,74,339 applications (Rs 11,359.04 crore) in process; account balance Rs 21,845.55 crore before the transfer; shortfall could be met by auctioning Sahara properties. — [IBTimes India, 17 Dec 2026 (opened today)](https://www.ibtimes.co.in/supreme-court-approves-additional-5000-crore-sahara-depositor-refunds-extends-deadline-909216)
+- Same figures in short: third Rs 5,000 crore tranche; 44.45 lakh depositors paid Rs 9,718.32 crore; 1.50 crore+ applications worth Rs 1.01 lakh crore; 16.74 lakh pending. — [Indian Cooperative, 18 Dec 2026 (opened today)](https://www.indiancooperative.com/co-op-news-snippets/sc-clears-additional-rs-5000-cr-for-sahara-depositor-refunds/)
 
 ### Watch out
-- The day's gain is 12% (CNBC) or 12.8% (StockAnalysis); say 'about 12%'.
-- Index-buying estimates range from about $6 bn (early Dec) to J.P. Morgan's $12.7 bn; one search summary said $18.7 bn but no page we opened says so. Say 'about $12 billion, by J.P. Morgan's estimate'.
-- Market value depends on the share count used; '$2 trillion' is safe, '$2.07 trillion' only with StockAnalysis as the source.
-- That an Indian Nasdaq 100 fund will hold Anthropic is inferred from it tracking the index; don't say a named fund has bought it.
+- A YouTube Short's description quotes the refund portal on 17 Dec at Rs 10,658.99 crore paid to 49.38 lakh depositors and 1.52 crore applications; that is newer than the government figure but we couldn't open the portal (403). If the script uses 'paid so far', say 'about Rs 9,700 crore by the government's figures' or check the portal on the day.
+- Claims of Rs 1.02 lakh crore are claims, not verified dues; say 'claimed', not 'owed'.
+- No politicians on screen (the cooperation ministry runs the portal; keep the minister out). Subrata Roy's photo is fine as a real person, not a politician; no invented words for him.
+- No advice on whether to file or wait beyond the facts of the process.
+
+## 2. Anthropic enters the Nasdaq-100 before Monday's open at about a $2 trillion value, and anyone in India holding a Nasdaq 100 fund owns a slice from Monday without choosing it
+
+Hot lane (tracked since 9 Dec; FLAT, steady); joins the Nasdaq-100 before the open Mon 21 Dec; plan ride #1 · ET ran 'whether you choose it or not' on Saturday; still no Indian reel on the index entry · **8/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `anthropic-index-delay`
+
+Window: Post by Mon 21 Dec (entry day). After Monday the index-entry peg is gone; the next pegs are share unlocks (dates not confirmed on a page we opened).
+
+### What's happening
+- Nothing new on the stock since yesterday's email (US markets were shut Saturday). Friday's close: a record $155.07, up about 12% on the day, a market value of about $2 trillion, the first close above $2 trillion; IPO price $83 (StockAnalysis, CNBC; from yesterday's desk).
+- It joins the Nasdaq-100 before the open on Mon 21 Dec. Weight about 2.4% by one analyst's estimate; J.P. Morgan estimates $18.7 billion of fund inflows, mostly through Invesco's QQQ, with buying done by Friday's close (CNBC, 18 Dec). StockAnalysis cited J.P. Morgan at about $12.7 billion (see the correction above).
+- CNBC: up 13% that week, 29% in December and 68% from the 19 Nov IPO by Thursday; Renaissance Capital estimates about 1.3 billion tradable shares and a fully diluted value of about $2.1 trillion. Expiring lock-ups will let employees sell; CNBC gives no size or date.
+- Removed to make room: CoreWeave (down 40% this quarter, CNBC); also joining: General Motors, Kimberly-Clark, Hilton.
+- India angle: The Economic Times ran on 19 Dec that Nasdaq-100 fund holders gain Anthropic exposure on Monday 'whether you choose it or not' (headline seen, page not opened). The Motilal Oswal Nasdaq 100 FoF lists SIP and lumpsum as not allowed (Tickertape, 17 Dec, context from yesterday).
+
+### The curiosity gap
+- From Monday, a company most Indians know as a chatbot is about 2% of the index their Nasdaq fund tracks. Did anyone ask them?
+- Index funds had to buy by Friday's close, and the price jumped 12% that day. Did the 'passive' money just buy at the top?
+- A month ago it was below its IPO price. Now it is worth about $2 trillion. What changed in a month?
+
+### How hot it is
+- Tracker today: FLAT, steady (news 6 of 59 this week; YouTube 19,028 views, best 476/hr).
+- trends.py 'Anthropic Nasdaq 100': FLAT (news 2 today / 11 this week; YouTube 12 videos, 36,842 views, best 476/hr: 'Anthropic to join Nasdaq 100: Here's what you need to know', 11,421 views in 24h).
+- vidIQ Instagram/TikTok outliers (India, since 10 Dec): none on Anthropic in India. Globally, Yahoo Finance's 20 s TikTok on Daniela Amodei becoming America's richest self-made woman did 343K at 26x.
+
+### What others are making
+
+| Who | What | Views | vs usual | When |
+|---|---|---|---|---|
+| [@yahoofinance (TikTok, 884K)](https://www.tiktok.com/@yahoofinance/video/7720374095266778382) | 20 s news clip: 'Anthropic's Daniela Amodei becomes the richest self-made woman in America', footage plus one line of text | 343K | 26x | 17 Dec |
+| [@greygold__ (Instagram, 1.1M)](https://www.instagram.com/reel/Dg0PjbspHto) | Adjacent: 'The crash begins?': AI-bubble risk, split screen with a falling chart on top | 657K | 1.0x | 11 Dec |
+
+_Still no Indian reel on the index entry or on what it means for Indian Nasdaq 100 fund holders. The global reel that travelled was a famous face plus one number in 20 seconds._
+
+### Facts and sources
+- Joins the Nasdaq-100 Monday; weight about 2.4% (Min Moon); J.P. Morgan estimates $18.7 billion of inflows, largely QQQ; up 13% this week, 29% in December, 68% since the 19 Nov IPO; Renaissance: about 1.3 billion tradable shares, about $2.1 trillion fully diluted; CoreWeave removed; lock-up expiries will let employees sell. — [CNBC, 18 Dec 2026 (opened today)](https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html)
+- Close $155.07, +12.8%, market cap about $2.07T; IPO $83; Nasdaq-100 entry before the open Mon 21 Dec; J.P. Morgan about $12.7B of index buying. — [StockAnalysis, 18 Dec 2026 (opened yesterday)](https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/)
+- Motilal Oswal Nasdaq 100 FoF: SIP and lumpsum 'Not allowed'. — [Tickertape, data 17 Dec 2026 (opened 18 Dec; context)](https://www.tickertape.in/mutualfunds/motilal-oswal-nasdaq-100-fof-M_MOT1)
+
+### Watch out
+- Index-buying estimates disagree ($12.7 bn StockAnalysis, $18.7 bn CNBC, both citing J.P. Morgan): name the source with the number.
+- The 2.4% weight is one analyst's estimate; an earlier report said about 0.8%. Say 'about 2%, by one estimate' or leave it out.
+- Don't say a named Indian fund has bought it; say funds tracking the index will hold it.
 - No buy, hold or sell call; no price chart, targets or ratings (SEBI price-data rule).
 
-## 2. Carlsberg India's Rs 3,673 crore IPO is the week's hottest money topic, and the company gets none of the money: every rupee goes to the Danish parent
+## 3. A little-known US firm called Cow Group wants to rescue SpiceJet with Rs 540 crore now and about Rs 30,000 crore later, while the airline tells unpaid crew to look for other jobs
 
-Hot lane (tracked since 17 Dec; HOT, rising); bids close Mon 21 Dec, lists Thu 24 Dec · HOT: Instagram reels at 542K and 359K (16x), Zee Business YouTube 154K at 2,234/hr; day 2 closed 2.32x · **8/10** (momentum 3/3, stake 1/1, shareability 1/2, gap 1/2, known name 2/2) · tracker id `carlsberg-india-ipo`
+Deep lane (The Ken, 19 Dec: 'SpiceJet is grounded. With Adani sizing up the runway, IndiGo is the one to worry about'; Mint's investigation of the bidder, 17 Dec); SpiceJet HOT on trends.py · SpiceJet news HOT (40 of 100 this week landed today); crew story ran Saturday; nobody has asked who Cow Group is on a reel · **9/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `spicejet-cow-group`
 
-Window: Bids close Mon 21 Dec; allotment Tue 22 Dec; listing Thu 24 Dec. A pre-close reel by Monday, or a listing-day reel on 24 Dec.
+Window: To 31 Dec, when the flight suspension is due to end. Pegs: Cow Group's Rs 540 crore 'by 11 Jan' (Fortune India headline), and any government or SpiceJet response.
 
 ### What's happening
-- Carlsberg India (Carlsberg and Tuborg) opened its IPO on 17 Dec: price band Rs 404-425, about Rs 3,672.80 crore, entirely an offer for sale of up to 8.64 crore shares by South Asian Breweries Pte. Ltd., the promoter. Fresh issue: zero, so the company receives nothing (DSIJ, 15 Dec; Kotak Neo, 18 Dec).
-- Valuation at Rs 425: about Rs 24,485 crore; the shares on offer are about 15% of the company (our calculation from DSIJ's share counts). P/E about 45.8x on FY26 profit, against about 73x for United Breweries (DSIJ).
-- FY26: revenue from operations Rs 8,708.79 crore, net revenue Rs 3,891.96 crore, profit Rs 534.51 crore (13.73% margin vs 4.47% at United Breweries). H1 FY27: profit Rs 306.39 crore, up about 5.4%, on 21% volume growth. Tuborg Strong was 72.6% of gross sales in FY26 (DSIJ).
-- Demand: day 1 closed 0.80x; day 2 closed 2.32x (14.04 crore shares bid against 6.05 crore offered, NSE data via Daily Jagran). At 11:15 am on day 2: QIB 0.22x, retail 1.16x, NII 2.17x (Kotak Neo). Anchor book Rs 1,102 crore from BlackRock, Goldman Sachs, Morgan Stanley and ADIA (Daily Jagran).
+- SpiceJet has flown no scheduled flights since 5 Dec; the halt now runs at least to 31 Dec. It has five operational aircraft (three Boeing 737s, two Q400s) against a paper fleet of nearly 50. Domestic market share was 3.9% in Jan 2026 and 1% in Oct (Business Today, 19 Dec).
+- Staff: base managers in Mumbai, Delhi and Bengaluru told cabin crew to look at jobs outside SpiceJet, even outside aviation. A senior manager: 'if you are presented with an opportunity, then my advice is do not stay behind.' Staff who want to go home can email and 'spend time with family'. SpiceJet has acknowledged six months of unpaid salaries; Mint estimates employee arrears at Rs 450 crore (The Week, Business Today, 19 Dec).
+- Shareholders: BSE suspended trading from 10 Dec over unfiled June and September results; the Securities Appellate Tribunal dismissed SpiceJet's appeal. SpiceJet flagged the impact on its 4.43 lakh shareholders. The March-quarter loss was about Rs 1,843 crore; the auditor resigned in early December citing audit-evidence concerns (Business Today, The Week).
+- The bidder: Cow Group Inc., a financial-services holding company in Redwood City, California, founded by Laxmi Prasad Palaypu, submitted an acquisition offer to the civil aviation ministry and the DGCA on 17 Dec. Its 'Vision 180' plan is valued at about 3 billion euros; it is preliminary, with no confirmed funding and no acceptance by SpiceJet's board (National Herald). It says it is ready to put in Rs 540 crore as immediate risk capital (The Week); Business Today puts the proposed funding at Rs 30,143 crore.
+- His record (Business Today, 17 Dec): in 2020 Palaypu filed an expression of interest for Air India through another US group, Interups, then withdrew it. In 2021 he announced a 49% stake in Hyderabad's Truejet, defaulted on the initial payment, and Truejet shut down in 2022.
 
 ### The curiosity gap
-- You put Rs 14,875 into a beer company's IPO. The company gets none of it. Who does, and why sell now?
-- One beer, Tuborg Strong, is almost three-quarters of the sales. Is this an IPO of Carlsberg or of one bottle?
-- It earns three times the margin of United Breweries (Heineken's Indian arm) yet is priced at a lower P/E. What does the market know?
+- An airline with five planes and six months of unpaid salaries is being offered about Rs 30,000 crore by a company most Indians have never heard of, called Cow Group. Who are they?
+- The same founder once agreed to buy half of another Indian airline and missed the first payment. What is different this time?
+- 4.43 lakh people own SpiceJet shares they can't sell. What happens to them if the rescue doesn't come?
 
 ### How hot it is
-- Tracker today: HOT, rising (news 5 of 23 this week; YouTube 568,720 views, best 6,417/hr).
-- vidIQ YouTube Shorts and videos (India, since 10 Dec): Zee Business 'Apply or Avoid? Anil Singhvi' 154K (2,234/hr, 9.5x); Zee Business review 93K (53x outlier score); Stock_o_sphere '6 IPO ranking' 50K.
-- vidIQ Instagram outliers (India, since 12 Dec): IPO reels are 7 of 10; Carlsberg leads with 542K and 359K.
+- trends.py 'SpiceJet': HOT (news 40 today / 100 this week; YouTube 13 videos, 387,449 views, best 3,606/hr: 'The Reality of SpiceJet's Downfall ft. Saloni | Jist', 86,549 views in 24h). 'Cow Group SpiceJet': COLD on the phrase (YouTube best 817/hr).
+- vidIQ Instagram outliers (India, since 6 Dec): six SpiceJet or airline reels between 2x and 11x; the newest, @tv9delhincr on the crew story (19 Dec), 102K at 2.1x.
+- vidIQ YouTube Shorts on 'SpiceJet Cow Group' since 14 Dec: the best is The Valuation School's 'SpiceJet's destiny about to CHANGE' (18.7K); CNBC-TV18 asks whether the funding is real (4.2K).
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@anilsinghvimedia (Instagram, 705K)](https://www.instagram.com/reel/DhCXHzLPdi1) | 'Carlsberg IPO: Listing gains se cheers ya risk ka fear?': studio talking head, pros and cons vs United Breweries | 542K | 3.1x | 17 Dec |
-| [@doctor.portfolio (Instagram, 31.8K)](https://www.instagram.com/reel/DhCqs4SRUVy) | '100% allotment IPO open today: apply or avoid?': talking head with data tables | 359K | 16.3x | 17 Dec |
-| [@stock_o_sphere (Instagram, 39.7K)](https://www.instagram.com/reel/DhDTICFzR4X) | '6 IPOs open, my ranking': split screen, table on top, Carlsberg ranked first | 293K | 10.1x | 17 Dec |
-| [@yashtv555 (Instagram, 262K)](https://www.instagram.com/reel/DhDGGuUS9OH) | 'Carlsberg India IPO: are you applying?': single-shot talking head | 57K | 3.8x | 17 Dec |
+| [@madhavsinhaaa (Instagram, 457K)](https://www.instagram.com/reel/DgnR00vuQ0j) | 'This is why SpiceJet shut down': split screen opening on an abandoned Kingfisher plane, why Indian airlines fail | 641K | 2.4x | 6 Dec |
+| [@cashwetajoshi (Instagram, 10K)](https://www.instagram.com/reel/DguT-4yhi3R) | 'AUDITOR RESIGNS!': a CA explains SpiceJet's auditor walking out | 182K | 11x | 9 Dec |
+| [@cnbcawaaz (Instagram, 2.3M)](https://www.instagram.com/reel/Dgwysuohp7h) | 'SpiceJet: after flights, now trading stopped': talking head, the shareholder's stake in line one | 156K | 4.8x | 10 Dec |
+| [@tv9delhincr (Instagram, 653K)](https://www.instagram.com/reel/DhIAXmyvn1n) | 'SpiceJet's bad phase: now time to quit jobs?': split screen, breaking-news banner over plane footage | 102K | 2.1x | 19 Dec |
 
-_Every reel is 'apply or avoid' and lists of IPOs; that angle is crowded. The untaken one is where the money goes (all of it to the Danish parent, none to the company) and the one-bottle dependence (Tuborg Strong 72.6%)._
-
-### Facts and sources
-- Band Rs 404-425; Rs 3,672.80 crore, all OFS (fresh Rs 0) of up to 8,64,18,887 shares by South Asian Breweries Pte. Ltd.; post-offer 57,61,25,910 shares; market cap about Rs 24,485.35 crore; P/E about 45.8x; FY26 revenue Rs 8,708.79 crore, PAT Rs 534.51 crore (13.73%); H1 FY27 PAT Rs 306.39 crore (+5.4%), volume +21%; Tuborg Strong 72.60% of gross sales; United Breweries P/E about 73x, margin 4.47%. — [DSIJ, 15 Dec 2026 (opened today)](https://insights.dsij.in/dsijarticledetail/carlsberg-india-ipo-strong-brands-debt-free-balance-sheet-and-peer-discount-valuation-should-you-subscribe-61010)
-- Day 2 at 11:15 am: QIB 0.22x, retail 1.16x, NII 2.17x, overall 1.11x; day 1 overall 0.58x at the same snapshot; minimum bid 35 shares (Rs 14,875); proceeds all to the seller; close 21 Dec, allotment 22 Dec, listing 24 Dec. — [Kotak Neo, 18 Dec 2026, 3:07 pm (opened today)](https://www.kotakneo.com/news/ipos/carlsberg-ipo-subscription-status/)
-- Day 2 close 2.32x (14,04,00,750 shares bid vs 6,04,93,222 offered, NSE data); anchor Rs 1,102 crore (BlackRock, Goldman Sachs, Morgan Stanley, ADIA); listing 24 Dec. — [Daily Jagran, 18 Dec 2026, 7:31 pm (opened today)](https://www.thedailyjagran.com/business/news/carlsberg-india-ipo-day-2-issue-subscribed-2-32x-so-far-check-price-band-listing-date-10340460)
-
-### Watch out
-- Subscription numbers are intraday snapshots and differ by outlet; day 1 was 0.58x at one snapshot and 0.80x at close. Use the day-2 close (2.32x) or Monday's final figure.
-- P/E differs by source: DSIJ about 45.8x on FY26 profit; a YouTube description says 63x on a different EPS. Say 'about 46 times last year's profit (DSIJ)' or leave it out.
-- The 15% stake is our calculation from the share counts; DSIJ doesn't state it.
-- No apply or avoid call; no GMP as a listing forecast (plan rule).
-
-## 3. Australia's central bank quietly sold almost half its gold, its first sale since 1997, while China bought for a 25th straight month. Gold slipped below $3,700 on Friday
-
-Deep lane (ET Prime, 16 Dec: 'Australia sells, China buys'); gold tracked since 10 Dec (HOT, rising); plan ride #2 · A 724K TikTok in India on Australia's sale; no Indian Instagram reel on it found; gold is HOT on the tracker · **8/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 1/2) · tracker id `gold-after-fed-hike`
-
-Window: This week and next, while gold is falling and the sale is fresh (disclosed 15 Dec). The next peg is the Fed's January meeting.
-
-### What's happening
-- The Reserve Bank of Australia sold about 36 tonnes of gold, about 45% of its physical holdings, for about A$7.2 billion, at an average of about US$4,140 an ounce. Sales ran from late September to before mid-November and the gold was delivered in early December. Assistant Governor Christopher Kent disclosed it in a speech on 15 Dec. Its first sale since 1997 (EBC, 15 Dec).
-- Why: the price rally had pushed gold to about 22% of the RBA's unhedged reserves by July 2026, more than double its new 10% target, and gold is slower to sell in a crisis than currencies. Kent said the sale was not a view on the price (EBC).
-- Meanwhile China's central bank bought about 20 tonnes in November, its 25th straight month of buying, to about 2,455 tonnes (Kitco, 7 Dec, citing PBOC data via the World Gold Council). Central banks overall bought a net 321.2 tonnes in Q3 2026, and about 40 tonnes in October, led by China and Poland (EBC, citing the WGC).
-- Friday 18 Dec: COMEX gold fell as much as 1.94% to $3,661; MCX February gold fell as much as Rs 1,944 to Rs 1,25,129 per 10 g. Upstox cites a strong dollar, the Fed's 25 bps hike to 4.00-4.25% with an 85% chance of another in January, and rate hikes by the ECB and the Bank of Japan (to a 31-year high).
-- Context: Australia sold near US$4,140 an ounce; gold is now near $3,660-3,670 (our comparison of the two sources).
-
-### The curiosity gap
-- A central bank sold half its gold at about $4,140 an ounce, weeks before the price fell below $3,700. Did it see something?
-- Australia sells, China buys every month for two years. Who is right, and what does that mean for the gold in an Indian household?
-- Central banks are supposed to be the 'forever' gold holders. Why would one sell half?
-
-### How hot it is
-- Tracker today: gold after the Fed, HOT, rising (news 100 of 100; YouTube 822,755 views, best 7,992/hr).
-- vidIQ TikTok outliers (India, since 12 Dec): @cryptoinformation0 'Australia sold half its gold. Gold crash coming?' 724K at 6.4x, split screen with a 'GOLD CRASHED' headline. Instagram: @aajtak 'Gold-silver prices crash' 1.4M at 3.1x (16 Dec).
-- No Indian Instagram reel on Australia's sale found.
-
-### What others are making
-
-| Who | What | Views | vs usual | When |
-|---|---|---|---|---|
-| [@cryptoinformation0 (TikTok, 30.9K)](https://www.tiktok.com/@cryptoinformation0/video/7719872078328925446) | 'Australia sold half its gold. Gold crash coming?': talking head on top, news headline below | 724K | 6.4x | 16 Dec |
-| [@aajtak (Instagram, 18.1M)](https://www.instagram.com/reel/DhBNOWaB9bg) | 'Gold-silver prices crash: how much cheaper': B-roll of jewellery under voice-over | 1.4M | 3.1x | 16 Dec |
-| [@pmcryptofx (TikTok, 171K)](https://www.tiktok.com/@pmcryptofx/video/7718416142099926290) | 'Gold $100 gira 1 minute mein?': which US data moves gold, motion graphics | 129K | 10x | 12 Dec |
-
-_Gold is in its ninth week on the outliers. The Australia-sells, China-buys contrast has one TikTok (724K) and no Instagram reel we found; the angle nobody has taken is the price Australia sold at against today's price._
+_Reels have covered the shutdown, the auditor and the trading halt. Nobody on Indian Instagram has asked who Cow Group is or put the bidder's Truejet record next to the Rs 30,000 crore promise. That is the deep-lane angle._
 
 ### Facts and sources
-- About 36 tonnes (about 45%) for about A$7.2 bn at about US$4,140/oz; sold late Sept to mid-Nov, delivered early Dec; disclosed by Assistant Governor Christopher Kent on 15 Dec; 80 to about 44 tonnes (calculated); first since 1997 (167 tonnes then); gold 22% of reserves in July vs a 10% target; central banks net 321.2 t in Q3 (+42%), about 40 t in October. — [EBC, 15 Dec 2026 (opened today)](https://www.ebc.com/forex/rba-sells-36-tonnes-of-gold)
-- PBOC bought about 20 tonnes in November, its 25th consecutive month; holdings 2,455 tonnes. — [Kitco, 7 Dec 2026 (opened today)](https://kitco.com/news/article/2026-12-07/china-extends-gold-buying-streak-25-months-central-bank-demand-remains)
-- MCX Feb gold low Rs 1,25,129 per 10 g (-Rs 1,944, -1.53%); COMEX Feb gold low $3,661 (-1.94%); Fed 25 bps to 4.00-4.25%, 85% odds of a January hike; BoJ at a 31-year high. — [Upstox, 18 Dec 2026, 17:06 IST (opened today)](https://upstox.com/news/market-news/commodities/gold-silver-market-tracker-dec-18-mcx-gold-drops-to-1-26-lakh-silver-declines-1-5-key-details/article-205267/)
-- The story's frame: 'Australia sells, China buys: what central bank moves mean for gold' (paywalled; headline only, credit 'via ET Prime'). — [ET Prime, 16 Dec 2026 (headline via deep_leads)](https://economictimes.indiatimes.com/prime)
+- Crew told to look for jobs outside aviation; 'do not stay behind'; six months' unpaid salaries acknowledged; two Q400s and one Boeing left by one count; BSE suspension after missed results; March-quarter loss about Rs 1,843 crore; Cow Group ready to infuse Rs 540 crore as immediate risk capital. — [The Week, 19 Dec 2026 (opened today)](https://www.theweek.in/news/biz-tech/2026/12/19/do-not-stay-behind-spicejet-crew-asked-to-look-for-jobs-beyond-aviation-as-airline-awaits-fresh-investment.html)
+- Five operational aircraft against a paper fleet of nearly 50; employee arrears about Rs 450 crore (Mint estimate); grounded since 5 Dec, now to 31 Dec; market share 3.9% (Jan) to 1% (Oct); BSE suspension from 10 Dec, SAT dismissed the appeal; 4.43 lakh shareholders; fundraise of up to Rs 5,500 crore planned. — [Business Today, 19 Dec 2026 (opened today)](https://www.businesstoday.in/india/story/running-on-fumes-spicejet-advises-cabin-crew-to-take-other-jobs-as-airline-awaits-liftoff-power-574512-2026-12-19)
+- Cow Group Inc. (US financial-services holding company) submitted the proposal on 17 Dec to MoCA and DGCA; 'Vision 180' plan valued at 3 billion euros; preliminary, no confirmed funding, not accepted by SpiceJet's board; flights suspended to 31 Dec; BSE trading suspended. — [National Herald, 18 Dec 2026 (opened today)](https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government)
+- Palaypu: Air India EoI via Interups in 2020, withdrawn; 49% Truejet stake announced in 2021, defaulted on the initial payment, Truejet shut in 2022; proposed SpiceJet funding Rs 30,143 crore; Cow Group headquartered in Redwood City, California. — [Business Today, 17 Dec 2026 (opened today)](https://www.businesstoday.in/latest/corporate/story/after-air-india-and-truejet-bids-can-cow-groups-palaypu-deliver-on-spicejet-574001-2026-12-17)
 
 ### Watch out
-- No RBA release was opened; the figures come from EBC's report of Kent's speech. Check rba.gov.au before naming tonnes on screen.
-- The 44 tonnes left is a calculation (80 - 36), not a disclosed figure.
-- The $4,140 sale price and the $3,661 Friday low come from different sources; say 'sold above $4,000, now below $3,700'.
-- RBI's own holdings (880.52 t at end-March 2026) are context only; reports of the September figure conflict.
-- No buy, sell or wait-to-buy call on gold; dates and mechanism only (plan rule).
+- The plan's size is given three ways: 3 billion euros (National Herald, Mint), Rs 30,143 crore (Business Today), '$3 billion' (a Livemint headline). Use '3 billion euros, about Rs 30,000 crore'.
+- Fleet counts differ: five operational aircraft (Business Today) against three (The Week). Use 'five planes, by Business Today's count'.
+- Mint's 17 Dec investigation ('A $2 billion trail of unfulfilled deals') could not be opened here; use only Business Today's Air India and Truejet facts. Never call the bid fake or a fraud; say what happened to earlier bids and that funding is unconfirmed.
+- The Ken's 19 Dec piece is paywalled: headline and public facts only; credit 'via The Ken' if its angle is used.
+- No minister on screen (the civil aviation minister is quoted in coverage). No call on SpiceJet shares.
 
 ## Stories we're tracking
 
@@ -147,26 +147,27 @@ Full board: research/desk/TRACKER.md
 
 | Story | Now | Direction | Day | Status |
 |---|---|---|---|---|
-| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | rising | 63 | active |
-| Garuda Aerospace (Dhoni-backed) IPO pitch has holes (Morning Context) (`garuda-aerospace-ipo`) | COLD | steady | 15 | active |
-| SEBI criminal prosecution of Avadhut Sathe Trading Academy (Rs 546 cr refund, Rs 100 cr not deposited) (`avadhut-sathe-sebi-prosecution`) | COLD | steady | 14 | active |
-| Five US states ask to delay Anthropic's index entry (`anthropic-index-delay`) | FLAT | rising | 11 | active |
-| PhonePe's first profit ahead of its Rs 12,000 crore IPO (`phonepe-first-profit`) | COLD | rising | 7 | active |
-| Gold after the Fed's 9 Dec hike: up 2% that night, then down about Rs 4,000 per 10 g in India (`gold-after-fed-hike`) | HOT | rising | 6 | active |
-| EU-India trade deal signed: 'half-price BMW' vs a capped, phased 10% car duty (`india-eu-fta-signed`) | HOT | steady | 3 | active |
-| Carlsberg India IPO: Rs 3,673 cr, all OFS to the Danish parent (`carlsberg-india-ipo`) | HOT | rising | 3 | active |
-| Adani in talks with IndiGo co-founder Gangwal on a new airline (`adani-gangwal-airline`) | RISING | new | 2 | active |
+| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | rising | 64 | active |
+| SEBI criminal prosecution of Avadhut Sathe Trading Academy (Rs 546 cr refund, Rs 100 cr not deposited) (`avadhut-sathe-sebi-prosecution`) | COLD | steady | 15 | active |
+| Five US states ask to delay Anthropic's index entry (`anthropic-index-delay`) | FLAT | steady | 12 | active |
+| PhonePe's first profit ahead of its Rs 12,000 crore IPO (`phonepe-first-profit`) | COLD | steady | 8 | active |
+| Gold after the Fed's 9 Dec hike: up 2% that night, then down about Rs 4,000 per 10 g in India (`gold-after-fed-hike`) | HOT | fading | 7 | active |
+| EU-India trade deal signed: 'half-price BMW' vs a capped, phased 10% car duty (`india-eu-fta-signed`) | HOT | rising | 4 | active |
+| Carlsberg India IPO: Rs 3,673 cr, all OFS to the Danish parent (`carlsberg-india-ipo`) | HOT | rising | 4 | active |
+| Adani in talks with IndiGo co-founder Gangwal on a new airline (`adani-gangwal-airline`) | HOT | rising | 3 | active |
+| Sahara refunds: SC releases another Rs 5,000 cr; claims Rs 1.02 lakh cr vs Rs 9,718 cr paid (`sahara-refund-5000cr`) | - | new | 1 | active |
+| Cow Group's SpiceJet bid (Rs 540 cr now, ~Rs 30,000 cr later); crew told to look elsewhere (`spicejet-cow-group`) | - | new | 1 | active |
 
 ## Also on the wire
-- OYO (PRISM) listed on 18 Dec at Rs 13.50 on NSE and BSE, 3.85% above its Rs 13 IPO price, and closed at Rs 14.47 on NSE, up 7.19% from listing (Upstox, opened). Other outlets report a 20% upper circuit intraday and a 13% gain on the day; not reopened. Retired from the tracker on Friday.
-- Sensex 'closing auction' chaos, 18 Dec: in the new closing auction session from 3:30 pm, the Sensex fell more than 780 points from 83,956 to 83,172.70 and the Nifty 284 points to 25,513 within minutes, before closing at 83,654 and 25,728 (Kotak Neo, opened). ET and TOI called it 'CAS chaos'. trends.py COLD; a mechanism story, considered and left out.
-- Also on 18 Dec, not graded: RBI approved Kotak Mahindra Bank buying up to 9.99% of IndusInd Bank (ET, Mint, Business Standard; not opened). SEBI set a common ad code: celebrity endorsements in financial ads need prior approval from April 2027 (Moneycontrol, ET; not opened). RBI minutes: the 50 bps hike had 5-1 backing. Pernod Ricard to file for an India IPO.
-- Deep leads, headlines only: The Ken (17 Dec) 'GCCs were going to save techies. Turns out it was a fantasy'; Business Today (18 Dec, opened) says 8,000-10,000 GCC jobs were cut at 15-20 companies in 12 months, citing ET. Reuters (18 Dec) India proposes an airport slot shake-up to help new airlines as Adani eyes entry (follow-up to the tracked Adani-Gangwal story).
-- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits this morning: 20 (two outlier searches, two YouTube searches).
+- Solar stocks fell on Fri 18 Dec while the market rose: Premier Energies, Waaree Energies and Emmvee down up to 10-12%, with reports citing falling module prices (JM Financial) and the PM Surya Ghar rooftop portal halting new applications (ET EnergyWorld, Business Standard, Moneycontrol headlines; no page opened, all refused us). A clear-cause mover; left out because we couldn't verify the cause on a page.
+- SEBI and the exchanges set out an SOP (BSE notice 14 Dec) to suspend trading in listed firms whose existence, office address, promoters, assets or operations can't be verified: 21 days to reply, suspension 30 days after notice, the promoters' entire holding frozen (Daily Excelsior, 17 Dec, opened). ET Prime asked on 19 Dec whether it will work this time (paywalled). A deep-lane option for a quiet day.
+- Carlsberg India's IPO (tracked, HOT) closes Mon 21 Dec; day 2 (18 Dec) ended 2.32x subscribed (Moneycontrol, scanx headlines). Allotment about 22 Dec, listing about 24 Dec. The 1.6M-play @charul.trades reel (366x) is still the week's second-biggest Indian outlier.
+- Also seen, not graded: the Adani-Gangwal airline talks (tracked) went HOT on YouTube (Palki Sharma 661K in 24h); Fibe listed 17 Dec at a small discount to its Rs 179 price; Volkswagen India's Rs 11,000 crore tax demand reel did 401K at 210x (@harshinbiz, 15 Dec); an Amul butter shortage reel did 1.7M at 145x (@digitalanuj, 17 Dec).
+- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits this morning: 35 (four outlier searches, two YouTube searches, one keyword research). Many news sites refused our page reader today (Mint, Moneycontrol, ET, Business Standard, Indian Express); figures come only from pages that opened.
 
 ## Where we stand
 
-788 followers (-3 this week)  
+788 followers (-2 this week)  
 Last reel (Space and semiconductor sectors for long-term investors: Centum, MTAR (space); CG Power, Kaynes (semis); read the chart setup before entry): 392 plays so far, 64% swiped away in the first 3 s  
 What every reel is testing:  
 - A line worth sending: shares per 1,000 plays 4.6 now, target 8 (4 of 4 reels in)

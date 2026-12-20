@@ -4513,6 +4513,18 @@
      "yt_best_vph": 2062,
      "yt_top": "64% వరకు పడ్డ 5 Famous Stocks | 5 Famous Stocks Down upto 64% (98,972 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-20",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 15,
+     "yt_week_views": 190656,
+     "yt_best_vph": 1634,
+     "yt_top": "64% వరకు పడ్డ 5 Famous Stocks | 5 Famous Stocks Down upto 64% (117,651 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -14677,7 +14689,7 @@
    "first_seen": "2026-12-05",
    "lane": "deep",
    "window_until": "2026-12-19",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "Morning Context 2 Dec"
    ],
@@ -14853,8 +14865,24 @@
      "yt_best_vph": 8,
      "yt_top": "🔥 82% Sales Growth… అయినా Net Loss! ₹100 లోపు ఈ 3 Stocksలో అసలేం జరుగు (1,210 views in 144h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-20",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 1,
+     "yt_week_views": 308,
+     "yt_best_vph": 3,
+     "yt_top": "Garuda Aerospace IPO| Part 2: 6 Big Risks,Chinese Parts & Valuation in (308 views in 120h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-20",
+    "reason": "past its window"
+   }
   },
   {
    "id": "avadhut-sathe-sebi-prosecution",
@@ -15026,6 +15054,18 @@
      "yt_week_views": 4106,
      "yt_best_vph": 18,
      "yt_top": "Trading Guru: Real or Fake? (2,632 views in 144h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-20",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 1,
+     "momentum_pct": 0,
+     "yt_week_videos": 9,
+     "yt_week_views": 4149,
+     "yt_best_vph": 110,
+     "yt_top": "Tradeify Caps 51 Countries - Is India Safe? FundingPips' New Strike Ru (2,642 views in 24h)",
      "google_trending": []
     }
    ]
@@ -15376,7 +15416,8 @@
     "2026-12-16: unlock day 15 Dec: record intraday high $131.84, light volume; Nasdaq-100 21 Dec",
     "2026-12-17: 2026-12-17: no new turn; Nasdaq-100 Mon 21 Dec",
     "2026-12-18: desk 18 Dec",
-    "2026-12-19: 2026-12-19: closed >$2T, +12.8% to $155.07 Fri; Nasdaq-100 Mon 21 Dec"
+    "2026-12-19: 2026-12-19: closed >$2T, +12.8% to $155.07 Fri; Nasdaq-100 Mon 21 Dec",
+    "2026-12-20: 2026-12-20: CNBC J.P. Morgan $18.7bn inflows; ~2.4% weight; entry Mon"
    ],
    "readings": [
     {
@@ -15512,6 +15553,19 @@
      "yt_top": "Anthropic's $37 Billion Share Unlock Could Shake the AI Stock Market! (22,134 views in 144h)",
      "google_trending": [],
      "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-20",
+     "label": "FLAT",
+     "news_1d": 6,
+     "news_7d": 59,
+     "momentum_pct": 10,
+     "yt_week_videos": 17,
+     "yt_week_views": 19028,
+     "yt_best_vph": 476,
+     "yt_top": "Anthropic to join Nasdaq 100: Here's what you need to know (11,421 views in 24h)",
+     "google_trending": [],
+     "desk_score": 8.0
     }
    ]
   },
@@ -15706,6 +15760,18 @@
      "yt_best_vph": 880,
      "yt_top": "Dead Investors Made the Most Money. Here's Why | Gajendra Kothari x Ki (42,227 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-20",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": 8,
+     "momentum_pct": 12,
+     "yt_week_videos": 11,
+     "yt_week_views": 3998,
+     "yt_best_vph": 7,
+     "yt_top": "Top 3 Upcoming IPOs This Week! 🚨 Apply Or Avoid? | December Best IPO (886 views in 120h)",
+     "google_trending": []
     }
    ]
   },
@@ -15786,6 +15852,18 @@
      "yt_top": "Gold Price Crash..! ಚಿನ್ನದ ಬೆಲೆಯಲ್ಲಿ BIG ಕುಸಿತ ಖರೀದಿಗೆ ಇದೇ ಬೆಸ್ಟ್‌ ಸಮಯ (191,817 views in 24h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-20",
+     "label": "HOT (saturated: everyone has it; needs a sharper angle)",
+     "news_1d": 100,
+     "news_7d": 100,
+     "momentum_pct": 100,
+     "yt_week_videos": 9,
+     "yt_week_views": 540579,
+     "yt_best_vph": 4141,
+     "yt_top": "Gold Rate Today 20 December 2026 | Aaj Ka Sone Ka Bhav | 22K 24K Gold  (99,386 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -15898,6 +15976,18 @@
      "yt_best_vph": 20304,
      "yt_top": "Who is really behind the massive EU-India trade deal? | DW News (974,586 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-20",
+     "label": "HOT",
+     "news_1d": 15,
+     "news_7d": 100,
+     "momentum_pct": 15,
+     "yt_week_videos": 16,
+     "yt_week_views": 4132249,
+     "yt_best_vph": 38887,
+     "yt_top": "Modi’s Historic Gamble | Why the EU Trade Deal Could Be India's Bigges (933,298 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -15942,6 +16032,18 @@
      "yt_top": "Carlsberg India IPO: Apply करें या Avoid? जानिए Anil Singhvi की राय (154,014 views in 24h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-20",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 20,
+     "momentum_pct": 0,
+     "yt_week_videos": 17,
+     "yt_week_views": 726586,
+     "yt_best_vph": 3739,
+     "yt_top": "Carlsberg India IPO: Apply करें या Avoid? जानिए Anil Singhvi की राय (179,455 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -15973,6 +16075,54 @@
      "yt_best_vph": 10,
      "yt_top": "Why Adani Wants Into India's Skies | Adani vs Indigo explained (1,228 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-20",
+     "label": "HOT",
+     "news_1d": 6,
+     "news_7d": 27,
+     "momentum_pct": 22,
+     "yt_week_videos": 12,
+     "yt_week_views": 1026440,
+     "yt_best_vph": 27544,
+     "yt_top": "Adani to Launch Airline with IndiGo Co-Founder? | The Palki Sharma Sho (661,051 views in 24h)",
+     "google_trending": []
+    }
+   ]
+  },
+  {
+   "id": "sahara-refund-5000cr",
+   "title": "Sahara refunds: SC releases another Rs 5,000 cr; claims Rs 1.02 lakh cr vs Rs 9,718 cr paid",
+   "query": "Sahara refund|सहारा रिफंड",
+   "first_seen": "2026-12-20",
+   "lane": "hot",
+   "window_until": "2026-12-27",
+   "status": "active",
+   "notes": [
+    "SC order 17 Dec; deadline 31 Dec 2027; 483x outlier"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-20",
+     "desk_score": 9.0
+    }
+   ]
+  },
+  {
+   "id": "spicejet-cow-group",
+   "title": "Cow Group's SpiceJet bid (Rs 540 cr now, ~Rs 30,000 cr later); crew told to look elsewhere",
+   "query": "SpiceJet|स्पाइसजेट",
+   "first_seen": "2026-12-20",
+   "lane": "hot",
+   "window_until": "2026-12-31",
+   "status": "active",
+   "notes": [
+    "via The Ken 19 Dec; Truejet default 2021 (Business Today)"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-20",
+     "desk_score": 9.0
     }
    ]
   }
