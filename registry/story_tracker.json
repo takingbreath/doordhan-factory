@@ -4525,6 +4525,18 @@
      "yt_best_vph": 1634,
      "yt_top": "64% వరకు పడ్డ 5 Famous Stocks | 5 Famous Stocks Down upto 64% (117,651 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-21",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 17,
+     "yt_week_views": 144647,
+     "yt_best_vph": 1370,
+     "yt_top": "64% వరకు పడ్డ 5 Famous Stocks | 5 Famous Stocks Down upto 64% (131,523 views in 96h)",
+     "google_trending": []
     }
    ]
   },
@@ -14891,7 +14903,7 @@
    "first_seen": "2026-12-06",
    "lane": "deep",
    "window_until": "2026-12-20",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "SEBI 4 Dec"
    ],
@@ -15067,8 +15079,24 @@
      "yt_best_vph": 110,
      "yt_top": "Tradeify Caps 51 Countries - Is India Safe? FundingPips' New Strike Ru (2,642 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-21",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 1,
+     "momentum_pct": 0,
+     "yt_week_videos": 8,
+     "yt_week_views": 5143,
+     "yt_best_vph": 76,
+     "yt_top": "Tradeify Caps 51 Countries - Is India Safe? FundingPips' New Strike Ru (3,653 views in 48h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-21",
+    "reason": "past its window"
+   }
   },
   {
    "id": "oyo-ipo-price-band",
@@ -15566,6 +15594,19 @@
      "yt_top": "Anthropic to join Nasdaq 100: Here's what you need to know (11,421 views in 24h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-21",
+     "label": "HOT",
+     "news_1d": 9,
+     "news_7d": 56,
+     "momentum_pct": 16,
+     "yt_week_videos": 7,
+     "yt_week_views": 510434,
+     "yt_best_vph": 10123,
+     "yt_top": "\"Unmanageable\": What is currently happening at the Anthropic biology t (485,906 views in 48h)",
+     "google_trending": [],
+     "desk_score": 9.0
     }
    ]
   },
@@ -15772,6 +15813,18 @@
      "yt_best_vph": 7,
      "yt_top": "Top 3 Upcoming IPOs This Week! 🚨 Apply Or Avoid? | December Best IPO (886 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-21",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": 8,
+     "momentum_pct": 12,
+     "yt_week_videos": 14,
+     "yt_week_views": 59711,
+     "yt_best_vph": 594,
+     "yt_top": "The Great Mutual Fund Debate 2027 | Gajendra Kothari vs Kirtan Shah (57,020 views in 96h)",
+     "google_trending": []
     }
    ]
   },
@@ -15782,7 +15835,7 @@
    "first_seen": "2026-12-14",
    "lane": "hot",
    "window_until": "2026-12-20",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "plan ride #2; draft 2026-12-10 gold-fed-expectations",
     "2026-12-19: 2026-12-19: RBA sold ~36t (45%); PBOC 25th month; COMEX low $3,661 18 Dec"
@@ -15864,8 +15917,24 @@
      "yt_best_vph": 4141,
      "yt_top": "Gold Rate Today 20 December 2026 | Aaj Ka Sone Ka Bhav | 22K 24K Gold  (99,386 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-21",
+     "label": "RISING (saturated: everyone has it; needs a sharper angle)",
+     "news_1d": 100,
+     "news_7d": 100,
+     "momentum_pct": 100,
+     "yt_week_videos": 9,
+     "yt_week_views": 1948867,
+     "yt_best_vph": 11933,
+     "yt_top": "Rupee Rises Against Dollar! | India-US Trade Deal & Gold Prices Explai (1,145,611 views in 96h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-21",
+    "reason": "past its window"
+   }
   },
   {
    "id": "azure-outage-indigo-kotak",
@@ -15988,6 +16057,18 @@
      "yt_best_vph": 38887,
      "yt_top": "Modi’s Historic Gamble | Why the EU Trade Deal Could Be India's Bigges (933,298 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-21",
+     "label": "HOT",
+     "news_1d": 7,
+     "news_7d": 100,
+     "momentum_pct": 7,
+     "yt_week_videos": 14,
+     "yt_week_views": 4006115,
+     "yt_best_vph": 24914,
+     "yt_top": "Modi’s Historic Gamble | Why the EU Trade Deal Could Be India's Bigges (1,195,883 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -16044,6 +16125,18 @@
      "yt_best_vph": 3739,
      "yt_top": "Carlsberg India IPO: Apply करें या Avoid? जानिए Anil Singhvi की राय (179,455 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-21",
+     "label": "HOT",
+     "news_1d": 1,
+     "news_7d": 25,
+     "momentum_pct": 4,
+     "yt_week_videos": 13,
+     "yt_week_views": 713508,
+     "yt_best_vph": 3572,
+     "yt_top": "Carlsberg India Ltd. IPO | Key Things You Need to Know | CA Rachana Ra (85,728 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -16087,6 +16180,18 @@
      "yt_best_vph": 27544,
      "yt_top": "Adani to Launch Airline with IndiGo Co-Founder? | The Palki Sharma Sho (661,051 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-21",
+     "label": "HOT",
+     "news_1d": 3,
+     "news_7d": 24,
+     "momentum_pct": 12,
+     "yt_week_videos": 16,
+     "yt_week_views": 1928742,
+     "yt_best_vph": 21701,
+     "yt_top": "Adani to Launch Airline with IndiGo Co-Founder? | The Palki Sharma Sho (1,041,639 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -16105,6 +16210,18 @@
     {
      "date": "2026-12-20",
      "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-21",
+     "label": "COLD",
+     "news_1d": 2,
+     "news_7d": 9,
+     "momentum_pct": 22,
+     "yt_week_videos": 14,
+     "yt_week_views": 471997,
+     "yt_best_vph": 2376,
+     "yt_top": "Sahara Refund Update: Do This Within a Year If You Want Your Stuck Mon (171,061 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -16122,6 +16239,35 @@
    "readings": [
     {
      "date": "2026-12-20",
+     "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-21",
+     "label": "FLAT",
+     "news_1d": 27,
+     "news_7d": 100,
+     "momentum_pct": 27,
+     "yt_week_videos": 17,
+     "yt_week_views": 187818,
+     "yt_best_vph": 835,
+     "yt_top": "Spicejet Crisis | CASK vs RASK | Ajay Singh Kalanidhi Maran | Boeing 7 (100,252 views in 120h)",
+     "google_trending": [],
+     "desk_score": 8.0
+    }
+   ]
+  },
+  {
+   "id": "bank-of-maharashtra-cyber-heist",
+   "title": "Bank of Maharashtra Rs 92.5 crore cyber heist",
+   "query": "Bank of Maharashtra fraud|बैंक ऑफ महाराष्ट्र",
+   "first_seen": "2026-12-21",
+   "lane": "hot",
+   "window_until": "2026-12-28",
+   "status": "active",
+   "notes": [],
+   "readings": [
+    {
+     "date": "2026-12-21",
      "desk_score": 9.0
     }
    ]
