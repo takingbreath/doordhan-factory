@@ -1,145 +1,139 @@
-# Doordhan desk research — Mon 21 Dec 2026
+# Doordhan desk research — Tue 22 Dec 2026
 
-Session: https://claude.ai/code/session_01PasrAs6T5XDDgDEp8DjVh6
+Session: https://claude.ai/code/session_01PasrAtErdqV8hY8mzijs7c
 
-**Pick: story 1.** Anthropic joins the Nasdaq-100 before today's US open (8 pm IST). It is the plan's ride #1, the follow-up promised to E15's 12,700 viewers, and today is the peg: after tonight the index-entry story is gone. There is a new turn since Saturday: history says index additions usually fall, not rise (of 35 stocks added since 2022, 12 rose on day one; average about -1% on day one and -3% over five days; SpaceX fell about 7% on its first day in July), and more than 300 million locked-up shares become sellable on 5 Jan. Still no Indian reel on what the entry means for Indian Nasdaq 100 fund holders. The 18 Dec draft is ready, so it is also the cheapest reel to ship this week.
+**Pick: story 1.** Yesterday's desk said index additions usually fall, and Anthropic did: on its first day in the Nasdaq-100 it fell as much as 12% intraday ($136.66) from Friday's record $155.07, the close the index funds bought at, and closed down 4.2% (Investing.com). The same weekend a '#DeClaude' cancellation movement spread among AI researchers. It is the plan's ride #1 and the follow-up E15's 12,700 viewers were promised, and it now has a turn with a number in it. DeClaude is covered by tech creators; nobody in Indian finance has told Nasdaq-100 fund holders what happened to the stock they were made to buy.
 
-Runner-up: 2: the Bank of Maharashtra Rs 92 crore cyber heist (9/10) is the hottest money story in India this weekend (YouTube Shorts at 20,000-28,000 views an hour), but Marathi and Hindi news and three finance creators have already posted it. Our open angle: BCCI got its Rs 3.92 crore back within days; nobody has said whether the Rs 88 crore of village-road money has been. 3: SpiceJet's would-be rescuer Cow Group (8/10, deep lane, tracked) has no new turn since Friday; the window runs to 31 Dec.
+Runner-up: 2: Bank of Maharashtra (9/10, HOT, 1M-view YouTube report in 24h) has its answer: the bank put back the full Rs 86.14 crore of road-scheme money and BCCI's Rs 3.92 crore, while police have frozen only Rs 14-15 crore of the Rs 92.54 crore. So the bank is carrying the gap. 3: Zoho's Sridhar Vembu (8/10, deep lane) lost his appeal against a $1.7 billion (about Rs 15,702 crore) divorce bond on 18 Dec; no Indian reel on the ruling yet. Carlsberg lists Thu 24 Dec (on the board).
 
-> **Correction:** Index-buying estimate for Anthropic: two pages opened today (Investopedia via Yahoo Finance, 18 Dec; 24/7 Wall St, 20 Dec) give J.P. Morgan's latest as about $19 billion (about 153 million shares), up from $12.7 billion on 1 Dec. Yesterday's CNBC figure of $18.7 billion is the same estimate rounded differently; use 'about $19 billion, J.P. Morgan's estimate'.
+## 1. Index funds bought Anthropic at Friday's record close. On day one in the Nasdaq-100 it fell as much as 12%, closed down 4.2%, as a '#DeClaude' cancellation wave spread
 
-## 1. Anthropic enters the Nasdaq-100 today after the index funds bought about $19 billion of it at a record close; history says new entrants usually fall in their first week
+Hot lane (new turn on a tracked story: anthropic-index-delay retired yesterday; reopened as a new id); plan ride #1 · trends.py RISING ('Anthropic stock' 61 of 100 news stories today; 'DeClaude' 43 of 43 today, YouTube explainer 68K in 24h); no Indian finance reel on the fall · **9/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `anthropic-index-debut-fall`
 
-Hot lane (tracked since 9 Dec; tracker HOT, rising today); joins the Nasdaq-100 before the US open today, Mon 21 Dec (8 pm IST); plan ride #1 · Tracker HOT today (YouTube best 10,123 views/hr this week); still no Indian reel on the index entry; peg is today · **9/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `anthropic-index-delay`
-
-Window: Today, Mon 21 Dec (entry day; post by tonight). After today the next pegs are the lock-up releases: 5 Jan, 19 Jan and 2 Feb.
+Window: Today and tomorrow (Tue-Wed 22-23 Dec) while the first-week move is news. Next pegs: 5 Jan (300 million-plus more shares can be sold after lock-up), 19 Jan, 2 Feb.
 
 ### What's happening
-- Nasdaq confirmed on 3 Dec, under its Fast Entry rule, that Anthropic joins the Nasdaq-100 before the open on Mon 21 Dec (24/7 Wall St, 20 Dec).
-- Friday 18 Dec: a record close of $155.07, up 12.78%, its sixth straight daily gain, on 564.6 million shares traded against 135.7 million the session before; 86.8% above the $83 IPO price (24/7 Wall St). Index funds usually buy at the close the day before entry (Investopedia).
-- J.P. Morgan estimates about $19 billion of index buying, about 153 million shares, up from $12.7 billion on 1 Dec; expected weight about 2.4%, so a $10,000 position in a Nasdaq-100 fund would hold about $240 of Anthropic (24/7 Wall St; Investopedia). More than 200 products tracking over $800 billion follow the index; QQQ alone is about $437 billion (Investopedia).
-- New since Saturday: what history says. Of 35 stocks added to the Nasdaq-100 from 2022 to mid-2026, 12 rose on day one; on average they fell about 1% on day one and about 3% over five days. SpaceX, the last big fast-track entrant, fell about 7% on its first day in the index, 7 Jul (Investopedia; 24/7 Wall St).
-- Lock-ups: more than 300 million shares became sellable on 15 Dec; more than 300 million more on 5 Jan, more than 350 million on 19 Jan and more than 350 million on 2 Feb, about 1.3 billion in all, with more through Nov 2027 (Investopedia).
-- India angle (context, from earlier desks): Indian Nasdaq 100 fund-of-funds hold the index through US ETFs, so their holders own a slice from today without choosing it; the Motilal Oswal Nasdaq 100 FoF has SIP and lumpsum 'not allowed' (Tickertape, 17 Dec).
+- Anthropic (ANT) joined the Nasdaq-100 before Monday's open, 21 Dec. Index funds buy at the close the day before entry: Friday's close was a record $155.07, after a 33.5% rally over six sessions (Investing.com). J.P. Morgan had estimated about $19 billion of index buying (24/7 Wall St, 20 Dec, from yesterday's desk).
+- Monday: shares fell as much as 12% to $136.66, the steepest intraday fall since 24 Nov, then closed down 4.2% at about $148.50 on 225 million shares; the Nasdaq-100 itself rose 0.26%. Still roughly 79% above the $83 IPO price (Investing.com, updated 5:14 pm ET).
+- At the low, Yahoo Finance/Bloomberg reported about $240 billion of market value wiped off (shares down 11.76% at $136.83 at the time). That figure was intraday, not the close.
+- The '#DeClaude' movement: after Anthropic said on Friday it would restrict use of its upcoming Claude Opus model for pretraining research (its own research models exempt), Yann LeCun posted 'Time to declaude', AI researcher Nathan Lambert posted his cancelled Claude Max plan, and a Carnegie Mellon professor cancelled his group's subscriptions; an 'MIT + NO CLAUDE' licence had about 18,900 GitHub stars by Monday (Investing.com).
+- India angle (context from earlier desks): Indian Nasdaq 100 fund-of-funds hold the index through US ETFs, so their holders own a slice from Monday; expected weight about 2.4%, about $240 of every $10,000 (24/7 Wall St, 20 Dec).
 
 ### The curiosity gap
-- Index funds had to buy about $19 billion of it at Friday's record close. Of 35 stocks added since 2022, only 12 rose on their first day. Did the 'passive' money just buy the top?
-- From tonight, roughly $240 of every $10,000 in a Nasdaq-100 fund is a company most Indians know as a chatbot. Nobody asked the fund holders.
-- On 5 Jan another 300 million-plus shares can be sold by insiders, two weeks after the index funds bought in. Who is selling to whom?
+- The index funds had to buy at Friday's record price. The very next trading day it was 12% cheaper at one point. Who sold to the passive money?
+- Of 35 Nasdaq-100 additions since 2022, 23 did not rise on day one. Anthropic joined the majority. Is 'joining the index' good news for anyone already holding it?
+- The world's top AI researchers are publicly cancelling the product the company sells, in the same weekend it entered the index most Indian international funds track.
 
 ### How hot it is
-- Tracker today: HOT, rising (news 9 of 56 this week; YouTube 510,434 views this week, best 10,123/hr).
-- trends.py 'Anthropic Nasdaq 100' (the exact phrase): FLAT (news 10 today of 39 this week, 26% today; YouTube 4 videos, 18,487 views, best 278/hr). The wider 'Anthropic' story is hot; the index-entry angle itself is uncovered.
-- vidIQ Instagram/TikTok outliers (India, since 15 Dec): no reel on the index entry. The nearest Anthropic-adjacent outlier is a Claude-for-trading tool reel (@yogify.ai, 195K at 206x).
+- trends.py 'Anthropic stock': RISING (news 61 today of 100 this week, 61% today; YouTube 13 videos, 102K views, best 360/hr).
+- trends.py 'DeClaude': RISING (news 43 of 43 this week, all today; YouTube 4 videos in 24h, 85.5K views, best 2,832/hr: 'Why is everyone cancelling Claude plans right now?').
+- vidIQ Instagram/TikTok outliers (since 17 Dec): DeClaude and the Claude Opus rule are covered by tech creators (below); no Indian reel on the share fall or the index funds.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@yahoofinance (TikTok, 884K)](https://www.tiktok.com/@yahoofinance/video/7720374095266778382) | 20 s news clip: Daniela Amodei becomes America's richest self-made woman; footage plus one line of text | 343K | 26x | 17 Dec |
-| [@yogify.ai (Instagram, 1.6K)](https://www.instagram.com/reel/Dg9gOg8Ox2y) | Adjacent: 'Claude ne ab traders ki bhi maar li', an AI trading-tool explainer; talking head with screen recordings | 195K | 206x | 15 Dec |
-| [@dishantchaudharycrypto (Instagram, 149K)](https://www.instagram.com/reel/DhGJFytvwD6) | Adjacent: '2008 crash vs 2026', AI risk in a split screen with 'BIGGEST CRASH LOADING' on top | 215K | 2.0x | 18 Dec |
+| [@darrenfrancisnews (TikTok, 108K)](https://www.tiktok.com/@darrenfrancisnews/video/7721318112808799518) | 'Anthropic facing mass cancellations amid #DeClaude': talking head, breaking-news caption | 320K | 5.7x | 20 Dec |
+| [@humaninloop.ai (Instagram, 3.5K)](https://www.instagram.com/reel/DhK8spBoSz9) | Hindi explainer of the new Claude Opus rule: Dario Amodei cutout on red, 'controversial rule' sticker, motion graphics | 70.3K | 12.6x | 21 Dec |
+| [@srijanbhardwaj (Instagram, 125K)](https://www.instagram.com/reel/DhMuFvOg81q) | 'Claude just got exposed': single-shot talking head on the controversy | 65K | 11.3x | 21 Dec |
+| [@fortune (TikTok, 440K)](https://www.tiktok.com/@fortune/video/7720743747071380766) | Daniela Amodei now the richest self-made woman in the US: footage plus text, 39 s | 54.8K | 6.3x | 19 Dec |
 
-_No Indian reel on the entry, the forced index buying, or the 'additions usually fall' record. The global reel that travelled was a famous face and one number in 20 seconds._
+_Tech creators own the DeClaude story; finance creators haven't touched the index-entry fall. Nobody has joined the two: the passive funds bought at the top on the same weekend the users started leaving._
 
 ### Facts and sources
-- Nasdaq-100 entry before the open Mon 21 Dec (Fast Entry, confirmed 3 Dec); 18 Dec close $155.07, +12.78%, record, sixth straight gain; volume 564.6M vs 135.7M; IPO $83, +86.8%; J.P. Morgan about $19B / about 153M shares, up from $12.7B on 1 Dec; weight 2.4%, about $240 per $10,000; 200+ products, $800B+; 12 of 35 additions since 2022 rose on day one, average -1% day one and -3% over five days; SpaceX -6.8% on 7 Jul; lock-ups 15 Dec, 5 Jan, 19 Jan, 2 Feb, about 1.3B shares. — [24/7 Wall St, 20 Dec 2026 (opened today)](https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/)
-- J.P. Morgan about $19B, about 153M shares; weight about 2.4%; funds over $800B; QQQ about $437B, QQQM about $104B; lock-up releases: 300M+ (15 Dec), 300M+ (5 Jan), 350M+ (19 Jan), 350M+ (2 Feb), about 1.3B in all, more through Nov 2027; holders don't have to sell; 12 of 35 additions rose on day one; SpaceX fell about 7% on 7 Jul; S&P 500 not before Nov 2027. — [Investopedia via Yahoo Finance, 18 Dec 2026 (opened today)](https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-key-dates-watch-100000518.html)
+- Intraday low $136.66 (-12%), steepest since 24 Nov; close -4.24% (-$6.57) to about $148.50; Friday record $155.07 after +33.5% in six sessions; volume 225.32M; ~79% above $83 IPO; Nasdaq 100 +0.26%; DeClaude: LeCun 'Time to declaude', Lambert, Chenyan Xiong; trigger: Friday restriction on Claude Opus for pretraining research; 'MIT + NO CLAUDE' licence ~18,900 GitHub stars. — [Investing.com, 21 Dec 2026, updated 5:14 pm (opened today)](https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606)
+- Shares fell 11.76% to $136.83 (intraday, at publication), 'wiping off around $240 billion in market value'; 65% above the $83 IPO price at that moment. — [Yahoo Finance, 21 Dec 2026, 1:26 pm CST (opened today)](https://finance.yahoo.com/markets/stocks/articles/anthropic-sheds-240-billion-nasdaq-192605307.html)
+- Context: J.P. Morgan about $19B of index buying (~153M shares); weight ~2.4%; 12 of 35 additions since 2022 rose on day one; lock-ups 5 Jan, 19 Jan, 2 Feb. — [24/7 Wall St, 20 Dec 2026 (opened yesterday)](https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/)
 
 ### Watch out
-- No price chart, price levels, targets or analyst ratings on screen (SEBI price-data rule). The 24/7 Wall St piece quotes an analyst target and 'levels to watch': leave both out.
-- The day-one record is a historical average, not a forecast: say 'in the past', never 'it will fall'.
-- Lock-up shares become sellable; holders don't have to sell (Investopedia). Don't say insiders will dump.
-- Don't say a named Indian fund has bought it; say funds tracking the index will hold it. No buy, hold or sell call.
-- Tonight's first-day move is unknown when the desk sends this (US open 8 pm IST). If the script mentions it, check it before posting.
+- Sources differ on the day's move: -11.76% (Yahoo, intraday) and 'about 7%' (afternoon) vs -4.24% at the close (Investing.com, newest). Use 'fell as much as 12%, closed down about 4%'. The $240 billion figure was at the intraday low only.
+- No price chart, price levels, targets or analyst ratings on screen (SEBI price-data rule). Investing.com mentions ~90% buy ratings: leave out.
+- DeClaude: quote what people posted; don't claim a number of cancellations (none is on a page). Real people's photos are fine; no invented lines in their mouths.
+- Don't say Indian funds 'bought the top'; say funds tracking the index had to buy at Friday's close. No buy, hold or sell call.
+- Disclosure: the desk runs on Claude. Not a script matter, but worth knowing.
 
-## 2. Hackers took Rs 92.5 crore out of Bank of Maharashtra accounts in four days, including BCCI's. BCCI got its money back; the Rs 88 crore of village-road money is the open question
+## 2. Bank of Maharashtra put back the full Rs 86.14 crore of road money and BCCI's Rs 3.92 crore. Police have frozen Rs 14-15 crore of the Rs 92.54 crore. The bank is carrying the gap
 
-Hot lane (new); police FIR Sat 19 Dec; 67% of the week's news landed today · HOT on trends.py (6 of 9 news stories today); YouTube Shorts at 20,000-28,000 views an hour; @cryptowalaindia 616K · **9/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `bank-of-maharashtra-cyber-heist`
+Hot lane (tracked since 21 Dec; HOT today, new turn: who paid) · trends.py HOT (10 of 20 news stories today); YouTube: Marathi report 1.06M views in 24h, best 44,023/hr · **9/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `bank-of-maharashtra-cyber-heist`
 
-Window: This week, while police name suspects or the bank says what it recovered. Pegs: an arrest, a recovery figure, an RBI action, or the bank's share price today (it is listed).
+Window: This week (to Mon 28 Dec). Pegs: arrests, a recovery figure, an RBI action, the bank's next disclosure.
 
 ### What's happening
-- Between 14 and 17 Dec, fraudsters moved Rs 92,54,71,502 (about Rs 92.5 crore) out of corporate customers' accounts at Bank of Maharashtra, a Pune-based public sector bank, in 1,113 transactions to beneficiary accounts across 57 banks. Police say they tampered with the 'maker-checker' approval roles and manipulated the OTP facility of the bank's online banking portal (Millennium Post/agencies, 20 Dec).
-- Accounts hit: about Rs 88 crore from an account of the Maharashtra government's Chief Minister Gram Sadak Yojana (village roads) and Rs 3.5 crore from a BCCI account, by Pune Police Commissioner Amitesh Kumar's figures (The Wire, Millennium Post). An FIR was registered on Saturday 19 Dec and multiple police teams formed.
-- BCCI said on 20 Dec that the bank 'has reversed the entire amount of Rs 3.92 crore debited from the BCCI's account', that its funds are 'fully secure' and that the attack was on the bank's systems, not a lapse in BCCI's controls (Business Today, 20 Dec). BCCI's figure (Rs 3.92 crore) differs from the police's (Rs 3.5 crore).
-- The bank said the incident 'is expected not to have a material impact on Bank's operation/ business continuity', with a detailed assessment and remedial measures under way (The Wire, Millennium Post). No page we opened says whether the Rs 88 crore government money has been reversed, frozen or recovered.
+- New since yesterday: the bank has credited the entire Rs 86.14 crore back to the Mukhyamantri Gram Sadak Yojana (village roads) account and reversed BCCI's Rs 3.92 crore (PTI via The Tribune, 21 Dec). Yesterday's open question, whether the road money came back, is answered: yes, from the bank.
+- Recovered so far: police say Rs 14-15 crore of the Rs 92.54 crore has been frozen in the banking system (The Tribune, 21 Dec).
+- Six people detained in Pune who received more than Rs 10 crore in their accounts (Commissioner Amitesh Kumar). The money went to about 1,100 first-layer accounts and on to more than 10,000 further accounts; 1,113 transactions to 57 banks, 14-17 Dec (The Tribune).
+- One outlet (Daily Jagran) headlined that the full Rs 92 crore was 'recovered'; PTI's figures show the customers were made whole by the bank, not that the stolen money was recovered.
 
 ### The curiosity gap
-- BCCI's Rs 3.92 crore came back within days. The Rs 88 crore meant for village roads: has anyone said it has?
-- 1,113 transfers to 57 banks over four days, through the OTP and approval system meant to stop exactly that. Who was checking the checker?
-- If the bank's own approvals can be rewritten, what does 'OTP-protected' mean for an ordinary account? (The bank says ordinary customers were not hit; Saam TV, not verified on a page.)
+- Everyone whose money was taken got it back within a week. The thieves still have most of it. So who actually lost Rs 75-plus crore?
+- The money hopped from 1,100 accounts to more than 10,000. What does a 'mule account' chain look like, and whose savings accounts are being rented for it?
+- A Rs 92 crore loss at a listed public-sector bank: is that a rounding error or a real hit? (The bank says no material impact.)
 
 ### How hot it is
-- trends.py 'Bank of Maharashtra fraud': HOT (news 6 today / 9 this week, 67% today; YouTube best 8,943/hr, Saam TV's Marathi report 214,641 views in 24h).
-- vidIQ YouTube (India, since 18 Dec, by views): CryptoWala 535K (28,164/hr), Sagar Walke (Marathi) 416K at 19.8x, ABP Majha 350K, Saam TV's 'BCCI gets Rs 3.92 crore back' 298K (27,050/hr), Prabhjot Speaks 71K.
-- vidIQ Instagram outliers (India, since 17 Dec): five reels between 1.1x and 7.2x, from 76K to 616K.
+- Tracker today: HOT, new (news 10 today of 20, 50%; YouTube 12 videos, 2.76M views, best 44,023/hr).
+- Top YouTube this week: a Marathi 'OTP system hack, 1,100 accounts' report, 1,056,551 views in 24h.
+- vidIQ Instagram outliers (20 Dec, yesterday's desk): five reels 76K-616K at 1.1x-7.2x; none on who carries the loss.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@cryptowalaindia (Instagram, 807K)](https://www.instagram.com/reel/DhKRVoWFtVa) | 'Rs 92 crore stolen from a bank in just 4 days': split screen, the rupee figure written out in full on top, creator below | 616K | 1.8x | 20 Dec |
-| [@aajtak (Instagram, 18.1M)](https://www.instagram.com/reel/DhK0oWkpzDt) | Fast news reel on BCCI's relief: bank building with a red graph, captions synced to a Hindi voiceover | 516K | 1.1x | 20 Dec |
-| [@anmol_kaundilya (Instagram, 9K)](https://www.instagram.com/reel/DhJLW5oSv-o) | 'AI cyber attack on Bank of Maharashtra': talking head over the headline, 'story still unfolding' | 491K | 6.7x | 19 Dec |
-| [@officialcryptoindia (Instagram, 73.5K)](https://www.instagram.com/reel/DhJwyeEJXbU) | 'Rs 92 crore gone, and the bank didn't notice for days': split screen explainer of how the fraud worked | 124K | 2.5x | 20 Dec |
-| [Prabhjot Speaks (YouTube, 2.0M)](https://www.youtube.com/watch?v=RTNVeGP9R8w) | 'How hackers stole Rs 92 crore from BCCI's bank in 4 days': the one video that says the biggest loss was the village-road money | 71K | - | 20 Dec |
+| [@cryptowalaindia (Instagram, 807K)](https://www.instagram.com/reel/DhKRVoWFtVa) | 'Rs 92 crore stolen from a bank in just 4 days': split screen, the rupee figure in full on top | 616K | 1.8x | 20 Dec |
+| [@aajtak (Instagram, 18.1M)](https://www.instagram.com/reel/DhK0oWkpzDt) | Fast news reel on BCCI's relief, Hindi voiceover | 516K | 1.1x | 20 Dec |
+| [@anmol_kaundilya (Instagram, 9K)](https://www.instagram.com/reel/DhJLW5oSv-o) | 'AI cyber attack on Bank of Maharashtra': talking head over the headline | 491K | 6.7x | 19 Dec |
+| [@officialcryptoindia (Instagram, 73.5K)](https://www.instagram.com/reel/DhJwyeEJXbU) | Split-screen explainer of how the fraud worked | 124K | 2.5x | 20 Dec |
 
-_The heist and BCCI's relief are covered everywhere, and two crypto channels use it to sell Bitcoin. Nobody has put BCCI's quick refund next to the silence on the Rs 88 crore of public road money. That is the open angle; the rest is crowded._
+_The heist is everywhere (Marathi news past a million). The 'who pays' turn is a day old and nobody has made it: customers whole, thieves mostly not caught, the bank holding the difference._
 
 ### Facts and sources
-- Rs 92,54,71,502 (Rs 92.5 crore); 14-17 Dec; maker-checker roles tampered and OTP facility manipulated; 1,113 transactions to 57 banks; BCCI Rs 3.5 crore; CM Gram Sadak Yojana Rs 88 crore; FIR Saturday; bank: no material impact expected. — [Millennium Post (agencies), 20 Dec 2026 (opened today)](https://www.millenniumpost.in/big-stories/cyber-attack-on-bank-of-maharashtra-rs-925-crores-siphoned-off-otp-system-hacked-687634)
-- Rs 92 crore, 14-17 Dec; BCCI Rs 3.5 crore and CM Gram Sadak Yojana Rs 88 crore (Pune Police Commissioner Amitesh Kumar to PTI); bank's statement on no material impact. — [The Wire, 20 Dec 2026 (opened today)](https://m.thewire.in/article/banking/rs-92-crore-siphoned-off-from-bank-of-maharashtra-accounts-of-bcci-cms-welfare-scheme-in-cyber-attack)
-- Bank reversed the entire Rs 3.92 crore debited from BCCI's account (Devajit Saikia, BCCI secretary); 'fully secure', 'no financial loss'; Rs 92.54 crore total; Rs 88 crore from the road-scheme account; 1,113 transactions, 57 banks; no word on the Rs 88 crore. — [Business Today, 20 Dec 2026 (opened today)](https://www.businesstoday.in/india/story/boards-funds-are-fully-secure-bcci-says-no-financial-loss-after-bank-of-maharashtra-cyberattack-574571-2026-12-20)
+- Six detained (received > Rs 10 crore); Rs 14-15 crore frozen; Rs 92.54 crore siphoned; 1,113 transactions to 57 banks; ~1,100 first-layer accounts, > 10,000 subsequent layers; bank credited entire Rs 86.14 crore to Mukhyamantri Gram Sadak Yojana account; reversed entire Rs 3.92 crore from BCCI's account. — [The Tribune (PTI), 21 Dec 2026 (opened today)](https://www.tribuneindia.com/news/india/rs-92-crore-bom-fraud-six-detained-rs-14-15-crore-frozen-multi-agency-probe-on)
+- Rs 92,54,71,502; 14-17 Dec; maker-checker roles tampered, OTP facility manipulated; bank: no material impact expected. — [Millennium Post (agencies), 20 Dec 2026 (opened yesterday)](https://www.millenniumpost.in/big-stories/cyber-attack-on-bank-of-maharashtra-rs-925-crores-siphoned-off-otp-system-hacked-687634)
 
 ### Watch out
-- BCCI's amount differs: Rs 3.5 crore (police) vs Rs 3.92 crore (BCCI). Say 'about Rs 4 crore' or name who says which.
-- Don't say the Rs 88 crore is lost: say no one has said it has been returned. Check for a recovery or freeze figure on the day.
-- The CM Gram Sadak Yojana is a state scheme: no chief minister or minister on screen (no politicians rule). BCCI's logo is fine only if the reel is about BCCI; the bank's logo is fine (it is about the bank).
-- Several reports and reels say 'AI attack' or 'the bank didn't notice for days': neither is on a page we opened.
-- Bank of Maharashtra is listed: report any share move as news only, no call on the stock.
+- 'Fully recovered' (Daily Jagran) conflicts with PTI's Rs 14-15 crore frozen. Use PTI: customers repaid by the bank; Rs 14-15 crore frozen so far.
+- The 'bank carries the gap' is our arithmetic (92.54 restored vs 14-15 frozen), not a statement from the bank; say it as such, and that more may be frozen.
+- No chief minister or minister on screen (the scheme is a state scheme). Bank's logo fine.
+- 'Detained', not 'arrested'. Bank of Maharashtra is listed: any share move as news only.
 
-## 3. A little-known US firm called Cow Group wants to rescue grounded SpiceJet with about Rs 30,000 crore; its founder's last Indian airline deal ended in a missed first payment
+## 3. Zoho's Sridhar Vembu loses his appeal: a California court upholds a $1.7 billion (about Rs 15,702 crore) bond in his divorce, though he says he owns 5% of Zoho
 
-Deep lane (tracked since 20 Dec; The Ken, 19 Dec, and Business Today's 17 Dec look at the bidder); FLAT on the tracker · Unchanged since Saturday's email: no new turn found in 48 hours; nobody on Indian Instagram has asked who Cow Group is · **8/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `spicejet-cow-group`
+Deep lane (Moneylife lead, 21 Dec; Bar & Bench, Business Today); court ruling 18 Dec · trends.py RISING (24 of 36 news stories today); YouTube: almost nothing (135 views this week); no reel found on the ruling · **8/10** (momentum 2/3, stake 0/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `vembu-divorce-bond`
 
-Window: To 31 Dec, when the flight suspension is due to end. Pegs: Cow Group's Rs 540 crore 'by 11 Jan', and any reply from SpiceJet's board or the government.
+Window: About two weeks: the 45-day bond deadline runs to early February; next pegs are a Supreme Court of California petition, the bond being posted or not, or the trial.
 
 ### What's happening
-- SpiceJet has flown no scheduled flights since 5 Dec; the halt runs at least to 31 Dec. Five operational aircraft against a paper fleet of nearly 50; domestic market share 3.9% in Jan 2026 and 1% in Oct (Business Today, 19 Dec).
-- Staff told to look for jobs outside SpiceJet, even outside aviation ('do not stay behind'); six months of unpaid salaries acknowledged (The Week, 19 Dec). BSE trading suspended from 10 Dec over unfiled results; SpiceJet flagged the impact on its 4.43 lakh shareholders (Business Today).
-- Cow Group Inc. of Redwood City, California, founded by Laxmi Prasad Palaypu, submitted an acquisition offer on 17 Dec: a 'Vision 180' plan valued at about 3 billion euros (Business Today: Rs 30,143 crore), preliminary, funding unconfirmed, not accepted by SpiceJet's board (National Herald, Business Today). It says it is ready to put in Rs 540 crore as immediate risk capital (The Week).
-- Palaypu's record (Business Today, 17 Dec): an Air India expression of interest through Interups in 2020, withdrawn; a 49% Truejet stake announced in 2021, the initial payment missed, Truejet shut in 2022.
+- On 18 Dec the California Court of Appeal upheld a trial-court order that Vembu post a $1.7 billion bond within 45 days in his divorce from Pramila Srinivasan, and upheld a receiver over his assets and two companies, Zoho Technologies Corporation and T&V Holdings (Business Today, 21 Dec; Bar & Bench).
+- The bond is security, not a payment to her; the division of property is still to be decided at trial (Business Today).
+- Her claim is half the value of a 43% stake she says he originally held; she alleges he moved shares to his siblings in 2011 without her consent. That is her allegation, not a court finding. Recent Indian filings: Radha Vembu 47.8%, Sekar Vembu 35.2%, Tony Thomas 8%; Vembu 5% (Business Today).
+- His counsel calls the bond 'impossible': he holds 5% and lacks the liquidity. He denies hiding assets; the companies say a 2024 restructuring had commercial reasons (tax, data protection, closeness to US customers). Sanctions of $40,000 each on T&V Holdings and Zoho Technologies and $42,480 on law firm Fenwick & West were also upheld (Business Today).
 
 ### The curiosity gap
-- An airline with five planes and six months of unpaid salaries is being offered about Rs 30,000 crore by a company most Indians have never heard of, called Cow Group. Who are they?
-- The same founder once agreed to buy half of another Indian airline and missed the first payment. What is different this time?
+- A court wants Rs 15,702 crore of security from a man who says he owns 5% of his own company. How does a 5% owner end up facing a bill sized for 43%?
+- India's most famous bootstrapped founder, the one who preaches village life, versus a California family court that thinks the company acts at his direction.
+- Who actually owns Zoho? The filings say his sister and brother own 83%.
 
 ### How hot it is
-- Tracker today: FLAT, new (news 27 of 100 this week; YouTube 187,818 views, best 835/hr).
-- Saturday's vidIQ readings stand: six SpiceJet or airline reels between 2x and 11x since 6 Dec; nothing on Cow Group.
+- trends.py 'Sridhar Vembu': RISING (24 today of 36 this week, 67% today; YouTube 3 videos, 135 views).
+- vidIQ Instagram/TikTok outliers (India, since 10 Dec): no reel on the ruling. Nearest: celebrity-wealth explainers like 'Shah Rukh Khan's Rs 10,000 crore secret' (trusts), 186K on TikTok.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@madhavsinhaaa (Instagram, 457K)](https://www.instagram.com/reel/DgnR00vuQ0j) | 'This is why SpiceJet shut down': split screen opening on an abandoned Kingfisher plane | 641K | 2.4x | 6 Dec |
-| [@cashwetajoshi (Instagram, 10K)](https://www.instagram.com/reel/DguT-4yhi3R) | 'AUDITOR RESIGNS!': a CA explains SpiceJet's auditor walking out | 182K | 11x | 9 Dec |
-| [@tv9delhincr (Instagram, 653K)](https://www.instagram.com/reel/DhIAXmyvn1n) | 'Now time to quit jobs?': split screen, breaking-news banner over plane footage | 102K | 2.1x | 19 Dec |
+| [@bodybuilder6276 (TikTok, 7.1K)](https://www.tiktok.com/@bodybuilder6276/video/7718624176701066527) | Adjacent: 'Shah Rukh Khan's Rs 10,000 crore secret', how the rich hold assets through trusts; footage then talking head | 186K | 2.7x | 13 Dec |
+| [@moneymindnews_ (TikTok, 58.9K)](https://www.tiktok.com/@moneymindnews_/video/7719870696897203469) | Adjacent: a famous Indian's viral money story fact-checked; split screen, portrait on top | 1.1M | 24.7x | 16 Dec |
 
-_Reels have covered the shutdown, the auditor, the trading halt and the crew. Nobody has asked who Cow Group is or put the Truejet record next to the Rs 30,000 crore promise._
+_Open field: news sites have the ruling, creators don't. The famous-founder money story is the shape that gave us Salman Khan and Nana Patekar._
 
 ### Facts and sources
-- Five operational aircraft vs nearly 50 on paper; grounded since 5 Dec, to 31 Dec; share 3.9% (Jan) to 1% (Oct); BSE suspension from 10 Dec; 4.43 lakh shareholders. — [Business Today, 19 Dec 2026 (opened 20 Dec)](https://www.businesstoday.in/india/story/running-on-fumes-spicejet-advises-cabin-crew-to-take-other-jobs-as-airline-awaits-liftoff-power-574512-2026-12-19)
-- Palaypu: Air India EoI via Interups (2020), withdrawn; 49% Truejet stake (2021), initial payment missed, Truejet shut 2022; proposed funding Rs 30,143 crore; Redwood City HQ. — [Business Today, 17 Dec 2026 (opened 20 Dec)](https://www.businesstoday.in/latest/corporate/story/after-air-india-and-truejet-bids-can-cow-groups-palaypu-deliver-on-spicejet-574001-2026-12-17)
-- Offer submitted 17 Dec to MoCA and DGCA; 'Vision 180' about 3 billion euros; preliminary, funding unconfirmed, not accepted by SpiceJet's board. — [National Herald, 18 Dec 2026 (opened 20 Dec)](https://www.nationalheraldindia.com/business/spicejet-crisis-us-based-cow-group-submits-formal-acquisition-proposal-to-government)
-- 'Do not stay behind'; six months' unpaid salaries; Cow Group ready to put in Rs 540 crore as immediate risk capital. — [The Week, 19 Dec 2026 (opened 20 Dec)](https://www.theweek.in/news/biz-tech/2026/12/19/do-not-stay-behind-spicejet-crew-asked-to-look-for-jobs-beyond-aviation-as-airline-awaits-fresh-investment.html)
+- Ruling 18 Dec; $1.7 billion (~Rs 15,702 crore) bond within 45 days; receiver upheld; 43% stake claim (half its value); Vembu 5%; Radha 47.8%, Sekar 35.2%, Tony Thomas 8%; US subsidiary revenue over $400M a year (her records); sanctions $40,000 x2, $42,480; nearly three decades married; divorce from 2021. — [Business Today, 21 Dec 2026 (opened today)](https://www.businesstoday.in/india/story/us-court-rejects-sridhar-vembus-appeal-upholds-1-7-billion-bond-in-zoho-co-founders-divorce-case-574654-2026-12-21)
+- California Court of Appeal upholds $1.7 billion bond and receiver; relied on Tony Thomas's testimony. — [Bar & Bench, Dec 2026 (search result; page not opened)](https://www.barandbench.com/news/litigation/us-court-upholds-17-billion-bond-on-zohos-sridhar-vembu-in-divorce-case)
 
 ### Watch out
-- Plan size three ways (3 billion euros; Rs 30,143 crore; '$3 billion' in one headline): use '3 billion euros, about Rs 30,000 crore'.
-- Never call the bid fake or a fraud; say what happened to earlier bids and that funding is unconfirmed.
-- The Ken's piece is paywalled: headline and public facts only; credit 'via The Ken' if its angle is used.
-- No minister on screen. No call on SpiceJet shares.
+- A private divorce: stick to the court record. The share transfer is her allegation; he denies hiding assets. No words in either person's mouth.
+- Sources differ on the original order's date (January vs April 2025); don't date it.
+- Rupee figure is Business Today's conversion (~Rs 15,702 crore). Zoho is unlisted: no investor call to make.
+- No investor stake (scored 0); it travels on the name and the number.
 
 ## Stories we're tracking
 
@@ -147,25 +141,25 @@ Full board: research/desk/TRACKER.md
 
 | Story | Now | Direction | Day | Status |
 |---|---|---|---|---|
-| Groww's F&O share of revenue falls to 45%; turns to IPOs and wealth (via The Arc) (`groww-derivatives-arc`) | COLD | fading | 65 | active |
-| Five US states ask to delay Anthropic's index entry (`anthropic-index-delay`) | HOT | rising | 13 | active |
-| PhonePe's first profit ahead of its Rs 12,000 crore IPO (`phonepe-first-profit`) | COLD | rising | 9 | active |
-| EU-India trade deal signed: 'half-price BMW' vs a capped, phased 10% car duty (`india-eu-fta-signed`) | HOT | steady | 5 | active |
-| Carlsberg India IPO: Rs 3,673 cr, all OFS to the Danish parent (`carlsberg-india-ipo`) | HOT | steady | 5 | active |
-| Adani in talks with IndiGo co-founder Gangwal on a new airline (`adani-gangwal-airline`) | HOT | rising | 4 | active |
-| Sahara refunds: SC releases another Rs 5,000 cr; claims Rs 1.02 lakh cr vs Rs 9,718 cr paid (`sahara-refund-5000cr`) | COLD | new | 2 | active |
-| Cow Group's SpiceJet bid (Rs 540 cr now, ~Rs 30,000 cr later); crew told to look elsewhere (`spicejet-cow-group`) | FLAT | new | 2 | active |
-| Bank of Maharashtra Rs 92.5 crore cyber heist (`bank-of-maharashtra-cyber-heist`) | - | new | 1 | active |
+| PhonePe's first profit ahead of its Rs 12,000 crore IPO (`phonepe-first-profit`) | COLD | steady | 10 | active |
+| EU-India trade deal signed: 'half-price BMW' vs a capped, phased 10% car duty (`india-eu-fta-signed`) | HOT | steady | 6 | active |
+| Carlsberg India IPO: Rs 3,673 cr, all OFS to the Danish parent (`carlsberg-india-ipo`) | RISING | fading | 6 | active |
+| Adani in talks with IndiGo co-founder Gangwal on a new airline (`adani-gangwal-airline`) | HOT | rising | 5 | active |
+| Cow Group's SpiceJet bid (Rs 540 cr now, ~Rs 30,000 cr later); crew told to look elsewhere (`spicejet-cow-group`) | RISING | rising | 3 | active |
+| Bank of Maharashtra Rs 92.5 crore cyber heist (`bank-of-maharashtra-cyber-heist`) | HOT | new | 2 | active |
+| Anthropic falls on Nasdaq-100 debut (as much as -12%, closed -4.2%) as #DeClaude spreads (`anthropic-index-debut-fall`) | - | new | 1 | active |
+| Sridhar Vembu loses appeal: $1.7 bn (~Rs 15,702 cr) divorce bond upheld (`vembu-divorce-bond`) | - | new | 1 | active |
 
 ## Also on the wire
-- Carlsberg India's IPO (tracked, HOT on trends.py: 9 of 51 news stories today) closes today, Mon 21 Dec; Rs 404-425 band, Rs 3,672.8 crore, all offer for sale; listing about 24 Dec (Kotak Neo, Business Today headlines; subscription not found on a page). Creators are all over it: @anilsinghvimedia 567K at 3.5x, @doctor.portfolio 447K at 20x, @portfolio_paper 162K at 35x on 'Rs 6 of a Rs 100 beer goes to the company'. A listing-day reel on 24 Dec is possible; no GMP as a forecast.
-- SEBI's GMP clampdown: after its 23 Nov press release, a December advisory tells SEBI-registered intermediaries, and their employees and agents, not to publish IPO grey market premiums (Moneylife, 20 Dec, headline; page refused us). trends.py HOT on 'SEBI GMP' (YouTube best 7,109/hr). Pairs with any Carlsberg listing reel.
-- Also seen, not graded: Sahara refunds (tracked) went COLD on its first check (news 2 of 9); the Adani-Gangwal airline talks (tracked) stay HOT on YouTube (Palki Sharma 1.04M in 48h) with no new turn since 17 Dec; Rocket, the Accel- and Salesforce Ventures-backed vibe-coding startup, shuts on 31 Dec after a funding round collapsed (The Ken, Inc42 headlines); Google India is searching gold in Kannada (ಚಿನ್ನ, 2,000+) and 'tata sons' (200+) this morning, with no new story found behind either.
-- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits this morning: 20 (three outlier searches, one YouTube search). Moneylife refused our page reader; figures come only from pages that opened.
+- Carlsberg India (tracked): bids closed Mon 21 Dec at 64.75x overall, QIBs 178x, retail 7.83x (HDFC Sky, 5:04 pm); Rs 3,672.8 crore, all offer for sale; lists Thu 24 Dec. Pre-IPO 'apply or avoid' reels are saturated (@charul.trades 1.6M at 347x; Mrunal Patel 553K). A listing-day reel on Thursday is possible: the big-money vs retail gap (178x vs 7.8x) is the angle nobody has made. No GMP as a forecast. Scored 6 today (gap 0).
+- Adani Enterprises -5% on Monday (close Rs 2,265.80; low Rs 2,170, an eight-month low) after about 4.94 crore shares, ~3.5% of equity, changed hands in block deals at ~Rs 2,250, a ~5.7% discount, worth Rs 10,682 crore (Business Upturn, 21 Dec). The seller isn't named; GQG is speculation only. trends.py COLD (5 stories, no YouTube). Same day, Adani told the exchanges it isn't envisaging a material engagement with Rakesh Gangwal on an airline (tracked story fading).
+- 'Rules from 1 January' lists are breaking out again: @equitydecodedd '5 banking changes from 1 Jan 2027' 1.6M at 1,007x from 7.2K followers; @news1indiadigital '6 financial changes' 1.9M at 66x. Fits the plan's 31 Dec '2027' peg and the saved-list idea; facts only.
+- Also seen, not graded: SEBI cautionary notice on unregulated fractional real-estate platforms (21 Dec; body not readable on the page); Moneylife: gold-loan margin calls 53,406 in six months, PSBs 12,111 auction notices (headline only; loans are rested); Sensex and Nifty at one-month closing lows on PSU banks (Nifty 25,562.55, -0.65%).
+- Board housekeeping: Groww derivatives (The Arc, first sent 18 Oct) retired, window long past. Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits used: 15 (two outlier searches, one YouTube search) plus one Vembu outlier search (5).
 
 ## Where we stand
 
-789 followers (-2 this week)  
+785 followers (-6 this week)  
 Last reel (Space and semiconductor sectors for long-term investors: Centum, MTAR (space); CG Power, Kaynes (semis); read the chart setup before entry): 395 plays so far, 64% swiped away in the first 3 s  
 What every reel is testing:  
 - A line worth sending: shares per 1,000 plays 4.6 now, target 8 (4 of 4 reels in)

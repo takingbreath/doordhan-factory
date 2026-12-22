@@ -3768,7 +3768,7 @@
    "first_seen": "2026-10-18",
    "lane": "deep",
    "window_until": "to about Fri 23 Oct",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "2026-10-22: 22 Oct: The Ken 'hostage to options'; Groww PAT ₹725 cr, F&O 44.8% of revenue; SEBI FY26 87.7% lose"
    ],
@@ -4537,8 +4537,26 @@
      "yt_best_vph": 1370,
      "yt_top": "64% వరకు పడ్డ 5 Famous Stocks | 5 Famous Stocks Down upto 64% (131,523 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-22",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 13,
+     "yt_week_views": 186756,
+     "yt_best_vph": 1190,
+     "yt_top": "64% వరకు పడ్డ 5 Famous Stocks | 5 Famous Stocks Down upto 64% (142,829 views in 120h)",
+     "google_trending": [
+      "hdfc bank q3 financial results 100+"
+     ]
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-22",
+    "reason": "window long past (Oct); no new turn"
+   }
   },
   {
    "id": "axis-bank-q2-fall",
@@ -15433,7 +15451,7 @@
    "first_seen": "2026-12-09",
    "lane": "hot",
    "window_until": "2026-12-21",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "Reuters exclusive 8 Dec; Russell 11 Dec, unlock 15 Dec, Nasdaq-100 21 Dec",
     "2026-12-10: Russell 1000 entry after close Fri 11 Dec; no reply to letters",
@@ -15607,8 +15625,24 @@
      "yt_top": "\"Unmanageable\": What is currently happening at the Anthropic biology t (485,906 views in 48h)",
      "google_trending": [],
      "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-22",
+     "label": "RISING",
+     "news_1d": 35,
+     "news_7d": 60,
+     "momentum_pct": 58,
+     "yt_week_videos": 8,
+     "yt_week_views": 11199,
+     "yt_best_vph": 185,
+     "yt_top": "Anthropic Tops $2T. Dario Amodei Sold at $83 (8,863 views in 48h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-22",
+    "reason": "past its window"
+   }
   },
   {
    "id": "spicejet-sebi-probe",
@@ -15824,6 +15858,18 @@
      "yt_week_views": 59711,
      "yt_best_vph": 594,
      "yt_top": "The Great Mutual Fund Debate 2027 | Gajendra Kothari vs Kirtan Shah (57,020 views in 96h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-22",
+     "label": "COLD",
+     "news_1d": 2,
+     "news_7d": 8,
+     "momentum_pct": 25,
+     "yt_week_videos": 8,
+     "yt_week_views": 703,
+     "yt_best_vph": 4,
+     "yt_top": "3 Recent 2026 IPOs That Doubled Investor Money (203 views in 48h)",
      "google_trending": []
     }
    ]
@@ -16069,6 +16115,18 @@
      "yt_best_vph": 24914,
      "yt_top": "Modi’s Historic Gamble | Why the EU Trade Deal Could Be India's Bigges (1,195,883 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-22",
+     "label": "HOT",
+     "news_1d": 11,
+     "news_7d": 100,
+     "momentum_pct": 11,
+     "yt_week_videos": 19,
+     "yt_week_views": 3562560,
+     "yt_best_vph": 19002,
+     "yt_top": "Modi’s Historic Gamble | Why the EU Trade Deal Could Be India's Bigges (1,368,163 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -16082,7 +16140,8 @@
    "status": "active",
    "notes": [
     "bids 17-21 Dec; lists 24 Dec",
-    "2026-12-19: 2026-12-19: day 2 2.32x; closes Mon 21 Dec; all OFS"
+    "2026-12-19: 2026-12-19: day 2 2.32x; closes Mon 21 Dec; all OFS",
+    "2026-12-22: closed 64.75x (QIB 178x, retail 7.83x); lists Thu 24 Dec"
    ],
    "readings": [
     {
@@ -16137,6 +16196,19 @@
      "yt_best_vph": 3572,
      "yt_top": "Carlsberg India Ltd. IPO | Key Things You Need to Know | CA Rachana Ra (85,728 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-22",
+     "label": "RISING",
+     "news_1d": 10,
+     "news_7d": 21,
+     "momentum_pct": 48,
+     "yt_week_videos": 9,
+     "yt_week_views": 690229,
+     "yt_best_vph": 2775,
+     "yt_top": "Carlsberg India Ltd. IPO | Key Things You Need to Know | CA Rachana Ra (133,220 views in 48h)",
+     "google_trending": [],
+     "desk_score": 6.0
     }
    ]
   },
@@ -16150,7 +16222,8 @@
    "status": "active",
    "notes": [
     "Reuters exclusive 17 Dec",
-    "2026-12-18: desk 18 Dec"
+    "2026-12-18: desk 18 Dec",
+    "2026-12-22: Adani filing 21 Dec: no material engagement envisaged"
    ],
    "readings": [
     {
@@ -16192,6 +16265,19 @@
      "yt_best_vph": 21701,
      "yt_top": "Adani to Launch Airline with IndiGo Co-Founder? | The Palki Sharma Sho (1,041,639 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-22",
+     "label": "HOT",
+     "news_1d": 10,
+     "news_7d": 30,
+     "momentum_pct": 33,
+     "yt_week_videos": 15,
+     "yt_week_views": 2064620,
+     "yt_best_vph": 17108,
+     "yt_top": "Adani to Launch Airline with IndiGo Co-Founder? | The Palki Sharma Sho (1,231,754 views in 72h)",
+     "google_trending": [],
+     "desk_score": 5.0
     }
    ]
   },
@@ -16202,7 +16288,7 @@
    "first_seen": "2026-12-20",
    "lane": "hot",
    "window_until": "2026-12-27",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "SC order 17 Dec; deadline 31 Dec 2027; 483x outlier"
    ],
@@ -16222,8 +16308,24 @@
      "yt_best_vph": 2376,
      "yt_top": "Sahara Refund Update: Do This Within a Year If You Want Your Stuck Mon (171,061 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-22",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 6,
+     "momentum_pct": 0,
+     "yt_week_videos": 13,
+     "yt_week_views": 373148,
+     "yt_best_vph": 1848,
+     "yt_top": "Sahara Refund Update: Do This Within a Year If You Want Your Stuck Mon (177,434 views in 96h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-22",
+    "reason": "COLD on 2 checks running"
+   }
   },
   {
    "id": "spicejet-cow-group",
@@ -16253,6 +16355,18 @@
      "yt_top": "Spicejet Crisis | CASK vs RASK | Ajay Singh Kalanidhi Maran | Boeing 7 (100,252 views in 120h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-22",
+     "label": "RISING (saturated: everyone has it; needs a sharper angle)",
+     "news_1d": 100,
+     "news_7d": 100,
+     "momentum_pct": 100,
+     "yt_week_videos": 10,
+     "yt_week_views": 72607,
+     "yt_best_vph": 460,
+     "yt_top": "The Rise, Fall & Possible Revival Of SpiceJet: Can A US Investor Save  (22,069 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -16264,11 +16378,64 @@
    "lane": "hot",
    "window_until": "2026-12-28",
    "status": "active",
-   "notes": [],
+   "notes": [
+    "2026-12-22: bank restored Rs 86.14 cr + Rs 3.92 cr; Rs 14-15 cr frozen; 6 detained"
+   ],
    "readings": [
     {
      "date": "2026-12-21",
      "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-22",
+     "label": "HOT",
+     "news_1d": 10,
+     "news_7d": 20,
+     "momentum_pct": 50,
+     "yt_week_videos": 12,
+     "yt_week_views": 2763599,
+     "yt_best_vph": 44023,
+     "yt_top": "Bank Of Maharashtra Cyber Attack: OTP System Hack, 1100 अकाऊंट्सवर 92  (1,056,551 views in 24h)",
+     "google_trending": [
+      "hdfc bank q3 financial results 100+"
+     ],
+     "desk_score": 9.0
+    }
+   ]
+  },
+  {
+   "id": "anthropic-index-debut-fall",
+   "title": "Anthropic falls on Nasdaq-100 debut (as much as -12%, closed -4.2%) as #DeClaude spreads",
+   "query": "Anthropic stock|एंथ्रोपिक शेयर",
+   "first_seen": "2026-12-22",
+   "lane": "hot",
+   "window_until": "2026-12-24",
+   "status": "active",
+   "notes": [
+    "index funds bought at Fri record $155.07; low $136.66; close ~$148.50"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-22",
+     "desk_score": 9.0
+    }
+   ]
+  },
+  {
+   "id": "vembu-divorce-bond",
+   "title": "Sridhar Vembu loses appeal: $1.7 bn (~Rs 15,702 cr) divorce bond upheld",
+   "query": "Sridhar Vembu|श्रीधर वेम्बू",
+   "first_seen": "2026-12-22",
+   "lane": "deep",
+   "window_until": "2027-01-05",
+   "status": "active",
+   "notes": [
+    "CA Court of Appeal 18 Dec; 45 days; Vembu says 5%"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-22",
+     "desk_score": 8.0
     }
    ]
   }
