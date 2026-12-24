@@ -1,141 +1,136 @@
-# Doordhan desk research — Wed 23 Dec 2026
+# Doordhan desk research — Thu 24 Dec 2026
 
-Session: https://claude.ai/code/session_01PasrArAbbDUozv3QgnxUod
+Session: https://claude.ai/code/session_01PasrArC3A94PPo8suoVHUG
 
-**Pick: story 1.** The fall got deeper. Anthropic closed Tuesday at $137.85, down 7.17% on the day and 11.1% in two sessions from the $155.07 record close that Nasdaq-100 index funds had to buy at (Motley Fool closing data). It is the plan's ride #1, the follow-up promised to E15's 12,700 viewers, and it now has a clean two-day number. Tech creators own #DeClaude (@srijanbhardwaj 895K at 156x). Still nobody in Indian finance has told Nasdaq 100 fund holders what happened to the stock they were made to buy.
+**Pick: story 1.** The round trip closed. Index funds had to buy Anthropic at Friday's record $155.07; it fell 11% in two sessions to $137.85, then jumped 11% on Wednesday to $152.89 after Jefferies named it a top pick on the Claude Opus 5.6 launch (GuruFocus close). Net, the funds are down about 1.4% on a week that swung 11% each way. It is the plan's ride #1 and the follow-up promised to E15's 12,700 viewers, and Michael Burry says a short 'is getting close'. Still no Indian finance reel on the stock itself.
 
-Runner-up: 2: SpiceJet (9/10, news 98% today): about 100 staff protested at the Gurugram head office over six months of unpaid salaries and provident fund; pilots put staff dues at about Rs 450 crore; the chairman promises a January restart with three unnamed investors, alongside Cow Group's bid. 3: Vembu (9/10, deep lane, now HOT): a Tamil TV report on the $1.7 billion bond ruling has 425K YouTube views in 24 hours, and there's still no Instagram reel on it. Carlsberg lists tomorrow, Thu 24 Dec (on the board).
+Runner-up: 2: Carlsberg India lists today, Thu 24 Dec (8/10): QIBs bid 178x, retail 7.84x; the whole Rs 3,673 crore goes to the Singapore parent (offer for sale only). The IPO reels broke out (@anilsinghvimedia 632K, @doctor.portfolio 507K at 21x), so the listing-day number is the follow-up their viewers will look for; it only works today or tomorrow. 3: Franklin Templeton (8/10, deep lane): the appeals tribunal set aside SEBI's Rs 512.5 crore fee-refund order from the 2020 shutdown of six debt funds and cut the fund house's penalty from Rs 5 crore to Rs 50 lakh, 2:1.
 
-## 1. Index funds had to buy Anthropic at Friday's record $155.07. Two sessions in the Nasdaq-100 later it closed at $137.85: down 11%
+## 1. Anthropic fell 11% in its first two Nasdaq-100 sessions, then jumped 11% in one day to $152.89, almost back where index funds had to buy it
 
-Hot lane (tracked since 22 Dec; new turn: day two). Plan ride #1 · trends.py RISING ('Anthropic stock' 40 of 100 news stories today; YouTube 16 videos this week, top 16.7K in 24h); no Indian finance reel on the fall · **9/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `anthropic-index-debut-fall`
+Hot lane (tracked since 22 Dec; new turn: +11% rebound on day three). Plan ride #1 · trends.py RISING ('Anthropic shares' 38 of 100 news stories today; YouTube 11 videos this week); Burry's short talk on 21 Dec; no Indian finance reel on the share swing · **9/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `anthropic-index-debut-fall`
 
-Window: Today and tomorrow (Wed-Thu 23-24 Dec), while the first week in the index is the news. Next peg: Mon 5 Jan, the first lock-up expiry.
+Window: Today and tomorrow (Thu-Fri 24-25 Dec; US markets shut on 25 Dec). Next peg: Mon 5 Jan, the first lock-up expiry.
 
 ### What's happening
-- New since yesterday: on Tuesday 22 Dec Anthropic closed at $137.85, down $10.65 (-7.17%), after trading between $135.12 and $146.50. Market value about $1.98 trillion (Motley Fool, closing data).
-- Two-day move: Monday close $148.50 (-4.24%) from Friday's record $155.07 (Investing.com), then Tuesday's -7.17%. From $155.07 to $137.85 is -11.1% (our arithmetic).
-- Why, per the coverage: Congress passed new limits on AI chip exports to China, and AI and chip shares sold off (Nasdaq Composite -1.08%, S&P 500 -0.42%); profit-taking after the index debut; and two lock-up expiries in January, the first on 5 Jan (Motley Fool). The index-fund buying ended when it joined: funds had to own it by Friday's close.
-- The same day, Anthropic launched Claude Opus 5.6 and Sonnet 5.6 (Motley Fool: the launch 'didn't help the stock'). The #DeClaude backlash from the weekend still runs: on Instagram, @srijanbhardwaj's 'Claude just got exposed' reached 895K (156x his usual).
-- India angle (context, earlier desks): Indian Nasdaq 100 fund-of-funds hold the index through US ETFs, so their holders have owned a slice since Monday; expected weight about 2.4% (24/7 Wall St, 20 Dec). Still well above the $83 IPO price.
+- New since yesterday: on Wednesday 23 Dec Anthropic closed at $152.89, up $15.04 (+11%), its first gain since joining the Nasdaq-100 (GuruFocus). StockAnalysis had it +10.1% at $151.75 in the afternoon, back above a $2 trillion market value.
+- Why, per the coverage: Jefferies analyst Brent Thill kept Anthropic as his top pick, with a buy rating, after the Claude Opus 5.6 and Sonnet 5.6 launch; Anthropic says Opus 5.6 beats Opus 5.5 at a similar or lower cost per task (StockAnalysis).
+- The week so far: Friday's record close $155.07, the price index funds had to own it at; Monday $148.50 (-4.24%); Tuesday $137.85 (-7.17%); Wednesday $152.89 (+11%). From $155.07 to $152.89 is -1.4% (our arithmetic).
+- The bear: Michael Burry told subscribers of his Substack that a short on Anthropic 'is getting close' and that 'the AI bubble has popped, and this will become apparent in 2027' (24/7 Wall St, 21 Dec).
+- India angle (context, earlier desks): Indian Nasdaq 100 fund-of-funds hold the index through US ETFs, so their holders have owned a slice (about 2.4% expected weight) since Monday. Still well above the $83 IPO price.
 
 ### The curiosity gap
-- Index funds were made to buy at the record close on Friday. Two trading days later the same share was 11% cheaper. So who sold to them at the top?
-- The company launched two new models on the day its stock fell 7%. Why didn't the product news matter?
-- Indian investors in Nasdaq 100 funds became Anthropic shareholders on Monday without choosing to. What did their first two days cost?
+- A stock lost 11% in two days and won it all back in one. What changed on Wednesday? A broker's note and a new model, nothing in the business.
+- The 'Big Short' investor says he is close to betting against it. Indian Nasdaq 100 fund holders already own it without choosing to.
+- Index funds bought at the top and are down only 1.4% a week later, after a ride of 11% each way.
 
 ### How hot it is
-- trends.py 'Anthropic stock': RISING (news 40 today of 100 this week; YouTube 16 videos, 5 in the last 24h, 87.7K views, best 694/hr: 'Anthropic Shares Fall Sharply After Nasdaq 100 Debut', 16.7K in 24h).
-- vidIQ Instagram/TikTok outliers (since 19 Dec): the Claude controversy is breaking out among tech creators in Hindi and English; no Indian finance reel on the share fall or on index funds buying at the top.
+- trends.py 'Anthropic shares': RISING (news 38 today of 100 this week; YouTube 11 videos this week, 91K views, best 379/hr: 'Anthropic Shares Fall Sharply After Nasdaq 100 Debut').
+- vidIQ Instagram/TikTok outliers (since 19 Dec): US creators frame it as retirement funds being used as 'exit liquidity'; Indian finance reels on Anthropic are about using Claude, not the stock.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@srijanbhardwaj (Instagram, 126K)](https://www.instagram.com/reel/DhMuHGIApiU) | 'Claude just got exposed': single-shot talking head, rapid-fire, breaking-news text | 895K | 156x | 21 Dec |
-| [@darrenfrancisnews (TikTok, 108K)](https://www.tiktok.com/@darrenfrancisnews/video/7721318112808799518) | 'Anthropic facing mass cancellations amid #DeClaude': talking head, breaking-news caption | 489K | 8.6x | 20 Dec |
-| [@humaninloop.ai (Instagram, 3.8K)](https://www.instagram.com/reel/DhK8spBoSz9) | Hindi explainer of the Claude Opus pretraining rule: Dario Amodei cutout on red, motion graphics | 242K | 35x | 21 Dec |
-| [@sammystockz (TikTok, 54K)](https://www.tiktok.com/@sammystockz/video/7721588077247909134) | 'Nvidia CEO to spend $26B to destroy Anthropic': split screen, Jensen Huang photo on top | 196K | 13x | 21 Dec |
+| [@darrenfrancisnews (TikTok, 109K)](https://www.tiktok.com/@darrenfrancisnews/video/7722096069596794142) | 'Anthropic insiders cash out using retirement funds as exit liquidity': talking head, breaking-news caption | 161K | 2.5x | 22 Dec |
+| [@tradewithkiru (Instagram, 86K)](https://www.instagram.com/reel/DhQDreQA4zr) | 'NSE analysis, just by asking AI': using Claude on free NSE data, split screen with screen recordings | 130K | 3.4x | 22 Dec |
+| [@srijanbhardwaj (Instagram, 126K)](https://www.instagram.com/reel/DhMuHGIApiU) | 'Claude just got exposed' (the #DeClaude row): rapid-fire talking head (from yesterday's desk) | 895K | 156x | 21 Dec |
 
-_Every breakout is about the product controversy or the rivalry. Nobody has made the money story: passive funds made to buy at the record close, then down 11% in two days._
+_The US side tells it as 'funds forced to buy the top'; the Indian side talks about Claude the product. Nobody has told the full round trip (down 11%, up 11%) or what it means for Indian Nasdaq 100 fund holders._
 
 ### Facts and sources
-- 22 Dec close $137.85, -$10.65 (-7.17%); range $135.12-$146.50; market cap $1.98T; Nasdaq Composite -1.08%, S&P 500 -0.42%; chip export limits passed by Congress; lock-ups in Jan, first 5 Jan; Claude Opus 5.6 and Sonnet 5.6 launched. Volume figures on the page conflict (168.9M vs 148.2M): don't use. — [Motley Fool, Stock Market Today, 22 Dec 2026 (opened today)](https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/)
-- 21 Dec: close -4.24% to about $148.50 from Friday's record $155.07; intraday low $136.66 (-12%); $83 IPO price. — [Investing.com, 21 Dec 2026 (opened yesterday)](https://www.investing.com/news/stock-market-news/anthropic-shares-sink-on-first-day-in-nasdaq-100-5098606)
-- Context: ~2.4% expected index weight; J.P. Morgan ~$19B index buying; 12 of 35 additions since 2022 rose on day one. — [24/7 Wall St, 20 Dec 2026 (opened 22 Dec)](https://247wallst.com/investing/2026/12/20/jpmorgan-sees-19-billion-of-index-buying-as-anthropic-stock-joins-the-nasdaq-100-monday/)
+- 23 Dec close $152.89, +$15.04 (+11%); post-IPO high $155.99 the week before; up 71% in a month; Jefferies top pick after Opus/Sonnet 5.6. — [GuruFocus, 23 Dec 2026 (opened today)](https://www.gurufocus.com/news/9269527/ant-stock-jumps-11-as-jefferies-reaffirms-top-pick)
+- +10.1% to $151.75 at 1:44 pm ET; market value about $2.03T, from $1.84T at Tuesday's close; Jefferies' Brent Thill: buy, top pick; Opus 5.6 beats 5.5 at similar or lower cost per task. — [StockAnalysis, 23 Dec 2026 (opened today)](https://stockanalysis.com/news/anthropic-jumps-10-percent-back-above-2-trillion/)
+- Burry on his Substack: 'Right, it would be a short, and it is getting close'; 'The AI bubble has popped, and this will become apparent in 2027.' — [24/7 Wall St, 21 Dec 2026 (opened today)](https://247wallst.com/investing/2026/12/21/michael-burry-says-hes-getting-close-to-shorting-anthropic-after-a-27-weekly-surge-heres-what-it-means-for-a-65-year-old-with-150000-in-ant-stock/)
+- Context: 22 Dec close $137.85 (-7.17%); 21 Dec close $148.50 (-4.24%) from $155.07. — [Motley Fool and Investing.com, 21-22 Dec (opened on earlier desks)](https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/)
 
 ### Watch out
-- Sources differ: Bloomberg said 'down almost 9%' and a 13% two-day fall in the afternoon; the closing figures are -7.17% and -11.1%. Use the close.
-- The -11.1% two-day figure is our arithmetic from two closes ($155.07 to $137.85).
-- No price chart, price levels, targets or analyst ratings on screen (SEBI price-data rule). No buy, hold or sell call; don't say funds 'bought the top' as a verdict, say they had to buy at Friday's close.
-- DeClaude: quote what people posted; no cancellation count exists on any page. Real people's photos are fine; no invented lines.
+- Sources differ on Wednesday's move: +11% to $152.89 at the close (GuruFocus), +10.1% to $151.75 in the afternoon (StockAnalysis), about 9.5% to $150.98 (NewsBytes). Use the close.
+- Market value at Tuesday's close: $1.84T (StockAnalysis) vs $1.98T (Motley Fool, yesterday's desk). Don't use a Tuesday market value.
+- Jefferies' $165 target is an analyst target: keep it off screen (SEBI price-data rule). No price chart or levels; no buy, hold or sell call.
+- Burry: quote only what he wrote; real photo fine, no invented lines.
 - Disclosure: the desk runs on Claude.
 
-## 2. SpiceJet staff protest six months of unpaid salaries and PF; pilots put dues at about Rs 450 crore. The chairman promises three investors and a January restart, as Cow Group bids
+## 2. Carlsberg India lists today. Institutions bid 178 times the shares on offer, retail 7.84 times, and none of the Rs 3,673 crore goes to the company
 
-Hot lane (tracked since 20 Dec; moved up from the deep lane: news 98% today; new turn: staff protest, unpaid PF, chairman's January promise) · trends.py RISING (98 of 100 news stories this week landed today); YouTube 20 videos, top Hindi report 26K in 24h; no reel on the unpaid PF · **9/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `spicejet-cow-group`
+Hot lane (tracked; new turn: lists today, Thu 24 Dec) · vidIQ: the IPO's reels broke out on Instagram (@anilsinghvimedia 632K, @doctor.portfolio 507K at 21x, @finsachofficial 117K at 59x from 158 followers); trends.py COLD on Google News (1 story so far, before the bell) · **8/10** (momentum 2/3, stake 1/1, shareability 1/2, gap 2/2, known name 2/2) · tracker id `carlsberg-india-ipo`
 
-Window: To Thu 31 Dec, when the flight suspension is due to end. Pegs: 'positive developments by 1 or 2 January' (Ajay Singh), Cow Group's Rs 540 crore 'by 11 Jan', a DGCA decision on restart.
+Window: Today and tomorrow only (listing Thu 24 Dec, about 10:00 IST). The listing price isn't known at send time: check it before scripting.
 
 ### What's happening
-- New: more than 100 employees protested outside SpiceJet's Gurugram headquarters; they say salaries and provident fund contributions have gone unpaid for at least six months. SpiceJet has more than 3,500 employees (Business Today, 22 Dec).
-- Chairman and MD Ajay Singh told them SpiceJet is in advanced talks with three investors (not named), will restart in January and clear dues once investors come in; 'positive developments' expected by 1 or 2 January (Business Today, citing ET).
-- Pilots' body ALPA India asked the DGCA not to let scheduled flights restart until dues to safety-critical staff are paid; its president put employee-related liabilities at about Rs 450 crore. Irish lessors have asked to deregister six grounded Boeing 737s (Business Today, 22 Dec).
-- The bidder: Cow Group of Redwood City, California submitted an acquisition offer to the civil aviation ministry and DGCA on 17 Dec (The Week). Earlier desks: a plan of about 3 billion euros (Rs 30,143 crore), Rs 540 crore as immediate risk capital; its founder's 2021 Truejet deal missed its first payment.
-- Scheduled flights are cancelled to 31 Dec; BSE has suspended trading in the shares over unfiled results; domestic market share 1% in October, from 6.7% in Dec 2014 (The Week, 18 Dec).
+- Carlsberg India, maker of Tuborg and Carlsberg in India, lists on NSE and BSE today after an IPO priced at Rs 404-425 a share (listing date: Groww, HDFC Sky).
+- Final subscription on 21 Dec: 64.76 times overall; qualified institutions 178 times, non-institutional 46.57 times, retail 7.84 times (provisional BSE and NSE data, via Vinetur).
+- It is entirely an offer for sale: South Asian Breweries Pte Ltd, the Singapore holding company that owned 100%, sells 15% (86,418,887 shares). Carlsberg India raises no new money (Vinetur). Issue size Rs 3,673 crore (YourStory).
+- Retail demand was the weakest bucket by far: institutions bid about 23 times harder than retail (our arithmetic, 178 / 7.84).
 
 ### The curiosity gap
-- Your PF is supposed to be the one deduction that is safe. At SpiceJet, staff say six months of it never arrived. Where did it go?
-- Three investors nobody will name, plus a US firm called Cow Group with a missed payment behind it. Who actually pays the Rs 450 crore owed to staff?
-- 4.43 lakh shareholders hold a stock that can't be traded. What happens to them in a rescue?
+- Big money bid 178 times; retail only 7.84 times. Who read this one right? Today's listing answers it.
+- Rs 3,673 crore raised, and the company gets none of it. Where does it go?
+- Everyone knows the beer. Few know the Indian company is a Singapore holding company's subsidiary.
 
 ### How hot it is
-- Tracker: RISING on today's run (news 98 of 100 this week landed today; YouTube 20 videos, 119.4K views, best 1,093/hr: a Hindi 'workers protest, Cow Group to buy SpiceJet' report, 26.2K in 24h). The board's overnight reading said HOT, rising.
-- Google Trends India: 'कर्मचारी भविष्य निधि' (EPF) is among India's top searches right now (1,000+), so PF is on people's minds today; we found no single EPF news peg behind it.
-- vidIQ outliers (India, since 9 Dec): the airline story on Instagram is IndiGo's Azure outage (@coachsagarsinha 5.7M at 4.3x; @ndtvindia 1.9M at 8.8x); nothing on SpiceJet's staff or PF.
+- trends.py 'Carlsberg India listing': COLD on news before the bell (1 story); YouTube 5 videos this week, best 'Carlsberg India IPO aur Anjali LabTech IPO', 78.8K in 48h.
+- vidIQ Instagram outliers (since 17 Dec): three Carlsberg IPO reels broke out, all apply-or-avoid or listing-gain framing.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@coachsagarsinha (Instagram, 3.5M)](https://www.instagram.com/reel/Dg7tS-Tks4i) | Adjacent: Microsoft outage grounding IndiGo; split screen, IndiGo plane on top, creator below | 5.7M | 4.3x | 14 Dec |
-| [@madhavsinhaaa (Instagram, 457K)](https://www.instagram.com/reel/DgnR00vuQ0j) | 'This is why SpiceJet shut down': split screen opening on an abandoned Kingfisher plane | 641K | 2.4x | 6 Dec |
-| [@cashwetajoshi (Instagram, 10K)](https://www.instagram.com/reel/DguT-4yhi3R) | 'AUDITOR RESIGNS!': a CA explains SpiceJet's auditor walking out | 182K | 11x | 9 Dec |
-| [@tv9delhincr (Instagram, 653K)](https://www.instagram.com/reel/DhIAXmyvn1n) | 'Now time to quit jobs?': split screen, breaking-news banner over plane footage | 102K | 2.1x | 19 Dec |
+| [@anilsinghvimedia (Instagram, 707K)](https://www.instagram.com/reel/DhCXHzLPdi1) | 'Carlsberg IPO: listing gains se cheers ya risk ka fear?': studio talking head, pros and cons, verdict | 632K | 3.9x | 17 Dec |
+| [@doctor.portfolio (Instagram, 33K)](https://www.instagram.com/reel/DhCqs4SRUVy) | 'Apply or avoid?': talking head with data tables on reservation and allotment | 507K | 21x | 17 Dec |
+| [@finsachofficial (Instagram, 158 followers)](https://www.instagram.com/reel/DhE8rRQRLQZ) | 'Anjali vs Carlsberg: kiska gain zyada?': faceless comparison infographic | 117K | 59x | 18 Dec |
 
-_Reels covered the shutdown, the auditor, the trading halt and the crew being told to leave. Nobody has made the unpaid provident fund the story, and it lands on any salaried viewer._
+_Every breakout was an apply-or-avoid call before the IPO. Nobody has the after: what institutions knew at 178x, what retail got, and that the money goes to the parent._
 
 ### Facts and sources
-- 100+ employees protested at Gurugram HQ; salaries and PF unpaid for at least six months; 3,500+ employees; three investors in advanced talks; restart in January; 'positive developments' by 1-2 Jan; Rs 5,500 crore raise approved 18 Nov; ALPA: ~Rs 450 crore employee liabilities; six 737s deregistration requests (17 Dec); 1% share in Oct. — [Business Today, 22 Dec 2026 (opened today)](https://www.businesstoday.in/latest/corporate/story/spicejet-in-talks-with-three-investors-to-raise-funds-says-report-574860-2026-12-22)
-- Cow Group offer submitted 17 Dec to MoCA and DGCA; flights suspended to 31 Dec; BSE trading suspended over unfiled June and September results, SAT rejected appeal; market share 1% (Oct 2026) vs 6.7% (Dec 2014). — [The Week (PTI), 18 Dec 2026 (opened today)](https://www.theweek.in/wire-updates/business/2026/12/18/us-based-cow-group-submits-acquisition-offer-for-spicejet.amp.html)
-- Context: Rs 30,143 crore plan; founder's Truejet 49% deal (2021), initial payment missed. — [Business Today, 17 Dec 2026 (opened 20 Dec)](https://www.businesstoday.in/latest/corporate/story/after-air-india-and-truejet-bids-can-cow-groups-palaypu-deliver-on-spicejet-574001-2026-12-17)
+- 64.76x overall; QIB 178.00x; NII 46.57x; retail 7.84x; price band Rs 404-425; 86,418,887 shares, 15% of equity; entirely an OFS by South Asian Breweries Pte Ltd (Singapore), which held 100%. — [Vinetur, 21 Dec 2026 (opened today)](https://www.vinetur.com/en/20261221113824/carlsberg-indias-ipo-draws-orders-for-6476-times-the-shares-available-to-the-public.html)
+- Rs 3,673 crore issue; price band Rs 404-425. — [YourStory, Dec 2026](https://yourstory.com/2026/12/carlsberg-india-ipo-priced-at-404-425-per-share-aim-to-raise-rs-3673-cr)
+- Allotment 22 Dec, listing 24 Dec; final 64.75x, retail 7.83-7.84x across trackers. — [HDFC Sky / Chittorgarh subscription pages](https://hdfcsky.com/news/carlsberg-india-ipo-subscription-status-day-3)
 
 ### Watch out
-- 'Six months of unpaid salaries and PF' is what employees said (Business Today); SpiceJet hasn't confirmed the PF part. Say it as their claim.
-- Rs 450 crore is ALPA's estimate of employee-related liabilities, not an audited number.
-- Cow Group's offer is non-binding and unaccepted; don't present Rs 30,000 crore as money on the way.
-- The share is suspended: no price, no buy or sell. No minister on screen (the bid went to the ministry; keep it to the logo and planes).
+- The listing price and day's move are not known at send time. Take them from NSE/BSE or a closing report before scripting.
+- Overall 64.75x vs 64.76x and retail 7.83x vs 7.84x differ by tracker; one site reported 5.54x (stale). Use 64.76x / 7.84x (BSE-NSE provisional).
+- No GMP as a forecast and no HDFC Securities 41% target on screen; no apply, hold or sell call.
+- Carlsberg's official logo is fine for a reel about the company; never have an image model draw it. A beer brand: no drinking on screen is safer for reach.
 
-## 3. Zoho's Sridhar Vembu lost his appeal: a California court upheld a $1.7 billion (about Rs 15,702 crore) bond in his divorce, though he says he owns 5% of Zoho. A Tamil TV report on it has 425K views in a day
+## 3. SEBI ordered Franklin Templeton to refund Rs 512.5 crore of fees from the six debt funds it shut in 2020. The tribunal set it aside, 2:1, and cut the penalty from Rs 5 crore to Rs 50 lakh
 
-Deep lane (tracked since 22 Dec; Moneylife lead; court ruling 18 Dec); now HOT on YouTube · trends.py HOT (YouTube best 17,722 views/hour: Sun News, 425K in 24h; news 13 today of 39 this week); still no Instagram reel on the ruling · **9/10** (momentum 3/3, stake 0/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `vembu-divorce-bond`
+Deep lane (regulatory ruling: SAT oral order 23 Dec; 117-page order). New · trends.py RISING ('Franklin Templeton' 36 of 100 news stories today); no Indian reel on the ruling · **8/10** (momentum 2/3, stake 1/1, shareability 2/2, gap 2/2, known name 1/2) · tracker id `franklin-templeton-sat-refund`
 
-Window: About two weeks: the 45-day bond deadline runs to early February. Next pegs: a petition to the Supreme Court of California, the bond being posted or not, the trial.
+Window: About a week; next peg: SEBI's response (a Supreme Court appeal is possible but not reported) or the written order being published.
 
 ### What's happening
-- New since yesterday: the ruling broke out on Tamil TV: Sun News's YouTube report has about 425K views in 24 hours (trends.py). We found no new court step or company statement in the last 24 hours.
-- On 18 Dec the California Court of Appeal upheld a trial-court order that Vembu post a $1.7 billion bond within 45 days in his divorce from Pramila Srinivasan, and upheld a receiver over his assets and two companies, Zoho Technologies Corporation and T&V Holdings (Business Today, 21 Dec).
-- The bond is security, not a payment to her; the division of property is still to be decided at trial (Business Today).
-- Her claim is half the value of a 43% stake she says he originally held; she alleges he moved shares to his siblings in 2011 without her consent (her allegation, not a finding). Recent Indian filings: Radha Vembu 47.8%, Sekar Vembu 35.2%, Tony Thomas 8%; Vembu 5% (Business Today).
-- His counsel calls the bond 'impossible': he holds 5% and lacks the liquidity. He denies hiding assets (Business Today).
+- On 23 Dec the Securities Appellate Tribunal set aside SEBI's June 2021 order that Franklin Templeton AMC refund Rs 512.51 crore: Rs 451.63 crore of fees charged on six debt schemes from 4 June 2018 to 23 April 2020, plus Rs 60.88 crore of interest at 12% (World Today Journal, citing Business Standard, BusinessLine, ET).
+- Penalties cut: the AMC from Rs 5 crore to Rs 50 lakh; the trustee from Rs 3 crore to Rs 30 lakh; then-CIO Santosh Kamath from Rs 2 crore to Rs 10 lakh; penalties on then-CEO Sanjay Sapre and Saurabh Gangrade set aside. The two-year ban on new debt schemes was lifted.
+- The vote was 2:1: technical members Dheeraj Bhatnagar and Meera Swarup in the majority; presiding officer Justice P.S. Dinesh Kumar dissented, including on the refund. Per the order as reported, the SEBI Act has 'no provision for disgorgement of lawfully earned fee on the ground of causing hardship to investors'.
+- Background: the six schemes held Rs 25,648 crore when they were wound up on 23 April 2020, citing a Covid liquidity crunch. Investors have since received Rs 27,548 crore, 109.25% of the April 2020 assets, by September 2023.
 
 ### The curiosity gap
-- A court wants Rs 15,702 crore of security from a man who says he owns 5% of his own company. How does a 5% owner face a bill sized for 43%?
-- India's most famous bootstrapped founder versus a California family court that thinks the company acts at his direction.
-- Who actually owns Zoho? The filings say his sister and brother hold 83%.
+- Investors' money was frozen for years. The fund house kept Rs 451 crore of fees charged in that run-up, and now a tribunal says it can keep them. Why?
+- Rs 5 crore became Rs 50 lakh. What did a 2:1 vote decide that the presiding judge disagreed with?
+- Investors got back 109% in the end. So was anyone actually harmed? The ruling turns on that question.
 
 ### How hot it is
-- trends.py 'Sridhar Vembu divorce': HOT (news 13 today of 39 this week; YouTube 6 videos, 5 in the last 24h, 442.9K views, best 17,722/hr: Sun News Tamil, 425.3K in 24h).
-- vidIQ Instagram/TikTok outliers (India, since 17 Dec): still no reel on the ruling. Adjacent family-wealth court stories travel: @polimernews on the TVS family's Rs 1 lakh crore property case, 842K (2.7x).
+- trends.py 'Franklin Templeton': RISING (news 36 today of 100 this week); YouTube results are unrelated crypto videos.
+- vidIQ outliers (since 10 Dec): nothing on the ruling; the nearest breakout is @thejtalks on IRDAI's 'Rs 1-2 crore fines' on big insurers (182K at 11x): does a small fine change a big firm's behaviour?
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@polimernews (Instagram, 6.5M)](https://www.instagram.com/reel/DhC9i-diNrg) | Adjacent: TVS family's Rs 1 lakh crore property fight, court protects one heir's share; Tamil voiceover over stills | 842K | 2.7x | 17 Dec |
-| [@harshdelhise (Instagram, 1.9M)](https://www.instagram.com/reel/DhLNfIAMVeo) | Adjacent: Ambani family controversies; split screen, news photo on top | 1.9M | 1.5x | 20 Dec |
-| [@moneymindnews_ (TikTok, 58.9K)](https://www.tiktok.com/@moneymindnews_/video/7719870696897203469) | Adjacent: a famous Indian's viral money story fact-checked; split screen, portrait on top | 1.1M | 24.7x | 16 Dec |
+| [@thejtalks (Instagram, 20.6K)](https://www.instagram.com/reel/Dg4XrABKRzN) | 'Will a Rs 1-2 crore fine really change how a big insurer behaves?': talking head with screenshots of IRDAI orders | 182K | 11.2x | 13 Dec |
 
-_Tamil TV has it; Hindi and English reels still don't. Nobody has explained the 5% vs 43% gap._
+_The 'regulator fines a big firm a tiny amount' angle travels (IRDAI reel at 11x). Nobody has made the Franklin ruling, the biggest MF scandal most of our viewers remember._
 
 ### Facts and sources
-- Ruling 18 Dec; $1.7 billion (~Rs 15,702 crore) bond within 45 days; receiver upheld; 43% stake claim (half its value); Vembu 5%; Radha 47.8%, Sekar 35.2%, Tony Thomas 8%; sanctions $40,000 x2 and $42,480 upheld. — [Business Today, 21 Dec 2026 (opened 22 Dec)](https://www.businesstoday.in/india/story/us-court-rejects-sridhar-vembus-appeal-upholds-1-7-billion-bond-in-zoho-co-founders-divorce-case-574654-2026-12-21)
-- Sun News Tamil report, 425,323 views in 24 h (YouTube, via trends.py today). — [trends.py YouTube reading, 23 Dec 2026](https://www.youtube.com/results?search_query=Sridhar+Vembu+Sun+News)
+- Refund Rs 512.51 cr = fees Rs 451.63 cr (4 Jun 2018-23 Apr 2020) + interest Rs 60.88 cr; penalties AMC Rs 5 cr -> Rs 50 lakh, trustee Rs 3 cr -> Rs 30 lakh, Kamath Rs 2 cr -> Rs 10 lakh; 2:1 (Bhatnagar, Swarup; Justice Dinesh Kumar dissenting); ban lifted; Rs 25,648 cr at wind-up; Rs 27,548 cr returned, 109.25%. — [World Today Journal, 23 Dec 2026, citing Business Standard, BusinessLine, ET (opened today)](https://world-today-journal.com/sat-sets-aside-sebis-512-5-crore-franklin-templeton/)
+- SAT set aside the Rs 512.5 crore refund; penalty Rs 5 crore -> Rs 50 lakh; Rs 27,548.21 crore distributed (109.25%); Franklin awaiting the written order. — [Indian Opinion, 23-24 Dec 2026 (opened today)](https://indianopinion.org/sat-sets-aside-franklin-templeton-refund-order-cuts-penalty)
 
 ### Watch out
-- A private divorce: stick to the court record. The share transfer is her allegation; he denies hiding assets. No words in either person's mouth.
-- Don't date the original order (sources say January or April 2025).
-- Rupee figure is Business Today's conversion. Zoho is unlisted: no investor stake (scored 0); it travels on the name and the number.
+- ET's headline says 'Rs 452 crore': that is the fees without interest. Rs 512.5 crore includes 12% interest. Say which.
+- Both pages we opened are aggregators citing BS, BusinessLine and ET; the primary pages didn't open here. Check one of them before scripting.
+- 'Refund' was of the AMC's fees, not of investors' principal, which has been paid back (109.25%). Don't say investors lost Rs 512 crore.
+- Named executives: the facts of the order only, no characterisation beyond it.
 
 ## Stories we're tracking
 
@@ -143,26 +138,26 @@ Full board: research/desk/TRACKER.md
 
 | Story | Now | Direction | Day | Status |
 |---|---|---|---|---|
-| PhonePe's first profit ahead of its Rs 12,000 crore IPO (`phonepe-first-profit`) | COLD | rising | 11 | active |
-| EU-India trade deal signed: 'half-price BMW' vs a capped, phased 10% car duty (`india-eu-fta-signed`) | HOT | steady | 7 | active |
-| Carlsberg India IPO: Rs 3,673 cr, all OFS to the Danish parent (`carlsberg-india-ipo`) | FLAT | fading | 7 | active |
-| Adani in talks with IndiGo co-founder Gangwal on a new airline (`adani-gangwal-airline`) | FLAT | fading | 6 | active |
-| Cow Group's SpiceJet bid (Rs 540 cr now, ~Rs 30,000 cr later); crew told to look elsewhere (`spicejet-cow-group`) | HOT | rising | 4 | active |
-| Bank of Maharashtra Rs 92.5 crore cyber heist (`bank-of-maharashtra-cyber-heist`) | HOT | fading | 3 | active |
-| Anthropic falls on Nasdaq-100 debut (as much as -12%, closed -4.2%) as #DeClaude spreads (`anthropic-index-debut-fall`) | RISING | new | 2 | active |
-| Sridhar Vembu loses appeal: $1.7 bn (~Rs 15,702 cr) divorce bond upheld (`vembu-divorce-bond`) | HOT | new | 2 | active |
+| PhonePe's first profit ahead of its Rs 12,000 crore IPO (`phonepe-first-profit`) | COLD | fading | 12 | active |
+| Carlsberg India IPO: Rs 3,673 cr, all OFS to the Danish parent (`carlsberg-india-ipo`) | FLAT | steady | 8 | active |
+| Adani in talks with IndiGo co-founder Gangwal on a new airline (`adani-gangwal-airline`) | FLAT | steady | 7 | active |
+| Cow Group's SpiceJet bid (Rs 540 cr now, ~Rs 30,000 cr later); crew told to look elsewhere (`spicejet-cow-group`) | HOT | fading | 5 | active |
+| Bank of Maharashtra Rs 92.5 crore cyber heist (`bank-of-maharashtra-cyber-heist`) | HOT | rising | 4 | active |
+| Anthropic falls on Nasdaq-100 debut (as much as -12%, closed -4.2%) as #DeClaude spreads (`anthropic-index-debut-fall`) | HOT | rising | 3 | active |
+| Sridhar Vembu loses appeal: $1.7 bn (~Rs 15,702 cr) divorce bond upheld (`vembu-divorce-bond`) | HOT | steady | 3 | active |
+| SAT sets aside SEBI's Rs 512.5 cr Franklin Templeton refund order (`franklin-templeton-sat-refund`) | - | new | 1 | active |
 
 ## Also on the wire
-- Carlsberg India (tracked) lists tomorrow, Thu 24 Dec: closed 64.75x overall, QIBs 178x, retail 7.83x (from yesterday's desk). Listing-day angle nobody has made: the big-money vs retail gap. No GMP as a forecast. Tracker FLAT, fading.
-- Sahara refunds (plan ride #2): @news11bharat's 'Sahara investors start getting money, Rs 5,000 crore approved' reel is at 2.4M views, 483x its usual (posted 18 Dec). Facts are from the 17 Dec SC order; no newer turn found today.
-- Gold, a tenth week in the outliers: @dishantchaudharycrypto 'Will gold fall to 85,000?' 1.1M at 12x (19 Dec). Solar stocks after a correction: @shiningbulls_advisory 385K at 38x. Both are prediction or buy-call shapes we can't copy; facts only.
-- 'Rules from 1 January 2027' lists: trends.py HOT (YouTube best 26,520/hr, a US Walmart video). Indian items found: RBI's mis-selling and dark-pattern rules for banks and NBFCs, and e-commerce consumer rules, from 1 Jan (secondary sources only; check RBI before use). Fits the plan's 31 Dec '2027' peg.
-- Also seen, not graded: AGI Infra -20% lower circuit after ED searches at its MD's premises (22 Dec; a small cap most viewers won't know); Reuters exclusive: CCI scrutiny of WhatsApp for blocking rival AI agents (22 Dec; trends COLD); Maruti flagged a production hit from a fire at a Manesar supplier (no unit figure on any page we opened); SEBI's 22 Dec board meeting outcome not yet reported in what we could find.
-- Board: India-EU FTA (HOT, steady) reaches its window today; PhonePe COLD; Adani-Gangwal FLAT, fading; Bank of Maharashtra HOT but fading. Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits used: 15 (three outlier searches).
+- Sahara (plan ride #2), new number: the government told the Rajya Sabha on 23 Dec that about Rs 10,700 crore has gone back to more than 48 lakh depositors; another Rs 5,000 crore is to come into the SEBI-Sahara account (ThePrint/PTI). The Lok Sabha figure: Rs 10,658.98 crore to 49,38,795 depositors as of 16 Dec. trends.py FLAT. Both numbers came from ministers' replies: no ministers on screen.
+- SEBI barred 12 entities selling stock tips 'in algo guise' and impounded Rs 47.59 crore (23 Dec; Livemint, Business Standard; order on sebi.gov.in). A finfluencer-scam angle; trends.py COLD.
+- Rules from 1 January 2027: bank compensation, cheque and SMS-alert changes (Bank of India, Canara), SIM binding, OCI cards (Livemint, ETV Bharat, 23 Dec). Fits the plan's '2027' peg on 31 Dec; check RBI circulars before use.
+- Gold, an eleventh week in the outliers: @cryptokingkeyur 'Gold 1 lakh ke niche?' 268K at 7.6x (22 Dec); @crypto.asad 'big countries selling gold' 276K (19 Dec). Prediction shapes we can't copy; price facts only. Also seen: @marketnochill on gold-loan auction rules 361K at 70x (a minister and loans: rested).
+- Also seen, not graded: GST bills tabled (officers lose arrest powers; trending 'वस्तु एवं सेवा कर' in India searches; minister-led, so no faces); AGI Infra in a 10% price band after the ED-search crash; @indiamoneylive 'apply to every 2026 IPO: Rs 12 lakh becomes Rs 13.6 lakh' 176K at 45x (an IPO scorecard shape).
+- Board: Vembu still HOT and steady (no new court step found); SpiceJet HOT but fading; Bank of Maharashtra HOT, rising; India-EU FTA retired. Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits used: 15 (three outlier searches).
 
 ## Where we stand
 
-784 followers (-6 this week)  
+784 followers (-5 this week)  
 Last reel (Space and semiconductor sectors for long-term investors: Centum, MTAR (space); CG Power, Kaynes (semis); read the chart setup before entry): 395 plays so far, 64% swiped away in the first 3 s  
 What every reel is testing:  
 - A line worth sending: shares per 1,000 plays 4.6 now, target 8 (4 of 4 reels in)

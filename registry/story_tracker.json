@@ -15883,6 +15883,18 @@
      "yt_best_vph": 463,
      "yt_top": "The Great Mutual Fund Debate 2027 | Gajendra Kothari vs Kirtan Shah (66,653 views in 144h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-24",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 4,
+     "momentum_pct": 0,
+     "yt_week_videos": 12,
+     "yt_week_views": 14178,
+     "yt_best_vph": 538,
+     "yt_top": "Sagar Defence Engineering IPO Review | Apply Karein Ya Avoid? 🤔 (Profi (12,907 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -16071,7 +16083,7 @@
    "first_seen": "2026-12-17",
    "lane": "hot",
    "window_until": "2026-12-23",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "signed Brussels 16 Dec; EP consent pending; 2027"
    ],
@@ -16151,8 +16163,24 @@
      "yt_best_vph": 36941,
      "yt_top": "DECODED - Who Really Benefits From India's Massive Trade Deals With US (1,773,164 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-24",
+     "label": "HOT",
+     "news_1d": 12,
+     "news_7d": 100,
+     "momentum_pct": 12,
+     "yt_week_videos": 16,
+     "yt_week_views": 3594615,
+     "yt_best_vph": 25052,
+     "yt_top": "DECODED - Who Really Benefits From India's Massive Trade Deals With US (1,803,780 views in 72h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-24",
+    "reason": "past its window"
+   }
   },
   {
    "id": "carlsberg-india-ipo",
@@ -16166,7 +16194,8 @@
     "bids 17-21 Dec; lists 24 Dec",
     "2026-12-19: 2026-12-19: day 2 2.32x; closes Mon 21 Dec; all OFS",
     "2026-12-22: closed 64.75x (QIB 178x, retail 7.83x); lists Thu 24 Dec",
-    "2026-12-23: lists Thu 24 Dec"
+    "2026-12-23: lists Thu 24 Dec",
+    "2026-12-24: lists today 24 Dec; QIB 178x retail 7.84x"
    ],
    "readings": [
     {
@@ -16247,6 +16276,19 @@
      "yt_top": "Carlsberg India IPO और Anjali LabTech IPO: पैसा लगाने से पहले जानें पू (68,596 views in 24h)",
      "google_trending": [],
      "desk_score": 6.0
+    },
+    {
+     "date": "2026-12-24",
+     "label": "FLAT",
+     "news_1d": 4,
+     "news_7d": 37,
+     "momentum_pct": 11,
+     "yt_week_videos": 8,
+     "yt_week_views": 378250,
+     "yt_best_vph": 1697,
+     "yt_top": "Carlsberg India IPO: Apply करें या Avoid? जानिए Anil Singhvi की राय (244,401 views in 144h)",
+     "google_trending": [],
+     "desk_score": 8.0
     }
    ]
   },
@@ -16327,6 +16369,18 @@
      "yt_week_views": 2214358,
      "yt_best_vph": 13460,
      "yt_top": "Adani to Launch Airline with IndiGo Co-Founder? | The Palki Sharma Sho (1,292,184 views in 96h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-24",
+     "label": "FLAT",
+     "news_1d": 4,
+     "news_7d": 30,
+     "momentum_pct": 13,
+     "yt_week_videos": 19,
+     "yt_week_views": 2332595,
+     "yt_best_vph": 10824,
+     "yt_top": "Adani to Launch Airline with IndiGo Co-Founder? | The Palki Sharma Sho (1,298,840 views in 120h)",
      "google_trending": []
     }
    ]
@@ -16431,6 +16485,18 @@
      "yt_top": "₹3,600 Crore Gone! What Happened to SpiceJet? (162,430 views in 24h)",
      "google_trending": [],
      "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-24",
+     "label": "HOT",
+     "news_1d": 48,
+     "news_7d": 100,
+     "momentum_pct": 48,
+     "yt_week_videos": 13,
+     "yt_week_views": 246844,
+     "yt_best_vph": 3945,
+     "yt_top": "₹3,600 Crore Gone! What Happened to SpiceJet? (189,355 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -16476,6 +16542,18 @@
      "yt_best_vph": 16327,
      "yt_top": "5 Ways To Protect Your Money! 😳 #BankFraud #SanjayKathuria #CyberSecur (391,849 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-24",
+     "label": "HOT",
+     "news_1d": 7,
+     "news_7d": 34,
+     "momentum_pct": 21,
+     "yt_week_videos": 18,
+     "yt_week_views": 2287205,
+     "yt_best_vph": 15876,
+     "yt_top": "Bank Of Maharashtra Cyber Attack: OTP System Hack, 1100 अकाऊंट्सवर 92  (1,143,054 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -16489,7 +16567,8 @@
    "status": "active",
    "notes": [
     "index funds bought at Fri record $155.07; low $136.66; close ~$148.50",
-    "2026-12-23: 22 Dec close $137.85 (-7.17%); -11.1% in two sessions from $155.07; Opus 5.6 launch; chip export bill"
+    "2026-12-23: 22 Dec close $137.85 (-7.17%); -11.1% in two sessions from $155.07; Opus 5.6 launch; chip export bill",
+    "2026-12-24: +11% to 152.89 on 23 Dec; round trip -1.4% from 155.07"
    ],
    "readings": [
     {
@@ -16506,6 +16585,19 @@
      "yt_week_views": 87770,
      "yt_best_vph": 694,
      "yt_top": "Anthropic Shares Fall Sharply After Nasdaq 100 Debut (16,663 views in 24h)",
+     "google_trending": [],
+     "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-24",
+     "label": "HOT",
+     "news_1d": 44,
+     "news_7d": 100,
+     "momentum_pct": 44,
+     "yt_week_videos": 13,
+     "yt_week_views": 189886,
+     "yt_best_vph": 4997,
+     "yt_top": "Why Nvidia and Anthropic stocks are sinking (119,917 views in 24h)",
      "google_trending": [],
      "desk_score": 9.0
     }
@@ -16540,6 +16632,36 @@
      "yt_top": "Sridhar Vembu | Zoho | Sun News | ஸ்ரீதர் வேம்புக்கு இடியை இறக்கிய நீத (425,323 views in 24h)",
      "google_trending": [],
      "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-24",
+     "label": "HOT",
+     "news_1d": 17,
+     "news_7d": 42,
+     "momentum_pct": 40,
+     "yt_week_videos": 10,
+     "yt_week_views": 539860,
+     "yt_best_vph": 10204,
+     "yt_top": "Sridhar Vembu | Zoho | Sun News | ஸ்ரீதர் வேம்புக்கு இடியை இறக்கிய நீத (489,800 views in 48h)",
+     "google_trending": []
+    }
+   ]
+  },
+  {
+   "id": "franklin-templeton-sat-refund",
+   "title": "SAT sets aside SEBI's Rs 512.5 cr Franklin Templeton refund order",
+   "query": "Franklin Templeton|फ्रैंकलिन टेम्पलटन",
+   "first_seen": "2026-12-24",
+   "lane": "deep",
+   "window_until": "2027-01-07",
+   "status": "active",
+   "notes": [
+    "SAT 2:1, 23 Dec; penalty Rs 5 cr -> 50 lakh"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-24",
+     "desk_score": 8.0
     }
    ]
   }
