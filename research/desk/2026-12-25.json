@@ -13,8 +13,15 @@
    "tracker_id": "bank-of-maharashtra-cyber-heist",
    "lane": "Hot lane (tracked since 21 Dec; new turn: Bank of India freezes online transfers on 24 Dec). Carries B3 (a line worth sending) and B4 (split-screen opener: the bank logos on top)",
    "title": "Bank of India froze online transfers on Christmas Eve: the seventh cyber incident at an Indian bank or insurer in 11 days",
-   "label": "Google India trending 'banking cyber attack' (2,000+) today; trends.py HOT; YouTube 3.95M views this week on bank cyber attacks, best 28,828/hr",
-   "score": {"total": 9, "momentum": 3, "stake": 1, "share": 2, "gap": 1, "name": 2},
+   "label": "HOT: Google India trending 'banking cyber attack' (2,000+) today; YouTube 3.95M views this week on bank cyber attacks, best 28,828/hr",
+   "score": {
+    "total": 9,
+    "momentum": 3,
+    "stake": 1,
+    "share": 2,
+    "gap": 1,
+    "name": 2
+   },
    "window": "Today to about Mon 28 Dec, while Bank of India's transfers stay frozen. Next peg: the restore, or a police or CERT-In finding that links the incidents.",
    "happening": [
     "New since we last sent it: on Thu 24 Dec Bank of India told the exchanges it had detected an attempt in the transaction flow of its 'Universal Application' and that 'a few' customers' login credentials are suspected to be compromised (Clash Report, citing the filing and Mint).",
@@ -34,16 +41,56 @@
     "vidIQ outliers (since 11 Dec): the Bank of Maharashtra reels broke out on 20 Dec; on Bank of India only one small creator so far."
    ],
    "others": [
-    {"who": "@noidawalatrader_ (Instagram, 7.9K)", "what": "'BREAKING: Bank of India suspends online transactions': talking head with a summary box", "views": "97.4K", "multiple": "34.4x", "date": "24 Dec", "url": "https://www.instagram.com/reel/DhV0FEDID0y"},
-    {"who": "@cryptowalaindia (Instagram, 810K)", "what": "'Rs 92 crore stolen from a bank in just 4 days': split screen, the amount on top, creator below", "views": "1.6M", "multiple": "3.5x", "date": "20 Dec", "url": "https://www.instagram.com/reel/DhKRVoWFtVa"},
-    {"who": "@abhishekkarofficial (Instagram, 3.9M)", "what": "'Banks mein paise safe nahi?': single-shot talking head, fear question as the hook, safety tips", "views": "1.5M", "multiple": "3.3x", "date": "20 Dec", "url": "https://www.instagram.com/reel/DhJ4WlJtuQ9"},
-    {"who": "@stocks2wealth (Instagram, 53.5K)", "what": "'1,113 transactions, 57 accounts: how hackers stole 92 crores': stats on screen, step-by-step mechanism", "views": "224.5K", "multiple": "14.1x", "date": "20 Dec", "url": "https://www.instagram.com/reel/DhKs_EIB2rd"}
+    {
+     "who": "@noidawalatrader_ (Instagram, 7.9K)",
+     "what": "'BREAKING: Bank of India suspends online transactions': talking head with a summary box",
+     "views": "97.4K",
+     "multiple": "34.4x",
+     "date": "24 Dec",
+     "url": "https://www.instagram.com/reel/DhV0FEDID0y"
+    },
+    {
+     "who": "@cryptowalaindia (Instagram, 810K)",
+     "what": "'Rs 92 crore stolen from a bank in just 4 days': split screen, the amount on top, creator below",
+     "views": "1.6M",
+     "multiple": "3.5x",
+     "date": "20 Dec",
+     "url": "https://www.instagram.com/reel/DhKRVoWFtVa"
+    },
+    {
+     "who": "@abhishekkarofficial (Instagram, 3.9M)",
+     "what": "'Banks mein paise safe nahi?': single-shot talking head, fear question as the hook, safety tips",
+     "views": "1.5M",
+     "multiple": "3.3x",
+     "date": "20 Dec",
+     "url": "https://www.instagram.com/reel/DhJ4WlJtuQ9"
+    },
+    {
+     "who": "@stocks2wealth (Instagram, 53.5K)",
+     "what": "'1,113 transactions, 57 accounts: how hackers stole 92 crores': stats on screen, step-by-step mechanism",
+     "views": "224.5K",
+     "multiple": "14.1x",
+     "date": "20 Dec",
+     "url": "https://www.instagram.com/reel/DhKs_EIB2rd"
+    }
    ],
    "others_takeaway": "Everyone made the Bank of Maharashtra Rs 92 crore reel on 20 Dec, mostly as fear plus safety tips. Nobody has stacked the wave (seven firms in 11 days) or told the Bank of India freeze beyond one small breaking-news reel.",
    "facts": [
-    {"text": "Bank of India filing 24 Dec: attempt in the Universal Application's transaction flow; a few customers' credentials suspected compromised; transfers, beneficiary additions and QR payments suspended on retail, mobile and corporate banking; Omni Neo view-only; no timeline; no material impact; Uganda subsidiary and Kenya app suspended earlier; SBI Life blocked IPs in a separate filing.", "source": "Clash Report, 24 Dec 2026, citing the filing, Mint and The Hindu (opened today)", "url": "https://clashreport.com/world/articles/bank-of-india-halts-online-transfers-after-attempted-cyber-incident-96uv8ra3ao9"},
-    {"text": "Timeline of seven incidents 14-24 Dec (Kotak, Bank of Maharashtra Rs 92.5 cr / 1,113 transactions / 57 banks, Punjab & Sind, Indian Bank, CSB, SBI Life, Bank of India); Bank of India's third disclosure in six days; deposits Rs 10.4 trillion at end-September (provisional); no one has linked the incidents.", "source": "Sulat, 25 Dec 2026 (opened today)", "url": "https://news.sulat.com/2026/12/25/bank-of-india-cyber-attack/"},
-    {"text": "Bank of Maharashtra: six detained, Rs 14-15 crore frozen, multi-agency probe; maker-checker and OTP tampering.", "source": "The Tribune, 22 Dec 2026 (from search; tracked since 21 Dec)", "url": "https://www.tribuneindia.com/news/india/rs-92-crore-bom-fraud-six-detained-rs-14-15-crore-frozen-multi-agency-probe-on"}
+    {
+     "text": "Bank of India filing 24 Dec: attempt in the Universal Application's transaction flow; a few customers' credentials suspected compromised; transfers, beneficiary additions and QR payments suspended on retail, mobile and corporate banking; Omni Neo view-only; no timeline; no material impact; Uganda subsidiary and Kenya app suspended earlier; SBI Life blocked IPs in a separate filing.",
+     "source": "Clash Report, 24 Dec 2026, citing the filing, Mint and The Hindu (opened today)",
+     "url": "https://clashreport.com/world/articles/bank-of-india-halts-online-transfers-after-attempted-cyber-incident-96uv8ra3ao9"
+    },
+    {
+     "text": "Timeline of seven incidents 14-24 Dec (Kotak, Bank of Maharashtra Rs 92.5 cr / 1,113 transactions / 57 banks, Punjab & Sind, Indian Bank, CSB, SBI Life, Bank of India); Bank of India's third disclosure in six days; deposits Rs 10.4 trillion at end-September (provisional); no one has linked the incidents.",
+     "source": "Sulat, 25 Dec 2026 (opened today)",
+     "url": "https://news.sulat.com/2026/12/25/bank-of-india-cyber-attack/"
+    },
+    {
+     "text": "Bank of Maharashtra: six detained, Rs 14-15 crore frozen, multi-agency probe; maker-checker and OTP tampering.",
+     "source": "The Tribune, 22 Dec 2026 (from search; tracked since 21 Dec)",
+     "url": "https://www.tribuneindia.com/news/india/rs-92-crore-bom-fraud-six-detained-rs-14-15-crore-frozen-multi-agency-probe-on"
+    }
    ],
    "watch_out": [
     "The Kotak, Indian Bank and CSB Bank entries come from Sulat's table only; a search found no other report of the CSB or Indian Bank incidents. Check the exchange filings before naming those three on screen, or say 'at least four' (Bank of Maharashtra, Punjab & Sind, SBI Life, Bank of India are each in more than one report).",
@@ -57,8 +104,15 @@
    "tracker_id": "anthropic-record-2t",
    "lane": "Hot lane (new turn on the retired Nasdaq-100 story: record close on 24 Dec). Plan ride #1, the follow-up promised to E15's 12,700 viewers. Carries B3 and B4 (Claude logo and the price on top)",
    "title": "Anthropic closed at a record $157.05 on Christmas Eve: above the price index funds were made to pay, and worth over $2 trillion",
-   "label": "trends.py HOT ('Anthropic stock' 39 of 100 news stories today; YouTube 11 videos this week, 223K views); no Indian finance reel on the stock's round trip",
-   "score": {"total": 9, "momentum": 3, "stake": 1, "share": 1, "gap": 2, "name": 2},
+   "label": "HOT: trends.py ('Anthropic stock' 39 of 100 news stories today; YouTube 11 videos this week, 223K views); no Indian finance reel on the stock's round trip",
+   "score": {
+    "total": 9,
+    "momentum": 3,
+    "stake": 1,
+    "share": 1,
+    "gap": 2,
+    "name": 2
+   },
    "window": "To Mon 28 Dec (US markets shut today). Next peg: Mon 5 Jan, the first lock-up expiry, when 300 million-plus more shares can be sold.",
    "happening": [
     "On Thu 24 Dec, a shortened Christmas Eve session, Anthropic (NASDAQ: ANT) closed at a record $157.05, up $4.14 (+2.71%); the day's range was $154.52-161.87. Volume was 103.8 million shares, about 54% below its three-month average. Its market value is above $2 trillion (Motley Fool, PrimeXBT).",
@@ -77,16 +131,56 @@
     "vidIQ outliers (since 11 Dec): US creators only on the stock; Indian reels on Anthropic are about using Claude."
    ],
    "others": [
-    {"who": "@darrenfrancisnews (TikTok, 110K)", "what": "'Anthropic immediately crashes after retirement funds were forced to buy in': talking head, breaking-news caption", "views": "218.6K", "multiple": "3.4x", "date": "22 Dec", "url": "https://www.tiktok.com/@darrenfrancisnews/video/7722096069596794142"},
-    {"who": "@mordy.invests (TikTok, 121K)", "what": "'Is Anthropic the next Palantir?': green-screen chart above the creator, on his own short position", "views": "161.2K", "multiple": "7.0x", "date": "18 Dec", "url": "https://www.tiktok.com/@mordy.invests/video/7720758651513851149"},
-    {"who": "@portfolio_growth (TikTok, 5K)", "what": "'Anthropic is up 110% in 3 weeks!': talking head circle over the chart", "views": "71.9K", "multiple": "9.3x", "date": "19 Dec", "url": "https://www.tiktok.com/@portfolio_growth/video/7720930757878877463"},
-    {"who": "@tradewithkiru (Instagram, 86K)", "what": "'NSE analysis, just by asking AI' (using Claude): split screen with screen recordings", "views": "144.3K", "multiple": "3.7x", "date": "22 Dec", "url": "https://www.instagram.com/reel/DhQDreQA4zr"}
+    {
+     "who": "@darrenfrancisnews (TikTok, 110K)",
+     "what": "'Anthropic immediately crashes after retirement funds were forced to buy in': talking head, breaking-news caption",
+     "views": "218.6K",
+     "multiple": "3.4x",
+     "date": "22 Dec",
+     "url": "https://www.tiktok.com/@darrenfrancisnews/video/7722096069596794142"
+    },
+    {
+     "who": "@mordy.invests (TikTok, 121K)",
+     "what": "'Is Anthropic the next Palantir?': green-screen chart above the creator, on his own short position",
+     "views": "161.2K",
+     "multiple": "7.0x",
+     "date": "18 Dec",
+     "url": "https://www.tiktok.com/@mordy.invests/video/7720758651513851149"
+    },
+    {
+     "who": "@portfolio_growth (TikTok, 5K)",
+     "what": "'Anthropic is up 110% in 3 weeks!': talking head circle over the chart",
+     "views": "71.9K",
+     "multiple": "9.3x",
+     "date": "19 Dec",
+     "url": "https://www.tiktok.com/@portfolio_growth/video/7720930757878877463"
+    },
+    {
+     "who": "@tradewithkiru (Instagram, 86K)",
+     "what": "'NSE analysis, just by asking AI' (using Claude): split screen with screen recordings",
+     "views": "144.3K",
+     "multiple": "3.7x",
+     "date": "22 Dec",
+     "url": "https://www.instagram.com/reel/DhQDreQA4zr"
+    }
    ],
    "others_takeaway": "The 'funds forced to buy the top' reels went up on 22 Dec and are now wrong. Nobody has posted the ending: the stock closed above that price two days later.",
    "facts": [
-    {"text": "Close $157.05, +$4.14 (+2.71%), 24 Dec; range $154.52-161.87; volume 103.8M (~54% below 3-month avg 226.4M); market cap $2.04T; Opus 5.6 and Sonnet 5.6; $100K+ customers 11,900 vs ~950; run rate ~$81B (Oct); Q3 operating loss $567M; ~62% since IPO.", "source": "The Motley Fool, 24 Dec 2026 (opened today)", "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/"},
-    {"text": "Record close $157.05, value above $2 trillion; reasons: AI interest, new models at unchanged prices.", "source": "PrimeXBT, 24 Dec 2026 (opened today)", "url": "https://primexbt.com/news/anthropic-stock-closes-at-record-157-05-as-valuation-tops-2-trillion/"},
-    {"text": "Record close $155.07 on 18 Dec; -4% Mon 21, -7% Tue 22 (METR reports), +11% Wed 23 to $152.91, ~$200B added; Musk's post 22 Dec; SpaceX compute up to $120.5B, ~$3B a month, per the IPO filing.", "source": "24/7 Wall St., 24 Dec 2026 (opened today)", "url": "https://247wallst.com/investing/2026/12/24/elon-musk-just-said-doesnt-sound-like-the-humans-are-fully-in-control-about-anthropics-ai-agents-the-stock-added-200-billion-the-next-day-and-anthropic-has-agreed-to-pay-his-spacex-about-3/"}
+    {
+     "text": "Close $157.05, +$4.14 (+2.71%), 24 Dec; range $154.52-161.87; volume 103.8M (~54% below 3-month avg 226.4M); market cap $2.04T; Opus 5.6 and Sonnet 5.6; $100K+ customers 11,900 vs ~950; run rate ~$81B (Oct); Q3 operating loss $567M; ~62% since IPO.",
+     "source": "The Motley Fool, 24 Dec 2026 (opened today)",
+     "url": "https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/"
+    },
+    {
+     "text": "Record close $157.05, value above $2 trillion; reasons: AI interest, new models at unchanged prices.",
+     "source": "PrimeXBT, 24 Dec 2026 (opened today)",
+     "url": "https://primexbt.com/news/anthropic-stock-closes-at-record-157-05-as-valuation-tops-2-trillion/"
+    },
+    {
+     "text": "Record close $155.07 on 18 Dec; -4% Mon 21, -7% Tue 22 (METR reports), +11% Wed 23 to $152.91, ~$200B added; Musk's post 22 Dec; SpaceX compute up to $120.5B, ~$3B a month, per the IPO filing.",
+     "source": "24/7 Wall St., 24 Dec 2026 (opened today)",
+     "url": "https://247wallst.com/investing/2026/12/24/elon-musk-just-said-doesnt-sound-like-the-humans-are-fully-in-control-about-anthropics-ai-agents-the-stock-added-200-billion-the-next-day-and-anthropic-has-agreed-to-pay-his-spacex-about-3/"
+    }
    ],
    "watch_out": [
     "The Motley Fool's quote box is stamped 1:15 pm ET, the early close; both pages call $157.05 the record close.",
@@ -101,8 +195,15 @@
    "tracker_id": "us-offshoring-review",
    "lane": "Deep lane (Reuters, 24 Dec; The Ken 23 Dec 'How much will AI shrink Indian IT?'). New. Carries B3",
    "title": "The US has opened a 45-day inquiry into American firms sending professional work abroad. India's offshore tech centres earned $98.4 billion last year",
-   "label": "trends.py COLD in news (no Indian coverage counted; the HOT label is a false match on 'review'); no reel on it",
-   "score": {"total": 6, "momentum": 0, "stake": 1, "share": 2, "gap": 2, "name": 1},
+   "label": "COLD: no Indian news coverage counted yet (trends.py's HOT label was a false match on 'review'); no reel on it",
+   "score": {
+    "total": 6,
+    "momentum": 0,
+    "stake": 1,
+    "share": 2,
+    "gap": 2,
+    "name": 1
+   },
    "window": "Until about Sat 6 Feb 2027, when the 45-day findings are due; the contractor review runs 90 days (to about late March).",
    "happening": [
     "On Wed 23 Dec the US administration launched a two-track inquiry into American firms sending professional work abroad: findings on the economic impact are due in 45 days, and a separate 90-day review will look at whether federal contractors and subcontractors can be discouraged or prohibited from offshoring work (Reuters via KWSN, 24 Dec).",
@@ -111,7 +212,7 @@
     "Same day, Indian IT fell: Nifty IT -2.38% on 24 Dec, Tech Mahindra -3.61%, Wipro -2.64% (Marketcalls). Marketcalls attributes the fall to firm US inflation and Fed-hike fears, not to the review."
    ],
    "curiosity_gaps": [
-    "Two million people in India work at US companies' own centres. Washington has just asked, in writing, whether that should be discouraged. The answer is due in 45 days.",
+    "US companies run about 1,800 global capability centres employing an estimated 2 million people, and India's earn $98.4 billion a year. Washington has just asked, in writing, whether offshoring should be discouraged. The answer is due in 45 days.",
     "India's offshore centres reached their 2030 revenue target four years early. Is that exactly why the US is looking now?"
    ],
    "measured": [
@@ -119,14 +220,43 @@
     "vidIQ outliers (since 11 Dec): nothing on the review; the closest breakouts are job-anxiety reels."
    ],
    "others": [
-    {"who": "@ajax6.4 (Instagram, 126K)", "what": "'Is India heading for an economic shutdown?': job and real-estate anxiety, headlines as evidence", "views": "875.2K", "multiple": "60.7x", "date": "13 Dec", "url": "https://www.instagram.com/reel/Dg4xr3KOANY"},
-    {"who": "@beyond_code9 (Instagram, 8.5K)", "what": "'Google's US teams allegedly withholding critical projects' from the India team: screenshot commentary", "views": "108.9K", "multiple": "28.5x", "date": "18 Dec", "url": "https://www.instagram.com/reel/DhF-pJ7SC8J"},
-    {"who": "@rajat.talks.tech (Instagram, 55K)", "what": "'80 IIT offers revoked' by Accenture, Education Ministry asks why: talking head with headline", "views": "155.1K", "multiple": "4.4x", "date": "23 Dec", "url": "https://www.instagram.com/reel/DhTM3zwg8nc"}
+    {
+     "who": "@ajax6.4 (Instagram, 126K)",
+     "what": "'Is India heading for an economic shutdown?': job and real-estate anxiety, headlines as evidence",
+     "views": "875.2K",
+     "multiple": "60.7x",
+     "date": "13 Dec",
+     "url": "https://www.instagram.com/reel/Dg4xr3KOANY"
+    },
+    {
+     "who": "@beyond_code9 (Instagram, 8.5K)",
+     "what": "'Google's US teams allegedly withholding critical projects' from the India team: screenshot commentary",
+     "views": "108.9K",
+     "multiple": "28.5x",
+     "date": "18 Dec",
+     "url": "https://www.instagram.com/reel/DhF-pJ7SC8J"
+    },
+    {
+     "who": "@rajat.talks.tech (Instagram, 55K)",
+     "what": "'80 IIT offers revoked' by Accenture, Education Ministry asks why: talking head with headline",
+     "views": "155.1K",
+     "multiple": "4.4x",
+     "date": "23 Dec",
+     "url": "https://www.instagram.com/reel/DhTM3zwg8nc"
+    }
    ],
    "others_takeaway": "Reels on Indian tech jobs under US pressure are breaking out (61x, 28x), but nobody has made the inquiry itself, which is the official version of that fear, with a date on it.",
    "facts": [
-    {"text": "Two-track inquiry launched 23 Dec; 45-day findings; 90-day contractor review; Nasscom quotes; $98.4B FY26 (Nasscom-Zinnov), near the 2030 projection; ~1,800 GCCs, +27% in four years, ~2 million people.", "source": "Reuters via KWSN, 24 Dec 2026 (opened today)", "url": "https://kwsn.com/2026/12/24/indias-nasscom-urges-trumps-offshoring-review-to-include-broader-benefits-of-global-tech-operations/"},
-    {"text": "Nifty 25,280.40 (-0.96%); Nifty IT -2.38%; Tech Mahindra -3.61%, Wipro -2.64%; cause given: US inflation, Fed-hike fears, US 10-year above 5%.", "source": "Marketcalls post-market report, 24 Dec 2026 (opened today)", "url": "https://www.marketcalls.in/futures-and-options/post-market-report-24-december-2026.html"}
+    {
+     "text": "Two-track inquiry launched 23 Dec; 45-day findings; 90-day contractor review; Nasscom quotes; $98.4B FY26 (Nasscom-Zinnov), near the 2030 projection; ~1,800 GCCs, +27% in four years, ~2 million people.",
+     "source": "Reuters via KWSN, 24 Dec 2026 (opened today)",
+     "url": "https://kwsn.com/2026/12/24/indias-nasscom-urges-trumps-offshoring-review-to-include-broader-benefits-of-global-tech-operations/"
+    },
+    {
+     "text": "Nifty 25,280.40 (-0.96%); Nifty IT -2.38%; Tech Mahindra -3.61%, Wipro -2.64%; cause given: US inflation, Fed-hike fears, US 10-year above 5%.",
+     "source": "Marketcalls post-market report, 24 Dec 2026 (opened today)",
+     "url": "https://www.marketcalls.in/futures-and-options/post-market-report-24-december-2026.html"
+    }
    ],
    "watch_out": [
     "No politicians on screen (E16): tell it through the companies (TCS, Infosys, Wipro logos) and Nasscom, not the US president's face.",
@@ -137,10 +267,20 @@
   }
  ],
  "wire": [
-  {"text": "Carlsberg India listed on Thu 24 Dec at Rs 509 on NSE (+19.76% over the Rs 425 issue price) and Rs 510 on BSE, touched Rs 525; market value over Rs 29,000 crore; the IPO was 64.76x subscribed (Business Standard, BusinessToday, Free Press Journal headlines). The tracker retired it at its window; the listing-day reels (@charul.trades 1.6M at 347x before the issue) are done."},
-  {"text": "SIPs: more closed than opened for a second month: the November stoppage ratio was 102.52% (50.87 lakh stopped or matured, 49.62 lakh new); SIP money Rs 31,965 crore; equity fund inflows down 79% to Rs 6,929 crore (AMFI data, 10 Dec, via Angel One: context, 15 days old). The Ken asked on 22 Dec whether Indians will stick with SIPs through a third flat year in 2027: a fit for the plan's '2027' peg on 31 Dec once December data or a fresh source gives the headline number."},
-  {"text": "Christmas Eve sell-off: Sensex -786 to 82,179.20, Nifty -0.96% to 25,280.40; IT and FMCG each about -2% (Business Standard, Marketcalls). Markets reopen Mon 28 Dec."},
-  {"text": "Also seen, not graded: a bill to raise the FDI limit in state-run banks to 49% (Reuters, 24 Dec; trends.py HOT on YouTube, 596K in 48 h, minister-led, so no faces); NDTV's ex-CEO Rahul Narvekar arrested in a Rs 4 crore investment-fraud case (24 Dec; COLD); Quest Global filed for an IPO of up to $1.2 billion (Reuters, 24 Dec; COLD); gold about Rs 1.27 lakh per 10 g 24K (Groww, 24 Dec), price facts only."},
-  {"text": "Board: Vembu still HOT and rising (no new court step; 45-day bond deadline runs to early February); SpiceJet HOT but fading; Adani-Gangwal airline FLAT; Franklin Templeton FLAT, no new turn; PhonePe COLD; Carlsberg and the Anthropic index-debut story retired (Anthropic re-entered today as story 2). Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits used: 20 (four outlier searches)."}
+  {
+   "text": "Carlsberg India listed on Thu 24 Dec at Rs 509 on NSE (+19.76% over the Rs 425 issue price) and Rs 510 on BSE, touched Rs 525; market value over Rs 29,000 crore; the IPO was 64.76x subscribed (Business Standard, BusinessToday, Free Press Journal headlines). The tracker retired it at its window; the listing-day reels (@charul.trades 1.6M at 347x before the issue) are done."
+  },
+  {
+   "text": "SIPs: more closed than opened for a second month: the November stoppage ratio was 102.52% (50.87 lakh stopped or matured, 49.62 lakh new); SIP money Rs 31,965 crore; equity fund inflows down 79% to Rs 6,929 crore (AMFI data, 10 Dec, via Angel One: context, 15 days old). The Ken asked on 22 Dec whether Indians will stick with SIPs through a third flat year in 2027: a fit for the plan's '2027' peg on 31 Dec once December data or a fresh source gives the headline number."
+  },
+  {
+   "text": "Christmas Eve sell-off: Sensex -786 to 82,179.20, Nifty -0.96% to 25,280.40; IT and FMCG each about -2% (Business Standard, Marketcalls). Markets reopen Mon 28 Dec."
+  },
+  {
+   "text": "Also seen, not graded: a bill to raise the FDI limit in state-run banks to 49% (Reuters, 24 Dec; trends.py HOT on YouTube, 596K in 48 h, minister-led, so no faces); NDTV's ex-CEO Rahul Narvekar arrested in a Rs 4 crore investment-fraud case (24 Dec; COLD); Quest Global filed for an IPO of up to $1.2 billion (Reuters, 24 Dec; COLD); gold about Rs 1.27 lakh per 10 g 24K (Groww, 24 Dec), price facts only."
+  },
+  {
+   "text": "Board: Vembu still HOT and rising (no new court step; 45-day bond deadline runs to early February); SpiceJet HOT but fading; Adani-Gangwal airline FLAT; Franklin Templeton FLAT, no new turn; PhonePe COLD; Carlsberg and the Anthropic index-debut story retired (Anthropic re-entered today as story 2). Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits used: 20 (four outlier searches)."
+  }
  ]
 }
