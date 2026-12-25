@@ -13,7 +13,7 @@
    "tracker_id": "bank-of-maharashtra-cyber-heist",
    "lane": "Hot lane (tracked since 21 Dec; new turn: Bank of India freezes online transfers on 24 Dec). Carries B3 (a line worth sending) and B4 (split-screen opener: the bank logos on top)",
    "title": "Bank of India froze online transfers on Christmas Eve: the seventh cyber incident at an Indian bank or insurer in 11 days",
-   "label": "HOT: Google India trending 'banking cyber attack' (2,000+) today; YouTube 3.95M views this week on bank cyber attacks, best 28,828/hr",
+   "label": "HOT Google India trending 'banking cyber attack' (2,000+) today; YouTube 3.95M views this week on bank cyber attacks, best 28,828/hr",
    "score": {
     "total": 9,
     "momentum": 3,
@@ -104,7 +104,7 @@
    "tracker_id": "anthropic-record-2t",
    "lane": "Hot lane (new turn on the retired Nasdaq-100 story: record close on 24 Dec). Plan ride #1, the follow-up promised to E15's 12,700 viewers. Carries B3 and B4 (Claude logo and the price on top)",
    "title": "Anthropic closed at a record $157.05 on Christmas Eve: above the price index funds were made to pay, and worth over $2 trillion",
-   "label": "HOT: trends.py ('Anthropic stock' 39 of 100 news stories today; YouTube 11 videos this week, 223K views); no Indian finance reel on the stock's round trip",
+   "label": "HOT trends.py ('Anthropic stock' 39 of 100 news stories today; YouTube 11 videos this week, 223K views); no Indian finance reel on the stock's round trip",
    "score": {
     "total": 9,
     "momentum": 3,
@@ -195,7 +195,7 @@
    "tracker_id": "us-offshoring-review",
    "lane": "Deep lane (Reuters, 24 Dec; The Ken 23 Dec 'How much will AI shrink Indian IT?'). New. Carries B3",
    "title": "The US has opened a 45-day inquiry into American firms sending professional work abroad. India's offshore tech centres earned $98.4 billion last year",
-   "label": "COLD: no Indian news coverage counted yet (trends.py's HOT label was a false match on 'review'); no reel on it",
+   "label": "COLD no Indian news coverage counted yet (trends.py's HOT label was a false match on 'review'); no reel on it",
    "score": {
     "total": 6,
     "momentum": 0,

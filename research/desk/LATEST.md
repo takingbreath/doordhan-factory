@@ -8,7 +8,7 @@ Runner-up: 2: Anthropic (9/10, plan ride #1): record close of $157.05 on Christm
 
 ## 1. Bank of India froze online transfers on Christmas Eve: the seventh cyber incident at an Indian bank or insurer in 11 days
 
-Hot lane (tracked since 21 Dec; new turn: Bank of India freezes online transfers on 24 Dec). Carries B3 (a line worth sending) and B4 (split-screen opener: the bank logos on top) · HOT: Google India trending 'banking cyber attack' (2,000+) today; YouTube 3.95M views this week on bank cyber attacks, best 28,828/hr · **9/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `bank-of-maharashtra-cyber-heist`
+Hot lane (tracked since 21 Dec; new turn: Bank of India freezes online transfers on 24 Dec). Carries B3 (a line worth sending) and B4 (split-screen opener: the bank logos on top) · HOT Google India trending 'banking cyber attack' (2,000+) today; YouTube 3.95M views this week on bank cyber attacks, best 28,828/hr · **9/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `bank-of-maharashtra-cyber-heist`
 
 Window: Today to about Mon 28 Dec, while Bank of India's transfers stay frozen. Next peg: the restore, or a police or CERT-In finding that links the incidents.
 
@@ -53,7 +53,7 @@ _Everyone made the Bank of Maharashtra Rs 92 crore reel on 20 Dec, mostly as fea
 
 ## 2. Anthropic closed at a record $157.05 on Christmas Eve: above the price index funds were made to pay, and worth over $2 trillion
 
-Hot lane (new turn on the retired Nasdaq-100 story: record close on 24 Dec). Plan ride #1, the follow-up promised to E15's 12,700 viewers. Carries B3 and B4 (Claude logo and the price on top) · HOT: trends.py ('Anthropic stock' 39 of 100 news stories today; YouTube 11 videos this week, 223K views); no Indian finance reel on the stock's round trip · **9/10** (momentum 3/3, stake 1/1, shareability 1/2, gap 2/2, known name 2/2) · tracker id `anthropic-record-2t`
+Hot lane (new turn on the retired Nasdaq-100 story: record close on 24 Dec). Plan ride #1, the follow-up promised to E15's 12,700 viewers. Carries B3 and B4 (Claude logo and the price on top) · HOT trends.py ('Anthropic stock' 39 of 100 news stories today; YouTube 11 videos this week, 223K views); no Indian finance reel on the stock's round trip · **9/10** (momentum 3/3, stake 1/1, shareability 1/2, gap 2/2, known name 2/2) · tracker id `anthropic-record-2t`
 
 Window: To Mon 28 Dec (US markets shut today). Next peg: Mon 5 Jan, the first lock-up expiry, when 300 million-plus more shares can be sold.
 
@@ -98,7 +98,7 @@ _The 'funds forced to buy the top' reels went up on 22 Dec and are now wrong. No
 
 ## 3. The US has opened a 45-day inquiry into American firms sending professional work abroad. India's offshore tech centres earned $98.4 billion last year
 
-Deep lane (Reuters, 24 Dec; The Ken 23 Dec 'How much will AI shrink Indian IT?'). New. Carries B3 · COLD: no Indian news coverage counted yet (trends.py's HOT label was a false match on 'review'); no reel on it · **6/10** (momentum 0/3, stake 1/1, shareability 2/2, gap 2/2, known name 1/2) · tracker id `us-offshoring-review`
+Deep lane (Reuters, 24 Dec; The Ken 23 Dec 'How much will AI shrink Indian IT?'). New. Carries B3 · COLD no Indian news coverage counted yet (trends.py's HOT label was a false match on 'review'); no reel on it · **6/10** (momentum 0/3, stake 1/1, shareability 2/2, gap 2/2, known name 1/2) · tracker id `us-offshoring-review`
 
 Window: Until about Sat 6 Feb 2027, when the 45-day findings are due; the contractor review runs 90 days (to about late March).
 
