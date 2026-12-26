@@ -156,7 +156,7 @@ Full board: research/desk/TRACKER.md
 | Nifty's 10-year annual gain streak at risk; SIP stoppage over 100% (`nifty-streak-2026`) | - | new | 1 | active |
 
 ## Also on the wire
-- Board: Anthropic (7/10 today, FLAT) has no new turn since yesterday's record $157.05 close; US markets reopened Fri 26 Dec, next peg the Mon 5 Jan lock-up. Vembu divorce bond RISING but fading (no new court step); SpiceJet RISING but fading; Adani-Gangwal airline and Franklin Templeton FLAT; PhonePe COLD (second check, retire next); US offshoring inquiry COLD (deep lane, retires at its window).
+- Board: Anthropic (7/10 today, FLAT) has no new turn since yesterday's record $157.05 close; US markets were shut on 25 Dec and reopen Mon 28 Dec; next peg the 5 Jan lock-up expiry. Vembu divorce bond RISING but fading (no new court step); SpiceJet RISING but fading; Adani-Gangwal airline and Franklin Templeton FLAT; PhonePe COLD (second check, retire next); US offshoring inquiry COLD (deep lane, retires at its window).
 - Also seen, not graded: OYO shares up about 37% from the IPO price on 24 Dec after the parent began a Rs 2,500 crore debt repayment (Business Standard headline; COLD on trends.py); the Centre deferred the proposed 0.4% UPI MDR with no new date, Paytm, Pine Labs and MobiKwik fell up to 6% on 24 Dec (headlines); Central Bank of India's Rs 13.97 crore taken from its RBI settlement account in October via 187 transfers (Outlook Money, from search: an October fraud, reported only now); Pernod Ricard India confidentially filed for an IPO on 21 Dec, after Carlsberg India's listing at +19.76%.
 - Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits used this morning: 25 (four outlier searches and one YouTube search).
 
