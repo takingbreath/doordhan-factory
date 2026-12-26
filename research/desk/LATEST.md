@@ -1,140 +1,142 @@
-# Doordhan desk research — Fri 25 Dec 2026
+# Doordhan desk research — Sat 26 Dec 2026
 
-Session: https://claude.ai/code/session_01PasrAtvdnJTfe6jtUzuBTD
+Session: https://claude.ai/code/session_01PasrAsjhC4f4UD6TFtqdFY
 
-**Pick: story 1.** A new turn on a story that already broke out: on Christmas Eve Bank of India stopped all online fund transfers, payee additions and QR payments after customers' logins were suspected compromised, with no restore date. It is the seventh cyber incident at an Indian bank or insurer in 11 days (Kotak, Bank of Maharashtra's Rs 92.5 crore, Punjab & Sind, Indian Bank, CSB, SBI Life, Bank of India). 'banking cyber attack' is trending on Google India today (2,000+ searches) and the Bank of Maharashtra reels ran to 1.5-1.6M views, but nobody has told it as a wave. Markets are shut today (NSE and BSE closed for Christmas), so a non-market story suits the day.
+**Pick: story 1.** The bank cyber wave is still the hottest money story in India (a Hindi YouTube report on it did 1.11M views in 24 h; @abhishekkarofficial 1M and @praffulgarg 808K on 25 Dec), and today it has the question nobody has answered on screen: who pays when the bank itself is hacked? Six days from now, on 1 Jan, RBI's new fraud cover starts (85% of a loss up to Rs 50,000, capped at Rs 25,000, once in a lifetime). Every reel so far ends on safety tips; none has put the wave next to the new rule. Markets are shut today, so a non-market story suits the weekend.
 
-Runner-up: 2: Anthropic (9/10, plan ride #1): record close of $157.05 on Christmas Eve, above the $155.07 that index funds paid on entry. The round trip is now a profit, and the company is worth over $2 trillion. Next peg: Mon 5 Jan lock-up expiry. 3 (deep lane, 6/10): the US has opened a 45-day inquiry into American firms sending professional work abroad. India's offshore tech centres earned $98.4 billion in FY26.
+Runner-up: 2: the 1 Jan 2027 rule changes as a list made to be saved (6/10; HOT, but @scamalerts.india already did 4.5M at 125x with the same list). 3 (deep lane, 7/10): the Nifty's 10-year run of annual gains could end on Thursday: it is 3.25% below its 2025 close with four sessions left, and more SIPs closed than opened in October and November. Anthropic (7/10, tracked) has no new turn since yesterday's record close and stays on the board.
 
-## 1. Bank of India froze online transfers on Christmas Eve: the seventh cyber incident at an Indian bank or insurer in 11 days
+## 1. Seven Indian banks and insurers reported cyber incidents in 11 days. On 1 Jan, RBI's new rule starts deciding who pays
 
-Hot lane (tracked since 21 Dec; new turn: Bank of India freezes online transfers on 24 Dec). Carries B3 (a line worth sending) and B4 (split-screen opener: the bank logos on top) · HOT Google India trending 'banking cyber attack' (2,000+) today; YouTube 3.95M views this week on bank cyber attacks, best 28,828/hr · **9/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `bank-of-maharashtra-cyber-heist`
+Hot lane (tracked since 21 Dec; new turn: the wave meets RBI's 1 Jan fraud-compensation rule). Carries B3 (a line worth sending) and B4 (split-screen opener: the bank logos on top) · HOT YouTube 'bank cyber attack India' 1.53M views this week, best 46,429/hr (1.11M in 24 h); Bank of India news 8 of 12 this week came today · **9/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `bank-of-maharashtra-cyber-heist`
 
-Window: Today to about Mon 28 Dec, while Bank of India's transfers stay frozen. Next peg: the restore, or a police or CERT-In finding that links the incidents.
+Window: Now to Fri 1 Jan, when the new RBI fraud cover starts. Next pegs: Bank of India restoring transfers, or a police or CERT-In finding that links the incidents.
 
 ### What's happening
-- New since we last sent it: on Thu 24 Dec Bank of India told the exchanges it had detected an attempt in the transaction flow of its 'Universal Application' and that 'a few' customers' login credentials are suspected to be compromised (Clash Report, citing the filing and Mint).
-- It suspended fund transfers and beneficiary additions on retail internet banking, retail mobile banking and corporate internet banking, and paused QR payments. The Omni Neo app is view-only; Omni retail and corporate internet banking 'will stay unavailable until further notice'. No restore date. The bank says there is no material impact on operations or results.
-- It is Bank of India's third disclosure in six days: its Kenya mobile app was hit on 19 Dec and its Uganda subsidiary's mobile banking was suspended on 21 Dec. Bank of India held about Rs 10.4 lakh crore of deposits worldwide at end-September (Sulat, 25 Dec).
-- The run since 14 Dec (Sulat's table): Kotak Mahindra Bank, suspicious cloud activity (14 Dec, no loss found); Bank of Maharashtra, about Rs 92.5 crore moved in 1,113 transactions to 57 banks (19 Dec); Punjab & Sind Bank, an attempt (22 Dec); Indian Bank, bot traffic at internet banking (23 Dec); CSB Bank, unauthorised transactions in some accounts (24 Dec); SBI Life, a flood of requests from a few IP addresses, blocked (24 Dec); Bank of India (24 Dec). No bank or agency has linked them.
-- Bank of Maharashtra, for context: six people detained, Rs 14-15 crore frozen; the fraudsters tampered with the 'maker-checker' system and OTPs on corporate accounts (The Tribune, 22 Dec).
+- The wave (Sulat's timeline, reopened today): Kotak Mahindra Bank, suspicious cloud activity (14 Dec, no loss found); Bank of Maharashtra, about Rs 92.5 crore moved in 1,113 transactions to 57 other banks (disclosed 19 Dec, about Rs 13 crore frozen); Bank of India's Kenya app (19 Dec) and Uganda mobile banking (21 Dec); Punjab & Sind Bank, an attempt (22 Dec); Indian Bank, bot traffic (23 Dec, restored); CSB Bank, unauthorised transactions in some accounts (24 Dec, restored); SBI Life, a flood of requests, blocked (24 Dec); Bank of India, some customers' logins suspected compromised, transfers suspended (24 Dec).
+- Bank of India: online transfers, payee additions and QR payments are still suspended on retail, mobile and corporate banking. The bank has given no restore date (Sulat, 25 Dec; no restore reported in this morning's searches). It held about Rs 10.4 lakh crore of deposits worldwide at end-September.
+- New for the viewer: from Fri 1 Jan 2027, RBI's revised fraud rules start. An individual who loses up to Rs 50,000 in a digital banking fraud can get 85% of the net loss or Rs 25,000, whichever is lower, once in a lifetime, if they report it to the bank and to 1930 or the cybercrime portal within five calendar days. Customers who report a third-party breach within five calendar days (now three working days) get zero liability, and in a dispute the bank, not the customer, has to prove the customer was at fault. Complaint settlement drops from 90 days to 45 (Business Today, 23 Dec).
+- Separately, the RBI's turnaround rules already make banks pay Rs 100 a day, automatically, when a failed UPI transfer isn't reversed by the next day (in force since 2019; widely re-reported on 24-25 Dec as new, which it isn't).
 
 ### The curiosity gap
-- Seven incidents at seven financial firms in eleven days. Is it one gang, or did everyone just start disclosing at once? Nobody official has said.
-- A bank holding Rs 10.4 lakh crore of deposits turned its app read-only on Christmas Eve and won't say when transfers come back, or how many customers are affected.
-- Bank of Maharashtra's Rs 92.5 crore went out in 1,113 transactions to 57 banks. How does that much money leave a bank before anyone notices? A customer spotted a Rs 4.5 lakh debit first.
+- Seven financial firms in eleven days, and the bank of a viewer's parents may be one of them. If the bank's own system was breached, is the customer's money the bank's problem or the customer's?
+- The new cover pays at most Rs 25,000, once in your life, and only if you report within five days. Most viewers think the bank simply refunds everything.
+- Bank of India turned its app read-only on Christmas Eve and still hasn't said when transfers come back.
 
 ### How hot it is
-- Google Trends India, top searches right now: 'banking cyber attack' 2,000+; 'बैंक ऑफ़ इंडिया' 200+.
-- trends.py 'Bank of India cyber attack': HOT (YouTube 12 videos this week, 3.95M views, best 28,828/hr: a Bengali news report on attacks on several banks, 2.08M views in 72 h). The tracker's 'Bank of Maharashtra fraud' reading: HOT, rising (news 3 today of 33; YouTube 4.6M views, best 20,952/hr).
-- vidIQ outliers (since 11 Dec): the Bank of Maharashtra reels broke out on 20 Dec; on Bank of India only one small creator so far.
+- trends.py 'bank cyber attack India': HOT (YouTube 3 videos this week, 1,534,766 views, best 46,429/hr: 'Bank of India Under Attack: 6 Indian Banks Hit in 1 Month', 1.11M views in 24 h). 'Bank of India cyber': news 8 today of 12 this week (67% today).
+- trends.py 'RBI fraud compensation 25000': YouTube 6 videos this week, 143,412 views (best 2,983/hr), but the Hindi Shorts on the rule are small: the biggest Hindi one, 2,446 views (YouTube search, Shorts, IN, since 15 Dec).
+- Tracker check: 'Bank of Maharashtra fraud' FLAT, fading (news 3 of 32; YouTube 4.1M views this week, best 17,670/hr).
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@noidawalatrader_ (Instagram, 7.9K)](https://www.instagram.com/reel/DhV0FEDID0y) | 'BREAKING: Bank of India suspends online transactions': talking head with a summary box | 97.4K | 34.4x | 24 Dec |
-| [@cryptowalaindia (Instagram, 810K)](https://www.instagram.com/reel/DhKRVoWFtVa) | 'Rs 92 crore stolen from a bank in just 4 days': split screen, the amount on top, creator below | 1.6M | 3.5x | 20 Dec |
-| [@abhishekkarofficial (Instagram, 3.9M)](https://www.instagram.com/reel/DhJ4WlJtuQ9) | 'Banks mein paise safe nahi?': single-shot talking head, fear question as the hook, safety tips | 1.5M | 3.3x | 20 Dec |
-| [@stocks2wealth (Instagram, 53.5K)](https://www.instagram.com/reel/DhKs_EIB2rd) | '1,113 transactions, 57 accounts: how hackers stole 92 crores': stats on screen, step-by-step mechanism | 224.5K | 14.1x | 20 Dec |
+| [@abhishekkarofficial (Instagram, 3.9M)](https://www.instagram.com/reel/DhW06EgvYkX) | 'Banks mein paisa safe hai? Another cyberattack': talking head, fear question, list of tips | 1M | 2.3x | 25 Dec |
+| [@praffulgarg (Instagram, 2.5M)](https://www.instagram.com/reel/DhXvg0WvVDX) | 'Four Indian banks reported incidents within a week': split screen, server-room B-roll on top, creator below, the dates, then a tip | 808K | 1.1x | 25 Dec |
+| [@abpnewstv (Instagram, 6.6M)](https://www.instagram.com/reel/DhYVYlpATOS) | '12 days, cyber attacks at 6 banks': anchor with a banner, safety tips | 380K | 2.0x | 25 Dec |
+| [@mystockmoney (Instagram, 22.4K)](https://www.instagram.com/reel/DhXAHDRP4Fk) | 'Balance is showing, but not Rs 1 will transfer': faceless list of six banks with dates, then the new RBI compensation rule | 78.4K | 30.4x | 25 Dec |
+| [Money Purse (YouTube Shorts, Telugu, 2.1M subs)](https://www.youtube.com/watch?v=dB9AtdnOtWc) | '3 changes from 1 Jan, Rs 25,000 refund': SMS alerts, SIM binding and the fraud cover | 115.7K | 1.8x | 23 Dec |
 
-_Everyone made the Bank of Maharashtra Rs 92 crore reel on 20 Dec, mostly as fear plus safety tips. Nobody has stacked the wave (seven firms in 11 days) or told the Bank of India freeze beyond one small breaking-news reel._
+_The big accounts all made the wave as fear plus safety tips on 25 Dec. Only one small faceless account (@mystockmoney, 30x) tied it to the new compensation rule, and it broke out. Nobody has asked the plain question in frame one: if the bank is hacked, who pays you, and how much?_
 
 ### Facts and sources
-- Bank of India filing 24 Dec: attempt in the Universal Application's transaction flow; a few customers' credentials suspected compromised; transfers, beneficiary additions and QR payments suspended on retail, mobile and corporate banking; Omni Neo view-only; no timeline; no material impact; Uganda subsidiary and Kenya app suspended earlier; SBI Life blocked IPs in a separate filing. — [Clash Report, 24 Dec 2026, citing the filing, Mint and The Hindu (opened today)](https://clashreport.com/world/articles/bank-of-india-halts-online-transfers-after-attempted-cyber-incident-96uv8ra3ao9)
-- Timeline of seven incidents 14-24 Dec (Kotak, Bank of Maharashtra Rs 92.5 cr / 1,113 transactions / 57 banks, Punjab & Sind, Indian Bank, CSB, SBI Life, Bank of India); Bank of India's third disclosure in six days; deposits Rs 10.4 trillion at end-September (provisional); no one has linked the incidents. — [Sulat, 25 Dec 2026 (opened today)](https://news.sulat.com/2026/12/25/bank-of-india-cyber-attack/)
-- Bank of Maharashtra: six detained, Rs 14-15 crore frozen, multi-agency probe; maker-checker and OTP tampering. — [The Tribune, 22 Dec 2026 (from search; tracked since 21 Dec)](https://www.tribuneindia.com/news/india/rs-92-crore-bom-fraud-six-detained-rs-14-15-crore-frozen-multi-agency-probe-on)
+- Timeline of seven incidents 14-24 Dec; Bank of Maharashtra Rs 92.5 crore in 1,113 transactions to 57 banks, about Rs 13 crore frozen; Bank of India deposits Rs 10.4 trillion and loans Rs 8.5 trillion at end-September (provisional); no restore date from Bank of India; Kotak, Indian Bank and CSB restored. — [Sulat, 25 Dec 2026 (reopened today)](https://news.sulat.com/2026/12/25/bank-of-india-cyber-attack/)
+- From 1 Jan 2027: 85% of net loss or Rs 25,000, whichever is lower, for individual losses up to Rs 50,000; once in a lifetime; report to the bank and 1930 or the portal within five calendar days; zero liability for third-party breaches reported within five calendar days (now three working days); bank must prove customer liability; complaint settlement 45 days (90 now). — [Business Today, 23 Dec 2026 (opened today)](https://www.businesstoday.in/personal-finance/story/rbi-rules-2027-from-rs25000-fraud-compensation-to-fd-rates-9-banking-changes-you-should-know-575368-2026-12-23)
+- Bank of India filing 24 Dec: transfers, beneficiary additions and QR payments suspended; Omni Neo view-only; no timeline; no material impact. — [Clash Report, 24 Dec 2026, citing the filing (opened 25 Dec)](https://clashreport.com/world/articles/bank-of-india-halts-online-transfers-after-attempted-cyber-incident-96uv8ra3ao9)
+- Failed UPI transfer not reversed by T+1: Rs 100 a day, paid automatically (RBI turnaround-time circular, 2019). — [RBI, Harmonisation of TAT and customer compensation (from search; context, not new)](https://www.rbi.org.in/scripts/NotificationUser.aspx?Id=11693)
 
 ### Watch out
-- The Kotak, Indian Bank and CSB Bank entries come from Sulat's table only; a search found no other report of the CSB or Indian Bank incidents. Check the exchange filings before naming those three on screen, or say 'at least four' (Bank of Maharashtra, Punjab & Sind, SBI Life, Bank of India are each in more than one report).
-- No bank has said money left any Bank of India account. Say 'transfers frozen', not 'money stolen', for Bank of India.
-- Frozen amount at Bank of Maharashtra differs: Rs 14-15 crore (PTI via Tribune) vs about Rs 13 crore (Sulat). Use the newest, say which.
-- Safety tips are what every other reel did; the stake is the wave itself.
+- The Rs 25,000 cover is for an individual's own digital fraud loss (a scam, a stolen OTP). None of the seven banks has said any retail customer lost money; Bank of Maharashtra's Rs 92.5 crore came mostly from a government road agency's account and the bank has said it put it back. Don't imply Bank of India customers lost money.
+- The cover applies to frauds from 1 Jan 2027 for one year (a pilot), not to anything that happened in December.
+- Who funds it: secondary sources split it differently (RBI most of it, the banks the rest); the Business Today page doesn't say. Leave the split out unless it is checked against the RBI directions.
+- The Rs 100-a-day failed-UPI rule dates from 2019. Several outlets ran it on 24-25 Dec as new; don't present it as new.
+- Kotak, Indian Bank and CSB entries rest on Sulat's table plus a CSB report in Business Standard (24 Dec headline); fine to say 'at least seven' only with that caveat.
 
-## 2. Anthropic closed at a record $157.05 on Christmas Eve: above the price index funds were made to pay, and worth over $2 trillion
+## 2. What changes for your money on 1 Jan 2027: no SMS for small UPI payments, SIM-locked WhatsApp, and a once-in-a-lifetime fraud refund
 
-Hot lane (new turn on the retired Nasdaq-100 story: record close on 24 Dec). Plan ride #1, the follow-up promised to E15's 12,700 viewers. Carries B3 and B4 (Claude logo and the price on top) · HOT trends.py ('Anthropic stock' 39 of 100 news stories today; YouTube 11 videos this week, 223K views); no Indian finance reel on the stock's round trip · **9/10** (momentum 3/3, stake 1/1, shareability 1/2, gap 2/2, known name 2/2) · tracker id `anthropic-record-2t`
+Hot lane (new). The strategist's 'a list made to be saved' and the '2027' peg. Carries B4 (the date '1 JAN' and the bank or app logos on top) · HOT YouTube 'new rules 1 January 2027' 5.1M views this week, best 66,001/hr (a Hindi '8 big RBI changes' video, 1.58M in 24 h) · **6/10** (momentum 3/3, stake 0/1, shareability 2/2, gap 0/2, known name 1/2) · tracker id `jan-1-2027-rules`
 
-Window: To Mon 28 Dec (US markets shut today). Next peg: Mon 5 Jan, the first lock-up expiry, when 300 million-plus more shares can be sold.
+Window: Post by Thu 31 Dec; it dies on 1 Jan.
 
 ### What's happening
-- On Thu 24 Dec, a shortened Christmas Eve session, Anthropic (NASDAQ: ANT) closed at a record $157.05, up $4.14 (+2.71%); the day's range was $154.52-161.87. Volume was 103.8 million shares, about 54% below its three-month average. Its market value is above $2 trillion (Motley Fool, PrimeXBT).
-- The week: index funds bought it on entry to the Nasdaq-100 at the 18 Dec record close of $155.07. It fell 4% on Mon 21 Dec and 7% on Tue 22 Dec (the day METR published its reviews of Anthropic's AI agents, and Elon Musk posted 'Doesn't sound like the humans are fully in control'), then rose 11% on Wed 23 Dec to $152.91 (24/7 Wall St). Christmas Eve took it past the funds' entry price.
-- Reasons given: renewed AI interest and the Claude Opus 5.6 and Sonnet 5.6 launch at unchanged usage prices. Customers spending $100,000+ a year: over 11,900 in September against about 950 a year earlier. Annualised revenue run rate about $81 billion in October; third-quarter operating loss $567 million (Motley Fool).
-- The SpaceX link: per the IPO filing, Anthropic agreed to spend up to $120.5 billion with SpaceX's AI unit for computing, about $3 billion a month once all capacity is delivered (24/7 Wall St).
-- Context from earlier desks: IPO priced at $83 in November; the Motley Fool puts the rise since the IPO at about 62% (likely from the first trade, not the $83 offer price).
+- SMS alerts: from 1 Jan, banks no longer have to send an SMS for electronic transactions of Rs 500 or less; SMS stays mandatory above Rs 500, and email alerts continue for every transaction if an email is registered. HDFC Bank stops SMS for UPI payments of Rs 500 or less from 1 Jan, ICICI Bank from 7 Jan, Axis Bank from 15 Jan; SBI, Kotak, IndusInd and Canara are revising theirs. Banks can't charge for mandatory alerts (Business Today, 22 Dec).
+- SIM binding: from 1 Jan, new WhatsApp, Telegram and Signal accounts must be tied to the SIM in the phone. Existing accounts aren't logged out at once; apps check for the registered SIM and may log users out later after reminders. WhatsApp Web keeps working while the linked phone has the SIM (DoT, confirmed 12 Dec; Digit, 13 Dec).
+- Fraud cover: 85% of a digital fraud loss up to Rs 50,000, capped at Rs 25,000, once in a lifetime, if reported within five calendar days (Business Today, 23 Dec). Story 1 uses the same rule.
+- Also in the year-end lists: ATM limits (five free own-bank withdrawals a month), uniform FD rates across branches (since 1 Oct), e-mandate controls (Business Today, 23 Dec).
 
 ### The curiosity gap
-- A week ago every reel said index funds were forced to buy the top. On Christmas Eve the stock closed above that 'top'. Who was right?
-- Musk said humans aren't in control of Anthropic's agents, the stock fell 7%, and Anthropic pays Musk's SpaceX about $3 billion a month. Then it hit a record.
-- On 5 Jan, 300 million-plus shares held by insiders can be sold for the first time. What happens to a $2 trillion stock when they can?
+- Your bank may stop telling you about a Rs 499 debit from next week, just as scams get smaller and more frequent. Which banks, and from when?
+- WhatsApp on a phone without the registered SIM: will it stop working on 1 Jan? (No, not at once; that's the misunderstanding to clear up.)
 
 ### How hot it is
-- trends.py 'Anthropic stock': HOT (news 39 today of 100 this week; YouTube 11 videos this week, 5 in the last 24 h, 222,962 views, best 3,637/hr).
-- vidIQ outliers (since 11 Dec): US creators only on the stock; Indian reels on Anthropic are about using Claude.
+- trends.py 'new rules 1 January 2027': HOT (YouTube 17 videos this week, 9 in the last 24 h, 5,102,736 views, best 66,001/hr).
+- vidIQ Instagram outliers since 12 Dec: five list or rule reels on this, 133K to 4.5M.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@darrenfrancisnews (TikTok, 110K)](https://www.tiktok.com/@darrenfrancisnews/video/7722096069596794142) | 'Anthropic immediately crashes after retirement funds were forced to buy in': talking head, breaking-news caption | 218.6K | 3.4x | 22 Dec |
-| [@mordy.invests (TikTok, 121K)](https://www.tiktok.com/@mordy.invests/video/7720758651513851149) | 'Is Anthropic the next Palantir?': green-screen chart above the creator, on his own short position | 161.2K | 7.0x | 18 Dec |
-| [@portfolio_growth (TikTok, 5K)](https://www.tiktok.com/@portfolio_growth/video/7720930757878877463) | 'Anthropic is up 110% in 3 weeks!': talking head circle over the chart | 71.9K | 9.3x | 19 Dec |
-| [@tradewithkiru (Instagram, 86K)](https://www.instagram.com/reel/DhQDreQA4zr) | 'NSE analysis, just by asking AI' (using Claude): split screen with screen recordings | 144.3K | 3.7x | 22 Dec |
+| [@scamalerts.india (Instagram, 21.3K)](https://www.instagram.com/reel/DhF9fU-RCdT) | '7 big rules change from 1 Jan 2027: UPI SMS, WhatsApp SIM binding, Rs 25,000 fraud compensation': faceless slides with a hand-drawn list | 4.5M | 125.1x | 18 Dec |
+| [@pushkarrajthakur (Instagram, 2.9M)](https://www.instagram.com/reel/Dg4ejWICWeb) | 'UPI rules changing from 1st January': talking head with overlays, the SMS rule | 2.6M | 7.2x | 13 Dec |
+| [@ca_shivani_jha (Instagram, 164.5K)](https://www.instagram.com/reel/DhKW85RTiiJ) | 'Banking rules changes': five items with icons, 93 s, recap screen to screenshot | 372K | 12.8x | 20 Dec |
+| [@tazakhabhar.in (Instagram, 348K)](https://www.instagram.com/reel/Dg2u1KjoYFi) | 'No more SMS alerts for UPI payments up to Rs 500?': talking head, B-roll | 152K | 12.1x | 12 Dec |
 
-_The 'funds forced to buy the top' reels went up on 22 Dec and are now wrong. Nobody has posted the ending: the stock closed above that price two days later._
+_The list is already one of the month's biggest money reels (4.5M at 125x), so the plain list is taken. What's missing: a version under 30 s, or one that says which banks start when (HDFC 1 Jan, ICICI 7 Jan, Axis 15 Jan)._
 
 ### Facts and sources
-- Close $157.05, +$4.14 (+2.71%), 24 Dec; range $154.52-161.87; volume 103.8M (~54% below 3-month avg 226.4M); market cap $2.04T; Opus 5.6 and Sonnet 5.6; $100K+ customers 11,900 vs ~950; run rate ~$81B (Oct); Q3 operating loss $567M; ~62% since IPO. — [The Motley Fool, 24 Dec 2026 (opened today)](https://www.fool.com/coverage/stock-market-today/2026/12/24/stock-market-today-dec-24-anthropic-stock-hits-record-high-putting-its-usd2-trillion-valuation-in-focus/)
-- Record close $157.05, value above $2 trillion; reasons: AI interest, new models at unchanged prices. — [PrimeXBT, 24 Dec 2026 (opened today)](https://primexbt.com/news/anthropic-stock-closes-at-record-157-05-as-valuation-tops-2-trillion/)
-- Record close $155.07 on 18 Dec; -4% Mon 21, -7% Tue 22 (METR reports), +11% Wed 23 to $152.91, ~$200B added; Musk's post 22 Dec; SpaceX compute up to $120.5B, ~$3B a month, per the IPO filing. — [24/7 Wall St., 24 Dec 2026 (opened today)](https://247wallst.com/investing/2026/12/24/elon-musk-just-said-doesnt-sound-like-the-humans-are-fully-in-control-about-anthropics-ai-agents-the-stock-added-200-billion-the-next-day-and-anthropic-has-agreed-to-pay-his-spacex-about-3/)
+- SMS optional for transactions of Rs 500 or less from 1 Jan 2027; mandatory above; email continues; HDFC 1 Jan, ICICI 7 Jan, Axis 15 Jan; no charge for mandatory alerts. — [Business Today, 22 Dec 2026 (opened today)](https://www.businesstoday.in/india/story/making-small-upi-payments-your-bank-may-stop-sending-sms-alerts-from-january-heres-why-574883-2026-12-22)
+- SIM binding for new WhatsApp, Telegram and Signal accounts from 1 Jan 2027 (DoT confirmed 12 Dec); existing accounts checked in-app, not logged out at once; WhatsApp Web works while the linked phone has the SIM. — [Digit, 13 Dec 2026 (opened today)](https://www.digit.in/news/general/whatsapp-telegram-and-signal-to-mandate-sim-binding-for-new-accounts-from-jan-1-here-is-what-users-should-know.html/amp/)
+- Fraud cover, ATM limits, uniform FD rates, e-mandate rules. — [Business Today, 23 Dec 2026 (opened today)](https://www.businesstoday.in/personal-finance/story/rbi-rules-2027-from-rs25000-fraud-compensation-to-fd-rates-9-banking-changes-you-should-know-575368-2026-12-23)
 
 ### Watch out
-- The Motley Fool's quote box is stamped 1:15 pm ET, the early close; both pages call $157.05 the record close.
-- Wednesday's close: $152.91 (24/7 Wall St.) vs $152.89 (GuruFocus, yesterday's desk). Differences of 2 cents; use $152.9.
-- Since-IPO gain: 62% (Motley Fool) vs about 89% above the $83 offer price. Say which base.
-- No buy, hold or sell call, no price target, no chart with price levels (the SEBI price-data rule).
-- Musk is a real person: his post only as written, never words in his mouth.
+- Stake scores 0: these are everyday banking chores, which the grading rule (Akhilesh, 2026-09-26) scores 0 however hot.
+- Overlaps story 1 on the fraud cover; making both would repeat it.
+- The SMS rule makes alerts optional, it doesn't ban them; each bank decides and dates differ.
+- WhatsApp does not 'stop working' on 1 Jan; several viral reels imply it does.
 
-## 3. The US has opened a 45-day inquiry into American firms sending professional work abroad. India's offshore tech centres earned $98.4 billion last year
+## 3. The Nifty has gone up every calendar year for 10 years. With four sessions left, 2026 is 3.25% in the red, and more SIPs are closing than opening
 
-Deep lane (Reuters, 24 Dec; The Ken 23 Dec 'How much will AI shrink Indian IT?'). New. Carries B3 · COLD no Indian news coverage counted yet (trends.py's HOT label was a false match on 'review'); no reel on it · **6/10** (momentum 0/3, stake 1/1, shareability 2/2, gap 2/2, known name 1/2) · tracker id `us-offshoring-review`
+Deep lane (The Ken, 22 Dec: 'Indians stuck with their SIPs through two flat years. Will they do it for a third in 2027?'; via The Ken). Carries the plan's '2027' / 31 Dec peg and B4 (the Nifty's 10 green years on top) · FLAT News quiet on the streak itself; YouTube '2027 investing' 265K this week, best 5,449/hr · **7/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 1/2) · tracker id `nifty-streak-2026`
 
-Window: Until about Sat 6 Feb 2027, when the 45-day findings are due; the contractor review runs 90 days (to about late March).
+Window: Mon 28 to Thu 31 Dec (the year's last session); the answer is known on the 31st.
 
 ### What's happening
-- On Wed 23 Dec the US administration launched a two-track inquiry into American firms sending professional work abroad: findings on the economic impact are due in 45 days, and a separate 90-day review will look at whether federal contractors and subcontractors can be discouraged or prohibited from offshoring work (Reuters via KWSN, 24 Dec).
-- Nasscom replied on Thu 24 Dec that the review should weigh 'the broader economic benefits of global technology operations', and that 'job gains in one country do not have to mean job losses in another'.
-- The numbers in play: India's offshore technology centres earned $98.4 billion in FY26, near the level once projected for 2030 (Nasscom and Zinnov). US corporations run nearly 1,800 global capability centres, up about 27% in four years, employing an estimated 2 million people.
-- Same day, Indian IT fell: Nifty IT -2.38% on 24 Dec, Tech Mahindra -3.61%, Wipro -2.64% (Marketcalls). Marketcalls attributes the fall to firm US inflation and Fed-hike fears, not to the review.
+- The Nifty 50 closed 2025 at 26,129.60, up about 10.5% for the year: its tenth straight year of gains (Paytm Money). It closed at 25,280.40 on Thu 24 Dec, 3.25% below that (Business Standard, via yesterday's desk). Markets reopen Mon 28 Dec; to finish 2026 in the green it needs about 3.4% in four sessions.
+- On 14 Dec, when the index was down about 1% for the year, Business Today wrote that an 11th straight year of gains would be a run seen once before among major markets: Japan's Nikkei rose 12 years in a row, 1978 to 1989 (it climbed from 4,865 to 38,915).
+- Meanwhile SIP investors are thinning: in November 50.87 lakh SIPs stopped or matured against 49.62 lakh new ones (stoppage ratio 102.52%), after 116.65% in October. SIP money still came in at Rs 31,965 crore (Upstox, AMFI data).
+- The Ken's 22 Dec piece frames it as a test of patience after two flat years. The headline and these public numbers only; the paywalled text isn't used.
 
 ### The curiosity gap
-- US companies run about 1,800 global capability centres employing an estimated 2 million people, and India's earn $98.4 billion a year. Washington has just asked, in writing, whether offshoring should be discouraged. The answer is due in 45 days.
-- India's offshore centres reached their 2030 revenue target four years early. Is that exactly why the US is looking now?
+- Everyone 'knows' the market goes up every year. It actually has for ten years straight, and the streak can break this week.
+- More people stopped their SIPs than started one, two months in a row, while the money coming in still looks like a record. Who is leaving?
 
 ### How hot it is
-- trends.py 'offshoring review Indian IT': no news counted in Google News India this week; YouTube 3 videos, 214 views. Story is in the international wire (Reuters), not yet in Indian feeds.
-- vidIQ outliers (since 11 Dec): nothing on the review; the closest breakouts are job-anxiety reels.
+- trends.py 'Nifty 2026 return': YouTube 5 videos this week, 265,009 views, best 5,449/hr ('5 great investment opportunities for 2027', 261K in 48 h); 'SIP returns 2026': best 5,719/hr ('99% of SIP investors make these mistakes', 137K in 24 h).
+- vidIQ Instagram outliers since 1 Dec on SIPs and 2027: SIP-math and '2027' reels (@investbyvinayak 105.5K at 14.6x), none on the streak or the stoppage ratio.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@ajax6.4 (Instagram, 126K)](https://www.instagram.com/reel/Dg4xr3KOANY) | 'Is India heading for an economic shutdown?': job and real-estate anxiety, headlines as evidence | 875.2K | 60.7x | 13 Dec |
-| [@beyond_code9 (Instagram, 8.5K)](https://www.instagram.com/reel/DhF-pJ7SC8J) | 'Google's US teams allegedly withholding critical projects' from the India team: screenshot commentary | 108.9K | 28.5x | 18 Dec |
-| [@rajat.talks.tech (Instagram, 55K)](https://www.instagram.com/reel/DhTM3zwg8nc) | '80 IIT offers revoked' by Accenture, Education Ministry asks why: talking head with headline | 155.1K | 4.4x | 23 Dec |
+| [@investbyvinayak (Instagram, 23.1K)](https://www.instagram.com/reel/Dg7poyfScRk) | '2 mutual funds I'm bullish on for 2027': talking head with data screens | 105.5K | 14.6x | 14 Dec |
+| [@akkisadvice (Instagram)](https://www.instagram.com/reel/DhQMnQlylZz) | 'Better option than SIP?': inflation and tax reality check, split screen | 39.3K | 26.8x | 22 Dec |
+| [@abhishek.onfinance (Instagram, 101.6K)](https://www.instagram.com/reel/Dgz9UQHI8rb) | 'Poor mindset vs rich mindset': step-up SIP debate, one creator in two roles | 1.2M | 1.2x | 11 Dec |
 
-_Reels on Indian tech jobs under US pressure are breaking out (61x, 28x), but nobody has made the inquiry itself, which is the official version of that fear, with a date on it._
+_SIP reels are all evergreen maths or fund picks. Nobody has made the streak, or the 'more SIPs closing than opening' number, and both have a date this week._
 
 ### Facts and sources
-- Two-track inquiry launched 23 Dec; 45-day findings; 90-day contractor review; Nasscom quotes; $98.4B FY26 (Nasscom-Zinnov), near the 2030 projection; ~1,800 GCCs, +27% in four years, ~2 million people. — [Reuters via KWSN, 24 Dec 2026 (opened today)](https://kwsn.com/2026/12/24/indias-nasscom-urges-trumps-offshoring-review-to-include-broader-benefits-of-global-tech-operations/)
-- Nifty 25,280.40 (-0.96%); Nifty IT -2.38%; Tech Mahindra -3.61%, Wipro -2.64%; cause given: US inflation, Fed-hike fears, US 10-year above 5%. — [Marketcalls post-market report, 24 Dec 2026 (opened today)](https://www.marketcalls.in/futures-and-options/post-market-report-24-december-2026.html)
+- Nifty closed 2025 at 26,129.60, +0.74% on the day, about 10.5% for the year, its tenth consecutive year of positive annual returns. — [Paytm Money, 31 Dec 2025 (opened today; context for the base)](https://www.paytmmoney.com/blog/kotak-bank-ongc-reliance-shine-in-year-end-rally-as-nifty-wraps-up-2025-on-a-strong-note/)
+- Nifty and Sensex down about 1% for 2026 as of 14 Dec, eyeing an 11th consecutive year of gains; Nikkei 225 rose 12 straight years, 1978-1989, 4,865 to 38,915. — [Business Today, 14 Dec 2026 (opened today; the URL says '12th year', the text says 11th)](https://www.businesstoday.in/markets/stocks/story/nifty-sensex-eye-12th-year-of-gains-first-since-nikkei-in-1980s-whats-next-573160-2026-12-14)
+- Nifty -0.96% to 25,280.40 and Sensex -786 to 82,179.20 on Thu 24 Dec, from 25,526 and 82,965.33 on 23 Dec (Business Today, 23 Dec, opened today). — [Business Today, 23 Dec 2026 (opened today) for the 23 Dec close; the 24 Dec close is Business Standard's, read by yesterday's desk](https://www.businesstoday.in/markets/stocks/story/bt-closing-bell-sensex-nifty-settle-with-mild-gains-after-two-day-fall-what-lies-ahead-for-d-street-575354-2026-12-23)
+- November 2026: stoppage ratio 102.52% (October 116.65%); 49.62 lakh new SIPs, 50.87 lakh stopped or matured; SIP inflows Rs 31,965 crore; contributing accounts 998.92 lakh. — [Upstox, 14 Dec 2026 (AMFI data; opened today)](https://upstox.com/news/personal-finance/mutual-funds/why-mutual-fund-sip-stoppage-ratio-stayed-over-100-despite-drop-in-discontinued-plans-in-november/article-204985/)
+- The Ken, 22 Dec: 'Indians stuck with their SIPs through two flat years. Will they do it for a third in 2027?' (headline only, paywalled). — [The Ken via deep_leads.py](https://the-ken.com/)
 
 ### Watch out
-- No politicians on screen (E16): tell it through the companies (TCS, Infosys, Wipro logos) and Nasscom, not the US president's face.
-- Don't link the 24 Dec IT fall to the review; the market report gives other causes.
-- The 2 million figure is for US firms' centres worldwide as reported, attributed to 'US data'; the Reuters copy does not say how many are in India. Don't say '2 million Indian jobs'.
-- One report says a presidential memorandum was signed; the Reuters copy we opened says only 'launched a two-track inquiry'. Use the Reuters wording.
+- 'Two flat years' is The Ken's framing: calendar 2025 was +10.5%; the flat stretch is FY26 (Nifty -4 to -5%, sources differ) and 2026 to date. Say which period you mean.
+- 'Stopped or matured' includes SIPs that simply finished their term; the stoppage ratio isn't the same as people quitting.
+- Index facts only: no forecast of whether it ends green, no buy or sell call, no price chart or levels as a call.
+- The 24 Dec close comes from Business Standard as read yesterday; recheck the 31 Dec close before posting anything after it.
 
 ## Stories we're tracking
 
@@ -142,25 +144,25 @@ Full board: research/desk/TRACKER.md
 
 | Story | Now | Direction | Day | Status |
 |---|---|---|---|---|
-| PhonePe's first profit ahead of its Rs 12,000 crore IPO (`phonepe-first-profit`) | COLD | steady | 13 | active |
-| Adani in talks with IndiGo co-founder Gangwal on a new airline (`adani-gangwal-airline`) | FLAT | steady | 8 | active |
-| Cow Group's SpiceJet bid (Rs 540 cr now, ~Rs 30,000 cr later); crew told to look elsewhere (`spicejet-cow-group`) | HOT | fading | 6 | active |
-| Bank of Maharashtra Rs 92.5 crore cyber heist (`bank-of-maharashtra-cyber-heist`) | HOT | rising | 5 | active |
-| Sridhar Vembu loses appeal: $1.7 bn (~Rs 15,702 cr) divorce bond upheld (`vembu-divorce-bond`) | HOT | rising | 4 | active |
-| SAT sets aside SEBI's Rs 512.5 cr Franklin Templeton refund order (`franklin-templeton-sat-refund`) | FLAT | new | 2 | active |
-| Anthropic record close $157.05, above index-entry price; >$2 trillion (`anthropic-record-2t`) | - | new | 1 | active |
-| US 45-day inquiry into offshoring of professional work; India offshore centres $98.4 bn (`us-offshoring-review`) | - | new | 1 | active |
+| PhonePe's first profit ahead of its Rs 12,000 crore IPO (`phonepe-first-profit`) | COLD | rising | 14 | active |
+| Adani in talks with IndiGo co-founder Gangwal on a new airline (`adani-gangwal-airline`) | FLAT | fading | 9 | active |
+| Cow Group's SpiceJet bid (Rs 540 cr now, ~Rs 30,000 cr later); crew told to look elsewhere (`spicejet-cow-group`) | RISING | fading | 7 | active |
+| Bank of Maharashtra Rs 92.5 crore cyber heist (`bank-of-maharashtra-cyber-heist`) | FLAT | fading | 6 | active |
+| Sridhar Vembu loses appeal: $1.7 bn (~Rs 15,702 cr) divorce bond upheld (`vembu-divorce-bond`) | RISING | fading | 5 | active |
+| SAT sets aside SEBI's Rs 512.5 cr Franklin Templeton refund order (`franklin-templeton-sat-refund`) | FLAT | fading | 3 | active |
+| Anthropic record close $157.05, above index-entry price; >$2 trillion (`anthropic-record-2t`) | FLAT | new | 2 | active |
+| US 45-day inquiry into offshoring of professional work; India offshore centres $98.4 bn (`us-offshoring-review`) | COLD | new | 2 | active |
+| 1 Jan 2027 money rules: SMS alerts, SIM binding, fraud cover (`jan-1-2027-rules`) | - | new | 1 | active |
+| Nifty's 10-year annual gain streak at risk; SIP stoppage over 100% (`nifty-streak-2026`) | - | new | 1 | active |
 
 ## Also on the wire
-- Carlsberg India listed on Thu 24 Dec at Rs 509 on NSE (+19.76% over the Rs 425 issue price) and Rs 510 on BSE, touched Rs 525; market value over Rs 29,000 crore; the IPO was 64.76x subscribed (Business Standard, BusinessToday, Free Press Journal headlines). The tracker retired it at its window; the listing-day reels (@charul.trades 1.6M at 347x before the issue) are done.
-- SIPs: more closed than opened for a second month: the November stoppage ratio was 102.52% (50.87 lakh stopped or matured, 49.62 lakh new); SIP money Rs 31,965 crore; equity fund inflows down 79% to Rs 6,929 crore (AMFI data, 10 Dec, via Angel One: context, 15 days old). The Ken asked on 22 Dec whether Indians will stick with SIPs through a third flat year in 2027: a fit for the plan's '2027' peg on 31 Dec once December data or a fresh source gives the headline number.
-- Christmas Eve sell-off: Sensex -786 to 82,179.20, Nifty -0.96% to 25,280.40; IT and FMCG each about -2% (Business Standard, Marketcalls). Markets reopen Mon 28 Dec.
-- Also seen, not graded: a bill to raise the FDI limit in state-run banks to 49% (Reuters, 24 Dec; trends.py HOT on YouTube, 596K in 48 h, minister-led, so no faces); NDTV's ex-CEO Rahul Narvekar arrested in a Rs 4 crore investment-fraud case (24 Dec; COLD); Quest Global filed for an IPO of up to $1.2 billion (Reuters, 24 Dec; COLD); gold about Rs 1.27 lakh per 10 g 24K (Groww, 24 Dec), price facts only.
-- Board: Vembu still HOT and rising (no new court step; 45-day bond deadline runs to early February); SpiceJet HOT but fading; Adani-Gangwal airline FLAT; Franklin Templeton FLAT, no new turn; PhonePe COLD; Carlsberg and the Anthropic index-debut story retired (Anthropic re-entered today as story 2). Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits used: 20 (four outlier searches).
+- Board: Anthropic (7/10 today, FLAT) has no new turn since yesterday's record $157.05 close; US markets reopened Fri 26 Dec, next peg the Mon 5 Jan lock-up. Vembu divorce bond RISING but fading (no new court step); SpiceJet RISING but fading; Adani-Gangwal airline and Franklin Templeton FLAT; PhonePe COLD (second check, retire next); US offshoring inquiry COLD (deep lane, retires at its window).
+- Also seen, not graded: OYO shares up about 37% from the IPO price on 24 Dec after the parent began a Rs 2,500 crore debt repayment (Business Standard headline; COLD on trends.py); the Centre deferred the proposed 0.4% UPI MDR with no new date, Paytm, Pine Labs and MobiKwik fell up to 6% on 24 Dec (headlines); Central Bank of India's Rs 13.97 crore taken from its RBI settlement account in October via 187 transfers (Outlook Money, from search: an October fraud, reported only now); Pernod Ricard India confidentially filed for an IPO on 21 Dec, after Carlsberg India's listing at +19.76%.
+- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits used this morning: 25 (four outlier searches and one YouTube search).
 
 ## Where we stand
 
-784 followers (-4 this week)  
+783 followers (-5 this week)  
 Last reel (Space and semiconductor sectors for long-term investors: Centum, MTAR (space); CG Power, Kaynes (semis); read the chart setup before entry): 395 plays so far, 64% swiped away in the first 3 s  
 What every reel is testing:  
 - A line worth sending: shares per 1,000 plays 4.6 now, target 8 (4 of 4 reels in)

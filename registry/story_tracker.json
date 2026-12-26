@@ -15907,6 +15907,18 @@
      "yt_best_vph": 13,
      "yt_top": "Upcoming Mega Brand IPOs 2027: PhonePe, Zepto, Coca-Cola, Razorpay & N (616 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-26",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 5,
+     "momentum_pct": 0,
+     "yt_week_videos": 10,
+     "yt_week_views": 74808,
+     "yt_best_vph": 1525,
+     "yt_top": "IPO allotment - Dont do these mistakes! (73,219 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -16422,6 +16434,18 @@
      "yt_best_vph": 9035,
      "yt_top": "Adani to Launch Airline with IndiGo Co-Founder? | The Palki Sharma Sho (1,301,015 views in 144h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-26",
+     "label": "FLAT",
+     "news_1d": 0,
+     "news_7d": 23,
+     "momentum_pct": 0,
+     "yt_week_videos": 13,
+     "yt_week_views": 748179,
+     "yt_best_vph": 2606,
+     "yt_top": "IndiGo shares fall as Adani explores Airline Venture | Ankit Agrawal S (375,211 views in 144h)",
+     "google_trending": []
     }
    ]
   },
@@ -16549,6 +16573,18 @@
      "yt_best_vph": 3776,
      "yt_top": "Spicejet Airlines पर 29400 Crore किसके लगाने की खबर? Adani वाली खबर का (90,614 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-26",
+     "label": "RISING",
+     "news_1d": 81,
+     "news_7d": 100,
+     "momentum_pct": 81,
+     "yt_week_videos": 16,
+     "yt_week_views": 99184,
+     "yt_best_vph": 434,
+     "yt_top": "Debate With Arnab: Where Is SpiceJet Boss Ajay Singh? Staff Unpaid, Pa (20,856 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -16562,7 +16598,8 @@
    "status": "active",
    "notes": [
     "2026-12-22: bank restored Rs 86.14 cr + Rs 3.92 cr; Rs 14-15 cr frozen; 6 detained",
-    "2026-12-25: 25 Dec: Bank of India froze online transfers 24 Dec; 7 incidents in 11 days"
+    "2026-12-25: 25 Dec: Bank of India froze online transfers 24 Dec; 7 incidents in 11 days",
+    "2026-12-26: new turn: RBI 1 Jan fraud cover; Bank of India still frozen"
    ],
    "readings": [
     {
@@ -16618,6 +16655,19 @@
      "yt_week_views": 4619193,
      "yt_best_vph": 20952,
      "yt_top": "बांग्लादेश में 25 बैंक ने ऑनलाइन सेवा ठप्प की, सीमित की,  बैंक ऑफ़ महा (1,508,513 views in 72h)",
+     "google_trending": [],
+     "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-26",
+     "label": "FLAT",
+     "news_1d": 3,
+     "news_7d": 32,
+     "momentum_pct": 9,
+     "yt_week_videos": 17,
+     "yt_week_views": 4105337,
+     "yt_best_vph": 17670,
+     "yt_top": "OTP अन् मेकर-चेकर सुरक्षा भेदली! डेटा सेंटरमधून 57 खात्यांवर 1,113 साय (1,696,283 views in 96h)",
      "google_trending": [],
      "desk_score": 9.0
     }
@@ -16738,6 +16788,18 @@
      "yt_best_vph": 6997,
      "yt_top": "Sridhar Vembu | Zoho | Sun News | ஸ்ரீதர் வேம்புக்கு இடியை இறக்கிய நீத (503,791 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-26",
+     "label": "RISING",
+     "news_1d": 21,
+     "news_7d": 48,
+     "momentum_pct": 44,
+     "yt_week_videos": 18,
+     "yt_week_views": 811552,
+     "yt_best_vph": 5278,
+     "yt_top": "Sridhar Vembu | Zoho | Sun News | ஸ்ரீதர் வேம்புக்கு இடியை இறக்கிய நீத (506,693 views in 96h)",
+     "google_trending": []
     }
    ]
   },
@@ -16768,6 +16830,18 @@
      "yt_best_vph": 295,
      "yt_top": "HOLY SMOKES! FRANKLIN TEMPLETON EXECUTIVE JUST SEALED THE DEAL FOR XRP (42,445 views in 144h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-26",
+     "label": "FLAT",
+     "news_1d": 9,
+     "news_7d": 100,
+     "momentum_pct": 9,
+     "yt_week_videos": 10,
+     "yt_week_views": 15859,
+     "yt_best_vph": 68,
+     "yt_top": "FRANKLIN TEMPLETON JUST DID WHAT? XRP HOLDERS MUST WATCH (8,123 views in 120h)",
+     "google_trending": []
     }
    ]
   },
@@ -16780,12 +16854,26 @@
    "window_until": "2027-01-05",
    "status": "active",
    "notes": [
-    "24 Dec close +2.71%; lock-up 5 Jan"
+    "24 Dec close +2.71%; lock-up 5 Jan",
+    "2026-12-26: no new turn"
    ],
    "readings": [
     {
      "date": "2026-12-25",
      "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-26",
+     "label": "FLAT",
+     "news_1d": 20,
+     "news_7d": 100,
+     "momentum_pct": 20,
+     "yt_week_videos": 18,
+     "yt_week_views": 76163,
+     "yt_best_vph": 1637,
+     "yt_top": "Anthropic AI Stock Soars to $160 - Almost $3 TRILLION Fully Diluted Ma (39,299 views in 24h)",
+     "google_trending": [],
+     "desk_score": 7.0
     }
    ]
   },
@@ -16804,6 +16892,56 @@
     {
      "date": "2026-12-25",
      "desk_score": 6.0
+    },
+    {
+     "date": "2026-12-26",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 1,
+     "yt_week_views": 8624,
+     "yt_best_vph": 359,
+     "yt_top": "Trump Orders Sweeping Review of U.S White-Collar Offshoring| What It M (8,624 views in 24h)",
+     "google_trending": []
+    }
+   ]
+  },
+  {
+   "id": "jan-1-2027-rules",
+   "title": "1 Jan 2027 money rules: SMS alerts, SIM binding, fraud cover",
+   "query": "new rules 1 January 2027|1 जनवरी से नए नियम",
+   "first_seen": "2026-12-26",
+   "lane": "hot",
+   "window_until": "2026-12-31",
+   "status": "active",
+   "notes": [
+    "sent 26 Dec",
+    "2026-12-26: sent"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-26",
+     "desk_score": 6.0
+    }
+   ]
+  },
+  {
+   "id": "nifty-streak-2026",
+   "title": "Nifty's 10-year annual gain streak at risk; SIP stoppage over 100%",
+   "query": "Nifty 2026 return|निफ्टी 2026",
+   "first_seen": "2026-12-26",
+   "lane": "deep",
+   "window_until": "2026-12-31",
+   "status": "active",
+   "notes": [
+    "via The Ken 22 Dec",
+    "2026-12-26: sent"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-26",
+     "desk_score": 7.0
     }
    ]
   }
