@@ -15749,7 +15749,7 @@
    "first_seen": "2026-12-13",
    "lane": "deep",
    "window_until": "2026-12-31",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "H1 FY27 profit Rs 201.2 cr; OFS ~Rs 12,000 cr; NPCI cap 31 Dec",
     "2026-12-14: PhonePe chair Rohit Bhagat to run Flipkart from Feb 2027",
@@ -15919,8 +15919,24 @@
      "yt_best_vph": 1525,
      "yt_top": "IPO allotment - Dont do these mistakes! (73,219 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-27",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 18,
+     "yt_week_views": 115048,
+     "yt_best_vph": 1261,
+     "yt_top": "IPO allotment tricks for 2027 (90,779 views in 72h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-27",
+    "reason": "COLD on two checks running"
+   }
   },
   {
    "id": "gold-after-fed-hike",
@@ -16446,6 +16462,18 @@
      "yt_best_vph": 2606,
      "yt_top": "IndiGo shares fall as Adani explores Airline Venture | Ankit Agrawal S (375,211 views in 144h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-27",
+     "label": "FLAT",
+     "news_1d": 0,
+     "news_7d": 20,
+     "momentum_pct": 0,
+     "yt_week_videos": 15,
+     "yt_week_views": 364619,
+     "yt_best_vph": 2134,
+     "yt_top": "Adani in the Skies | Adani Airlines Coming Soon? | Out Of Focus (51,204 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -16585,6 +16613,18 @@
      "yt_best_vph": 434,
      "yt_top": "Debate With Arnab: Where Is SpiceJet Boss Ajay Singh? Staff Unpaid, Pa (20,856 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-27",
+     "label": "RISING",
+     "news_1d": 72,
+     "news_7d": 100,
+     "momentum_pct": 72,
+     "yt_week_videos": 15,
+     "yt_week_views": 287047,
+     "yt_best_vph": 1753,
+     "yt_top": "₹3,600 Crore Gone! What Happened to SpiceJet? (210,390 views in 120h)",
+     "google_trending": []
     }
    ]
   },
@@ -16599,7 +16639,8 @@
    "notes": [
     "2026-12-22: bank restored Rs 86.14 cr + Rs 3.92 cr; Rs 14-15 cr frozen; 6 detained",
     "2026-12-25: 25 Dec: Bank of India froze online transfers 24 Dec; 7 incidents in 11 days",
-    "2026-12-26: new turn: RBI 1 Jan fraud cover; Bank of India still frozen"
+    "2026-12-26: new turn: RBI 1 Jan fraud cover; Bank of India still frozen",
+    "2026-12-27: 2026-12-27: wave 3-6M on IG; bank-fault vs customer-fault split"
    ],
    "readings": [
     {
@@ -16668,6 +16709,19 @@
      "yt_week_views": 4105337,
      "yt_best_vph": 17670,
      "yt_top": "OTP अन् मेकर-चेकर सुरक्षा भेदली! डेटा सेंटरमधून 57 खात्यांवर 1,113 साय (1,696,283 views in 96h)",
+     "google_trending": [],
+     "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-27",
+     "label": "FLAT",
+     "news_1d": 8,
+     "news_7d": 33,
+     "momentum_pct": 24,
+     "yt_week_videos": 20,
+     "yt_week_views": 3202137,
+     "yt_best_vph": 15200,
+     "yt_top": "OTP अन् मेकर-चेकर सुरक्षा भेदली! डेटा सेंटरमधून 57 खात्यांवर 1,113 साय (1,823,957 views in 120h)",
      "google_trending": [],
      "desk_score": 9.0
     }
@@ -16800,6 +16854,18 @@
      "yt_best_vph": 5278,
      "yt_top": "Sridhar Vembu | Zoho | Sun News | ஸ்ரீதர் வேம்புக்கு இடியை இறக்கிய நீத (506,693 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-27",
+     "label": "FLAT",
+     "news_1d": 15,
+     "news_7d": 55,
+     "momentum_pct": 27,
+     "yt_week_videos": 17,
+     "yt_week_views": 682975,
+     "yt_best_vph": 4228,
+     "yt_top": "Sridhar Vembu | Zoho | Sun News | ஸ்ரீதர் வேம்புக்கு இடியை இறக்கிய நீத (507,345 views in 120h)",
+     "google_trending": []
     }
    ]
   },
@@ -16842,6 +16908,18 @@
      "yt_best_vph": 68,
      "yt_top": "FRANKLIN TEMPLETON JUST DID WHAT? XRP HOLDERS MUST WATCH (8,123 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-27",
+     "label": "FLAT",
+     "news_1d": 11,
+     "news_7d": 94,
+     "momentum_pct": 12,
+     "yt_week_videos": 11,
+     "yt_week_views": 23751,
+     "yt_best_vph": 168,
+     "yt_top": "ITC , Vedanta, IREDA | Franklin Templeton Final Verdict | 2027 Stock P (12,086 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -16874,6 +16952,18 @@
      "yt_top": "Anthropic AI Stock Soars to $160 - Almost $3 TRILLION Fully Diluted Ma (39,299 views in 24h)",
      "google_trending": [],
      "desk_score": 7.0
+    },
+    {
+     "date": "2026-12-27",
+     "label": "FLAT",
+     "news_1d": 21,
+     "news_7d": 100,
+     "momentum_pct": 21,
+     "yt_week_videos": 11,
+     "yt_week_views": 68234,
+     "yt_best_vph": 925,
+     "yt_top": "Anthropic AI Stock Soars to $160 - Almost $3 TRILLION Fully Diluted Ma (44,398 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -16886,7 +16976,8 @@
    "window_until": "2027-02-06",
    "status": "active",
    "notes": [
-    "Reuters 24 Dec; Nasscom reply"
+    "Reuters 24 Dec; Nasscom reply",
+    "2026-12-27: 2026-12-27: went HOT; ndtvworld 712K 153x"
    ],
    "readings": [
     {
@@ -16904,6 +16995,19 @@
      "yt_best_vph": 359,
      "yt_top": "Trump Orders Sweeping Review of U.S White-Collar Offshoring| What It M (8,624 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-27",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 15,
+     "yt_week_views": 711907,
+     "yt_best_vph": 6243,
+     "yt_top": "How This \"Two South Cites\" Become Nightmare to MAGA? Trump to ban GCC  (149,835 views in 24h)",
+     "google_trending": [],
+     "desk_score": 8.0
     }
    ]
   },
@@ -16923,6 +17027,18 @@
     {
      "date": "2026-12-26",
      "desk_score": 6.0
+    },
+    {
+     "date": "2026-12-27",
+     "label": "HOT",
+     "news_1d": null,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 14,
+     "yt_week_views": 3271447,
+     "yt_best_vph": 45237,
+     "yt_top": "1 January 2027 से बदलेंगे Banking Rules! RBI के 8 बड़े बदलाव, हर खाताध (2,171,368 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -16936,11 +17052,25 @@
    "status": "active",
    "notes": [
     "via The Ken 22 Dec",
-    "2026-12-26: sent"
+    "2026-12-26: sent",
+    "2026-12-27: 2026-12-27: YTD -3.31%; broker targets avg 28,904"
    ],
    "readings": [
     {
      "date": "2026-12-26",
+     "desk_score": 7.0
+    },
+    {
+     "date": "2026-12-27",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 7,
+     "yt_week_views": 333908,
+     "yt_best_vph": 4169,
+     "yt_top": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WA (300,167 views in 72h)",
+     "google_trending": [],
      "desk_score": 7.0
     }
    ]
