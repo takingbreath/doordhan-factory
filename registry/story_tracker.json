@@ -16474,6 +16474,18 @@
      "yt_best_vph": 2134,
      "yt_top": "Adani in the Skies | Adani Airlines Coming Soon? | Out Of Focus (51,204 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-28",
+     "label": "FLAT",
+     "news_1d": 1,
+     "news_7d": 18,
+     "momentum_pct": 6,
+     "yt_week_videos": 16,
+     "yt_week_views": 419605,
+     "yt_best_vph": 1224,
+     "yt_top": "Adani in the Skies | Adani Airlines Coming Soon? | Out Of Focus (58,751 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -16625,6 +16637,18 @@
      "yt_best_vph": 1753,
      "yt_top": "₹3,600 Crore Gone! What Happened to SpiceJet? (210,390 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-28",
+     "label": "FLAT",
+     "news_1d": 30,
+     "news_7d": 100,
+     "momentum_pct": 30,
+     "yt_week_videos": 13,
+     "yt_week_views": 88507,
+     "yt_best_vph": 275,
+     "yt_top": "Debate With Arnab: Where Is SpiceJet Boss Ajay Singh? Staff Unpaid, Pa (26,415 views in 96h)",
+     "google_trending": []
     }
    ]
   },
@@ -16640,7 +16664,8 @@
     "2026-12-22: bank restored Rs 86.14 cr + Rs 3.92 cr; Rs 14-15 cr frozen; 6 detained",
     "2026-12-25: 25 Dec: Bank of India froze online transfers 24 Dec; 7 incidents in 11 days",
     "2026-12-26: new turn: RBI 1 Jan fraud cover; Bank of India still frozen",
-    "2026-12-27: 2026-12-27: wave 3-6M on IG; bank-fault vs customer-fault split"
+    "2026-12-27: 2026-12-27: wave 3-6M on IG; bank-fault vs customer-fault split",
+    "2026-12-28: Axis Bank disclosed incident 27 Dec"
    ],
    "readings": [
     {
@@ -16723,6 +16748,21 @@
      "yt_best_vph": 15200,
      "yt_top": "OTP अन् मेकर-चेकर सुरक्षा भेदली! डेटा सेंटरमधून 57 खात्यांवर 1,113 साय (1,823,957 views in 120h)",
      "google_trending": [],
+     "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-28",
+     "label": "HOT",
+     "news_1d": 9,
+     "news_7d": 38,
+     "momentum_pct": 24,
+     "yt_week_videos": 16,
+     "yt_week_views": 1673007,
+     "yt_best_vph": 6983,
+     "yt_top": "Bank of Maharashtra Cyber Attack:13 राज्यांत नेटवर्क, Mule Accounts चा (335,200 views in 48h)",
+     "google_trending": [
+      "axis bank cyber event no impact 100+"
+     ],
      "desk_score": 9.0
     }
    ]
@@ -16866,6 +16906,18 @@
      "yt_best_vph": 4228,
      "yt_top": "Sridhar Vembu | Zoho | Sun News | ஸ்ரீதர் வேம்புக்கு இடியை இறக்கிய நீத (507,345 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-28",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 16,
+     "yt_week_views": 795873,
+     "yt_best_vph": 3526,
+     "yt_top": "Sridhar Vembu | Zoho | Sun News | ஸ்ரீதர் வேம்புக்கு இடியை இறக்கிய நீத (507,706 views in 144h)",
+     "google_trending": []
     }
    ]
   },
@@ -16920,6 +16972,18 @@
      "yt_best_vph": 168,
      "yt_top": "ITC , Vedanta, IREDA | Franklin Templeton Final Verdict | 2027 Stock P (12,086 views in 72h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-28",
+     "label": "FLAT",
+     "news_1d": 4,
+     "news_7d": 82,
+     "momentum_pct": 5,
+     "yt_week_videos": 5,
+     "yt_week_views": 487,
+     "yt_best_vph": 3,
+     "yt_top": "The ₹512 Crore Order That Disappeared | Franklin Templeton v. SEBI Exp (130 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -16964,6 +17028,18 @@
      "yt_best_vph": 925,
      "yt_top": "Anthropic AI Stock Soars to $160 - Almost $3 TRILLION Fully Diluted Ma (44,398 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-28",
+     "label": "FLAT",
+     "news_1d": 13,
+     "news_7d": 100,
+     "momentum_pct": 13,
+     "yt_week_videos": 9,
+     "yt_week_views": 262498,
+     "yt_best_vph": 2015,
+     "yt_top": "AI Expert Predicts a Brutal 2027 + Anthropic's HUGE Problem (193,420 views in 96h)",
+     "google_trending": []
     }
    ]
   },
@@ -16977,7 +17053,8 @@
    "status": "active",
    "notes": [
     "Reuters 24 Dec; Nasscom reply",
-    "2026-12-27: 2026-12-27: went HOT; ndtvworld 712K 153x"
+    "2026-12-27: 2026-12-27: went HOT; ndtvworld 712K 153x",
+    "2026-12-28: not in slots"
    ],
    "readings": [
     {
@@ -17008,6 +17085,19 @@
      "yt_top": "How This \"Two South Cites\" Become Nightmare to MAGA? Trump to ban GCC  (149,835 views in 24h)",
      "google_trending": [],
      "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-28",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 16,
+     "yt_week_views": 865684,
+     "yt_best_vph": 6152,
+     "yt_top": "Trump Offshoring Policy: भारत की 30 लाख नौकरियों पर संकट? ट्रंप का बड़ (147,645 views in 24h)",
+     "google_trending": [],
+     "desk_score": 7.0
     }
    ]
   },
@@ -17039,6 +17129,18 @@
      "yt_best_vph": 45237,
      "yt_top": "1 January 2027 से बदलेंगे Banking Rules! RBI के 8 बड़े बदलाव, हर खाताध (2,171,368 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-28",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 12,
+     "yt_week_views": 1388102,
+     "yt_best_vph": 7294,
+     "yt_top": "10 New California Laws Coming for Your Home on January 1, 2027 (700,258 views in 96h)",
+     "google_trending": []
     }
    ]
   },
@@ -17053,7 +17155,8 @@
    "notes": [
     "via The Ken 22 Dec",
     "2026-12-26: sent",
-    "2026-12-27: 2026-12-27: YTD -3.31%; broker targets avg 28,904"
+    "2026-12-27: 2026-12-27: YTD -3.31%; broker targets avg 28,904",
+    "2026-12-28: four sessions left"
    ],
    "readings": [
     {
@@ -17072,6 +17175,40 @@
      "yt_top": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WA (300,167 views in 72h)",
      "google_trending": [],
      "desk_score": 7.0
+    },
+    {
+     "date": "2026-12-28",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 12,
+     "yt_week_views": 378802,
+     "yt_best_vph": 3396,
+     "yt_top": "Don’t Ignore These 5 GREAT Investment Opportunities For 2027 | MUST WA (326,031 views in 96h)",
+     "google_trending": [
+      "gukesh 2026 chess prize money 100+"
+     ],
+     "desk_score": 7.0
+    }
+   ]
+  },
+  {
+   "id": "gold-silver-2026",
+   "title": "Gold and silver's 2026: worst year in a decade",
+   "query": "gold silver 2026|सोना चांदी 2026",
+   "first_seen": "2026-12-28",
+   "lane": "hot",
+   "window_until": "2027-02-01",
+   "status": "active",
+   "notes": [
+    "silver Rs 1.50 lakh from Rs 4.2 lakh record",
+    "2026-12-28: new"
+   ],
+   "readings": [
+    {
+     "date": "2026-12-28",
+     "desk_score": 8.0
     }
    ]
   }
