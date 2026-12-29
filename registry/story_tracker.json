@@ -16486,6 +16486,18 @@
      "yt_best_vph": 1224,
      "yt_top": "Adani in the Skies | Adani Airlines Coming Soon? | Out Of Focus (58,751 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-29",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 8,
+     "momentum_pct": 0,
+     "yt_week_videos": 16,
+     "yt_week_views": 450561,
+     "yt_best_vph": 1200,
+     "yt_top": "എയര്‍ലൈന്‍ തുടങ്ങാനൊരുങ്ങി അദാനി, ആശങ്കയോടെ എയര്‍ഇന്ത്യയും ഇന്‍ഡിഗോയും (28,793 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -16649,6 +16661,18 @@
      "yt_best_vph": 275,
      "yt_top": "Debate With Arnab: Where Is SpiceJet Boss Ajay Singh? Staff Unpaid, Pa (26,415 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-29",
+     "label": "RISING (saturated: everyone has it; needs a sharper angle)",
+     "news_1d": 100,
+     "news_7d": 100,
+     "momentum_pct": 100,
+     "yt_week_videos": 10,
+     "yt_week_views": 52763,
+     "yt_best_vph": 307,
+     "yt_top": "Assets Vs Debts: The SpiceJet MD Ajay Singh Question | NewsX (7,366 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -16659,7 +16683,7 @@
    "first_seen": "2026-12-21",
    "lane": "hot",
    "window_until": "2026-12-28",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "2026-12-22: bank restored Rs 86.14 cr + Rs 3.92 cr; Rs 14-15 cr frozen; 6 detained",
     "2026-12-25: 25 Dec: Bank of India froze online transfers 24 Dec; 7 incidents in 11 days",
@@ -16764,8 +16788,24 @@
       "axis bank cyber event no impact 100+"
      ],
      "desk_score": 9.0
+    },
+    {
+     "date": "2026-12-29",
+     "label": "HOT",
+     "news_1d": 2,
+     "news_7d": 32,
+     "momentum_pct": 6,
+     "yt_week_videos": 7,
+     "yt_week_views": 1155668,
+     "yt_best_vph": 17774,
+     "yt_top": "Inside The ₹92.5 Crore Bank Of Maharashtra Cyber Heist: How Hackers By (426,576 views in 24h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2026-12-29",
+    "reason": "past its window"
+   }
   },
   {
    "id": "anthropic-index-debut-fall",
@@ -16918,6 +16958,18 @@
      "yt_best_vph": 3526,
      "yt_top": "Sridhar Vembu | Zoho | Sun News | ஸ்ரீதர் வேம்புக்கு இடியை இறக்கிய நீத (507,706 views in 144h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-29",
+     "label": "FLAT",
+     "news_1d": 0,
+     "news_7d": 54,
+     "momentum_pct": 0,
+     "yt_week_videos": 7,
+     "yt_week_views": 23779,
+     "yt_best_vph": 113,
+     "yt_top": "₹15,000 கோடி-ஸ்ரீதர் வேம்புக்கு! Adv.Tamilvendan About Zoho's Sridhar  (16,258 views in 144h)",
+     "google_trending": []
     }
    ]
   },
@@ -16984,6 +17036,18 @@
      "yt_best_vph": 3,
      "yt_top": "The ₹512 Crore Order That Disappeared | Franklin Templeton v. SEBI Exp (130 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-29",
+     "label": "FLAT",
+     "news_1d": null,
+     "news_7d": 72,
+     "momentum_pct": 0,
+     "yt_week_videos": 9,
+     "yt_week_views": 596,
+     "yt_best_vph": 2,
+     "yt_top": "2027 Investment Outlook: A Macro Moments Christmas Carol (224 views in 144h)",
+     "google_trending": []
     }
    ]
   },
@@ -17039,6 +17103,18 @@
      "yt_week_views": 262498,
      "yt_best_vph": 2015,
      "yt_top": "AI Expert Predicts a Brutal 2027 + Anthropic's HUGE Problem (193,420 views in 96h)",
+     "google_trending": []
+    },
+    {
+     "date": "2026-12-29",
+     "label": "FLAT",
+     "news_1d": 19,
+     "news_7d": 100,
+     "momentum_pct": 19,
+     "yt_week_videos": 11,
+     "yt_week_views": 275692,
+     "yt_best_vph": 1764,
+     "yt_top": "AI Expert Predicts a Brutal 2027 + Anthropic's HUGE Problem (211,635 views in 120h)",
      "google_trending": []
     }
    ]
@@ -17098,6 +17174,18 @@
      "yt_top": "Trump Offshoring Policy: भारत की 30 लाख नौकरियों पर संकट? ट्रंप का बड़ (147,645 views in 24h)",
      "google_trending": [],
      "desk_score": 7.0
+    },
+    {
+     "date": "2026-12-29",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 14,
+     "yt_week_views": 1042629,
+     "yt_best_vph": 5072,
+     "yt_top": "Trump Offshoring Policy: भारत की 30 लाख नौकरियों पर संकट? ट्रंप का बड़ (243,438 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -17111,7 +17199,8 @@
    "status": "active",
    "notes": [
     "sent 26 Dec",
-    "2026-12-26: sent"
+    "2026-12-26: sent",
+    "2026-12-29: SMS alerts optional for Rs 500 or less (HDFC 1 Jan, ICICI 7 Jan) plus the five-day fraud reporting window; Axis Bank disclosed a cyber incident 27 Dec, stock -1.4%"
    ],
    "readings": [
     {
@@ -17141,6 +17230,21 @@
      "yt_best_vph": 7294,
      "yt_top": "10 New California Laws Coming for Your Home on January 1, 2027 (700,258 views in 96h)",
      "google_trending": []
+    },
+    {
+     "date": "2026-12-29",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 19,
+     "yt_week_views": 2227054,
+     "yt_best_vph": 8539,
+     "yt_top": "New Driving Laws Start January 1, 2027 in America (One Fine Is $2,000. (204,926 views in 24h)",
+     "google_trending": [
+      "capital efficiency stocks watch 2027 100+"
+     ],
+     "desk_score": 9.0
     }
    ]
   },
@@ -17156,7 +17260,8 @@
     "via The Ken 22 Dec",
     "2026-12-26: sent",
     "2026-12-27: 2026-12-27: YTD -3.31%; broker targets avg 28,904",
-    "2026-12-28: four sessions left"
+    "2026-12-28: four sessions left",
+    "2026-12-29: Nifty 25,390.65 on 28 Dec, -2.83% YTD, needs +2.9% in 3 sessions"
    ],
    "readings": [
     {
@@ -17190,6 +17295,19 @@
       "gukesh 2026 chess prize money 100+"
      ],
      "desk_score": 7.0
+    },
+    {
+     "date": "2026-12-29",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 3,
+     "yt_week_views": 48500,
+     "yt_best_vph": 1010,
+     "yt_top": "क्या Nifty 25,000 के नीचे जाएगा? | 2026 की Closing कैसी होगी? | Nifty  (48,463 views in 48h)",
+     "google_trending": [],
+     "desk_score": 7.0
     }
    ]
   },
@@ -17203,11 +17321,25 @@
    "status": "active",
    "notes": [
     "silver Rs 1.50 lakh from Rs 4.2 lakh record",
-    "2026-12-28: new"
+    "2026-12-28: new",
+    "2026-12-29: gold -15.9%, silver -40.4% YTD (Kobeissi, 26 Dec)"
    ],
    "readings": [
     {
      "date": "2026-12-28",
+     "desk_score": 8.0
+    },
+    {
+     "date": "2026-12-29",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 1,
+     "momentum_pct": 0,
+     "yt_week_videos": 9,
+     "yt_week_views": 368147,
+     "yt_best_vph": 6000,
+     "yt_top": "Gold Rate 2026 | Today Gold And Silver Rate | Today Gold Rate 24 Carat (144,008 views in 24h)",
+     "google_trending": [],
      "desk_score": 8.0
     }
    ]
