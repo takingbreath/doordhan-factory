@@ -54,7 +54,7 @@ _So far it's only news channels reading out the deadline. No short shows the one
 
 ## 2. Yes Bank's board meets today on fresh capital while Japan's SMFG weighs majority control (reported: 24.99% to over 51%, plus a 26% open offer). 57.6 lakh shareholders are watching a stock still below the Rs 21.50 SMBC paid in 2025
 
-Hot lane (new). Carries B3 and B4 (split screen: the Yes Bank logo or a real headline on top) · Board meeting today; stock +7.67% Monday to Rs 21.20 on 7x volume; YouTube 136K this week, but no short above 2K · **8/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `yes-bank-smbc`
+Hot lane (new). Carries B3 and B4 (split screen: the Yes Bank logo or a real headline on top) · COLD news momentum, but the board meets today; stock +7.67% Monday to Rs 21.20 on 7x volume; YouTube 136K this week, no short above 2K · **8/10** (momentum 1/3, stake 1/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `yes-bank-smbc`
 
 Window: Post by Thu 31 Dec, after today's board outcome. If the open offer is announced, its price becomes the new peg.
 
