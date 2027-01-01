@@ -8,7 +8,7 @@ Runner-up: 2 (8/10): EPFO is a Google India trending search today (1,000+), and 
 
 ## 1. The Nifty's streak is over: it ended 2026 down 3.14% at 25,309.90, its first losing year since 2015 and the end of 10 straight years of gains, while emerging markets rose 4.3%
 
-Hot lane (the ride list's item 2; new turn: the year has closed). Carries B3 (a line worth sending) and B4 (split screen: the Nifty logo with -3.14% or 'first red year since 2015' on top) · HOT: 'Nifty 2026' news 10 today of 10 this week (100%); YouTube 9 videos in 24 h, best 3,787/hr; BullTrack's 24-min explainer 28K · **9/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `nifty-2026-red-year`
+Hot lane (the ride list's item 2; new turn: the year has closed). Carries B3 (a line worth sending) and B4 (split screen: the Nifty logo with -3.14% or 'first red year since 2015' on top) · HOT tracker: 'Nifty 2026' news 10 today of 10 this week (100%); YouTube 9 videos in 24 h, best 3,787/hr; BullTrack's 24-min explainer 28K · **9/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `nifty-2026-red-year`
 
 Window: Today to Sun 3 Jan, while the year-end number is the headline. After that it turns into context for January's market reels.
 
@@ -55,7 +55,7 @@ _The breakouts are year-end tables and charts on the top half (wealth creators, 
 
 ## 2. EPFO is trending on New Year's Day: the PF changes everyone is posting (withdraw up to 90%, a 10% minimum balance, final settlement after 2 months instead of 12) were approved by the CBT on 19 Nov but aren't notified yet, and PF by UPI is still in testing
 
-Hot lane (new; a Google India trending search today). Carries B3 and B4 (split screen: the EPFO logo with '90%' or 'not yet notified' on top) · RISING: 'EPFO' news 40 today of 100 this week (40%); Google India trending 'कर्मचारी भविष्य निधि संगठन' 1,000+; YouTube best 2,301/hr · **8/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 0/2, known name 2/2) · tracker id `epfo-2027-changes`
+Hot lane (new; a Google India trending search today). Carries B3 and B4 (split screen: the EPFO logo with '90%' or 'not yet notified' on top) · RISING tracker: 'EPFO' news 40 today of 100 this week (40%); Google India trending 'कर्मचारी भविष्य निधि संगठन' 1,000+; YouTube best 2,301/hr · **8/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 0/2, known name 2/2) · tracker id `epfo-2027-changes`
 
 Window: Until EPFO notifies the changes or launches UPI withdrawal, and whenever it does. The 1 Jan search wave fades in 2-3 days.
 
@@ -97,7 +97,7 @@ _The PF-by-UPI how-to is saturated (four reels over 250K in two weeks), so this 
 
 ## 3. SpiceJet on New Year's Day: about 3,500 people jobless, Rs 450 crore of salaries and dues unpaid, the fleet largely grounded and cannibalised for parts, and it wants Rs 1,350 crore of government-backed credit (via The Core)
 
-Deep lane (The Core, today; Anjuli Bhargava's opinion piece). Carries B3 and B4 (split screen: a grounded SpiceJet plane or the logo with Rs 450 crore on top) · RISING: 'SpiceJet' news 39 today of 100 this week (39%); Instagram news reels 551K (46x) and 211K; YouTube best 352/hr · **7/10** (momentum 2/3, stake 0/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `spicejet-grounded`
+Deep lane (The Core, today; Anjuli Bhargava's opinion piece). Carries B3 and B4 (split screen: a grounded SpiceJet plane or the logo with Rs 450 crore on top) · RISING tracker: 'SpiceJet' news 39 today of 100 this week (39%); Instagram news reels 551K (46x) and 211K; YouTube best 352/hr · **7/10** (momentum 2/3, stake 0/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `spicejet-grounded`
 
 Window: Alive while it's grounded. The next pegs are the overdue results and the monitoring-agency reports SpiceJet has promised by 11 Jan 2027.
 
