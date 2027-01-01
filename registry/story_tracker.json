@@ -16522,6 +16522,18 @@
      "yt_best_vph": 1837,
      "yt_top": "Adani Airlines ची तयारी, त्यापूर्वीच नियम सोपे होणार, सरकारकडून मैदान  (88,183 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2027-01-01",
+     "label": "COLD",
+     "news_1d": 1,
+     "news_7d": null,
+     "momentum_pct": 0,
+     "yt_week_videos": 17,
+     "yt_week_views": 227935,
+     "yt_best_vph": 1347,
+     "yt_top": "Adani Airlines ची तयारी, त्यापूर्वीच नियम सोपे होणार, सरकारकडून मैदान  (96,997 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -16578,7 +16590,7 @@
    "first_seen": "2026-12-20",
    "lane": "hot",
    "window_until": "2026-12-31",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "via The Ken 19 Dec; Truejet default 2021 (Business Today)",
     "2026-12-23: 22 Dec: 100+ staff protest, 6 months salary+PF unpaid; ALPA ~Rs 450 cr dues; Ajay Singh: 3 investors, Jan restart"
@@ -16721,8 +16733,24 @@
      "yt_best_vph": 699,
      "yt_top": "SpiceJet Salary Crisis: 'बच्चे भूखे हैं, किराया नहीं दे पा रहे', कर्मच (33,543 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2027-01-01",
+     "label": "RISING",
+     "news_1d": 39,
+     "news_7d": 100,
+     "momentum_pct": 39,
+     "yt_week_videos": 19,
+     "yt_week_views": 96818,
+     "yt_best_vph": 352,
+     "yt_top": "SpiceJet Denies Fund Diversion Claims As Employees Flag Financial Irre (25,364 views in 72h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2027-01-01",
+    "reason": "past its window"
+   }
   },
   {
    "id": "bank-of-maharashtra-cyber-heist",
@@ -17042,6 +17070,18 @@
      "yt_best_vph": 198,
      "yt_top": "ALERT: Vembu Is Right. Addictive AI Coding Slows Teams Down (9,522 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2027-01-01",
+     "label": "FLAT",
+     "news_1d": 11,
+     "news_7d": 59,
+     "momentum_pct": 19,
+     "yt_week_videos": 6,
+     "yt_week_views": 12768,
+     "yt_best_vph": 139,
+     "yt_top": "ALERT: Vembu Is Right. Addictive AI Coding Slows Teams Down (9,993 views in 72h)",
+     "google_trending": []
     }
    ]
   },
@@ -17144,6 +17184,18 @@
      "yt_best_vph": 56,
      "yt_top": "🔥 5 Asian Firms Signed With Ondo - ONDO Crypto Analysis (2,668 views in 48h)",
      "google_trending": []
+    },
+    {
+     "date": "2027-01-01",
+     "label": "FLAT",
+     "news_1d": 16,
+     "news_7d": 47,
+     "momentum_pct": 34,
+     "yt_week_videos": 4,
+     "yt_week_views": 664,
+     "yt_best_vph": 7,
+     "yt_top": "2027 Fixed Income Outlook ft Sonal Desai: Higher Rates, New Opportunit (314 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -17238,6 +17290,18 @@
      "google_trending": [
       "anthropic 200+"
      ]
+    },
+    {
+     "date": "2027-01-01",
+     "label": "FLAT",
+     "news_1d": null,
+     "news_7d": 100,
+     "momentum_pct": 0,
+     "yt_week_videos": 14,
+     "yt_week_views": 106512,
+     "yt_best_vph": 1311,
+     "yt_top": "AI labs like Anthropic chasing a $100 trillion prize: ARK's Brett Wint (62,908 views in 48h)",
+     "google_trending": []
     }
    ]
   },
@@ -17332,6 +17396,18 @@
      "yt_best_vph": 1616,
      "yt_top": "Trump's Offshoring Crackdown After H-1B: What It Means for India's GCC (193,867 views in 120h)",
      "google_trending": []
+    },
+    {
+     "date": "2027-01-01",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 20,
+     "yt_week_views": 645921,
+     "yt_best_vph": 1358,
+     "yt_top": "Trump's Offshoring Crackdown After H-1B: What It Means for India's GCC (195,557 views in 144h)",
+     "google_trending": []
     }
    ]
   },
@@ -17342,7 +17418,7 @@
    "first_seen": "2026-12-26",
    "lane": "hot",
    "window_until": "2026-12-31",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "sent 26 Dec",
     "2026-12-26: sent",
@@ -17420,8 +17496,24 @@
       "2027 2000+"
      ],
      "desk_score": 9.0
+    },
+    {
+     "date": "2027-01-01",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 11,
+     "yt_week_views": 2940144,
+     "yt_best_vph": 12879,
+     "yt_top": "1 जनवरी 2027 से पूरे देश में लागू होंगे 10 नए नियम | New Rules From 1  (618,202 views in 48h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2027-01-01",
+    "reason": "past its window"
+   }
   },
   {
    "id": "nifty-streak-2026",
@@ -17430,7 +17522,7 @@
    "first_seen": "2026-12-26",
    "lane": "deep",
    "window_until": "2026-12-31",
-   "status": "active",
+   "status": "retired",
    "notes": [
     "via The Ken 22 Dec",
     "2026-12-26: sent",
@@ -17511,8 +17603,24 @@
      "yt_best_vph": 355,
      "yt_top": "5 Small Cap Stocks That Made Big Moves in 2026! | Stock Analysis (8,512 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2027-01-01",
+     "label": "COLD",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 4,
+     "yt_week_views": 38784,
+     "yt_best_vph": 1042,
+     "yt_top": "Nifty 50 Outlook 2027: 3 Things to Check Before You Invest (25,008 views in 24h)",
+     "google_trending": []
     }
-   ]
+   ],
+   "retired": {
+    "date": "2027-01-01",
+    "reason": "past its window"
+   }
   },
   {
    "id": "gold-silver-2026",
@@ -17572,6 +17680,18 @@
      "yt_best_vph": 2460,
      "yt_top": "December 29, 2026 Gold and Silver Latest Prices | Gold Silver Price To (59,041 views in 24h)",
      "google_trending": []
+    },
+    {
+     "date": "2027-01-01",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 0,
+     "momentum_pct": 0,
+     "yt_week_videos": 16,
+     "yt_week_views": 811056,
+     "yt_best_vph": 3805,
+     "yt_top": "December 30, 2026 Gold and Silver Latest Prices | Gold Silver Price To (91,313 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -17602,6 +17722,18 @@
      "yt_week_views": 190119,
      "yt_best_vph": 3185,
      "yt_top": "Tata के Downfall में BJP का रोल! | Political Naari by Nivedita (76,446 views in 24h)",
+     "google_trending": []
+    },
+    {
+     "date": "2027-01-01",
+     "label": "FLAT",
+     "news_1d": 23,
+     "news_7d": 100,
+     "momentum_pct": 23,
+     "yt_week_videos": 18,
+     "yt_week_views": 238372,
+     "yt_best_vph": 1926,
+     "yt_top": "Tata के Downfall में BJP का रोल! | Political Naari by Nivedita (92,439 views in 48h)",
      "google_trending": []
     }
    ]
@@ -17636,6 +17768,18 @@
      "yt_top": "Major SMBC Deal in YES Bank! 62% Stake?? | Yes Bank share news | Yes B (12,031 views in 24h)",
      "google_trending": [],
      "desk_score": 9.0
+    },
+    {
+     "date": "2027-01-01",
+     "label": "FLAT",
+     "news_1d": 11,
+     "news_7d": 47,
+     "momentum_pct": 23,
+     "yt_week_videos": 12,
+     "yt_week_views": 196297,
+     "yt_best_vph": 1177,
+     "yt_top": "SMBC to Acquire 62% Stake in Yes Bank: यस बैंक में जापान की SMBC खरीदे (28,239 views in 24h)",
+     "google_trending": []
     }
    ]
   },
@@ -17652,6 +17796,66 @@
     {
      "date": "2026-12-31",
      "desk_score": 6.0
+    },
+    {
+     "date": "2027-01-01",
+     "label": "HOT",
+     "news_1d": 0,
+     "news_7d": 3,
+     "momentum_pct": 0,
+     "yt_week_videos": 5,
+     "yt_week_views": 1120730,
+     "yt_best_vph": 15551,
+     "yt_top": "Brisbane Heat v Adelaide Strikers | Match 15 Highlights | #BBL16 (1,119,706 views in 72h)",
+     "google_trending": []
+    }
+   ]
+  },
+  {
+   "id": "nifty-2026-red-year",
+   "title": "Nifty ends 2026 -3.14% at 25,309.90: first losing year since 2015, 10-year streak over",
+   "query": "Nifty 2026|निफ्टी",
+   "first_seen": "2027-01-01",
+   "lane": "hot",
+   "window_until": "2027-01-03",
+   "status": "active",
+   "notes": [],
+   "readings": [
+    {
+     "date": "2027-01-01",
+     "desk_score": 9.0
+    }
+   ]
+  },
+  {
+   "id": "epfo-2027-changes",
+   "title": "EPFO trending: CBT-approved PF changes (90%, 10% balance, 2 months) not yet notified; UPI still testing",
+   "query": "EPFO|ईपीएफओ",
+   "first_seen": "2027-01-01",
+   "lane": "hot",
+   "window_until": "2027-01-31",
+   "status": "active",
+   "notes": [],
+   "readings": [
+    {
+     "date": "2027-01-01",
+     "desk_score": 8.0
+    }
+   ]
+  },
+  {
+   "id": "spicejet-grounded",
+   "title": "SpiceJet grounded: ~3,500 jobless, Rs 450 cr unpaid, seeks Rs 1,350 cr ECLGS (via The Core)",
+   "query": "SpiceJet|स्पाइसजेट",
+   "first_seen": "2027-01-01",
+   "lane": "deep",
+   "window_until": "2027-01-15",
+   "status": "active",
+   "notes": [],
+   "readings": [
+    {
+     "date": "2027-01-01",
+     "desk_score": 7.0
     }
    ]
   }
