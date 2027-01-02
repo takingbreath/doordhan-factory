@@ -1,141 +1,144 @@
-# Doordhan desk research — Fri 01 Jan 2027
+# Doordhan desk research — Sat 02 Jan 2027
 
-Session: https://claude.ai/code/session_01PasrAqvm9AnqH18wWZpK14
+Session: https://claude.ai/code/session_01PasrAuKL3hEBPUGU5fmr1Z
 
-**Pick: story 1.** The number landed yesterday. The Nifty closed 2026 at 25,309.90, down 3.14% on the year (from 26,129.60), its first losing year since 2015 and the end of a 10-year streak of gains. The Sensex fell 3.48%. It's on This week's ride list (item 2) and it's HOT: all 10 of the week's news items on it came today, and 9 YouTube videos went up in the last 24 hours. The coverage so far is long: TV desks and a 24-minute BullTrack video (28K views, 2,551 an hour). No short has made it the story. Twist: emerging markets rose 4.3% and Asian markets 7.3% in 2026, and smallcaps rose about 5% while the Nifty fell. Index facts only. Window: today and the weekend, while 'first red year in a decade' is the year-end headline.
+**Pick: story 1.** Cupid is a listed company with a dramatic fall, the shape behind eMudhra (E13, a ride-now follow-up still open). The condom maker's stock fell about 48% in two sessions after it entered F&O on 30 Dec, from Rs 379.30 to Rs 198.15. That dragged down four other stocks linked to its promoter Aditya Kumar Halwasiya, then the stock bounced up to 18% on 1 Jan when the company guided record Q3 revenue above Rs 281 crore. RPG's Harsh Goenka publicly called the rally 'false profits, market play'. It's HOT: a Dr Mukul Agrawal Short is at 3,546 views an hour, and there were 7 new YouTube videos in 24 hours. The crash itself is covered (six Instagram outliers, up to 385K). The open gaps are the bounce, the promoter's web of stocks and a famous industrialist's jab. Company facts only. Window: until the Q3 results.
 
-Runner-up: 2 (8/10): EPFO is a Google India trending search today (1,000+), and 'EPFO' is RISING (40% of the week's news came today). Creators are selling PF-by-UPI as launched (@prernagupta.official 1.3M). In fact the CBT approved the withdrawal changes on 19 Nov but they aren't notified yet, and UPI is still in testing. 3 (deep lane, 7/10): The Core today on SpiceJet: about 3,500 people jobless and Rs 450 crore of salaries and dues unpaid. 'SpiceJet' is RISING (39% of the week's news came today).
+Runner-up: 2 (8/10): Yes Bank has a new turn. SMBC will take 62% for up to Rs 53,180 crore at Rs 22.10 a share, and the shareholder EGM is on 23 Jan. The shares fell on dilution fears to about Rs 21, below the open-offer price. It's HOT, but the story is well covered (@financebyankita 502K). 3 (deep lane, 6/10): Maruti sold a record 27.43 lakh cars in 2026, yet it began 2027 with one day of dealer stock, zero factory inventory and more than 2 lakh bookings pending, after a supplier fire.
 
-## 1. The Nifty's streak is over: it ended 2026 down 3.14% at 25,309.90, its first losing year since 2015 and the end of 10 straight years of gains, while emerging markets rose 4.3%
+## 1. Cupid, the condom maker and a 2026 multibagger, fell about 48% in two sessions after its F&O debut, pulled four promoter-linked stocks down with it, then bounced 18% on a record-Q3 forecast, and Harsh Goenka called the rally 'false profits'
 
-Hot lane (the ride list's item 2; new turn: the year has closed). Carries B3 (a line worth sending) and B4 (split screen: the Nifty logo with -3.14% or 'first red year since 2015' on top) · HOT tracker: 'Nifty 2026' news 10 today of 10 this week (100%); YouTube 9 videos in 24 h, best 3,787/hr; BullTrack's 24-min explainer 28K · **9/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `nifty-2026-red-year`
+Hot lane (new; the ride-now 'listed company crashes' shape from E13). Carries B3 (a line worth sending) and B4 (split screen: the Cupid logo or a red -48% on top) · HOT: a Short at 3,546 views/hr within 72 h; YouTube 11 videos this week (7 in 24 h), 315K views; news 24 today of 75 this week (32%) · **8/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 1/2) · tracker id `cupid-fo-crash`
 
-Window: Today to Sun 3 Jan, while the year-end number is the headline. After that it turns into context for January's market reels.
+Window: Until Cupid's Q3 results (the next peg); strongest this weekend, before Monday's session.
 
 ### What's happening
-- The Nifty 50 closed the last session of 2026 on Thu 31 Dec at 25,309.90, up 231.25 points (+0.92%) on the day. It finished 2026 at -3.14% (-819.70 points) against 26,129.60 at the end of 2025 (Multibagg, 31 Dec; BullTrack puts it at -3.13%, a rounding difference).
-- It's the first losing calendar year since 2015, when the Nifty fell 4.06%, and it ends 10 straight years of gains (2016-2025). The Sensex closed at 82,249.19 (+702.77, +0.86% on the day) and fell 3.48% for the year (Multibagg).
-- Under the index it was a different year. Small caps rose about 5%, mid caps were roughly flat, Nifty India Defence rose about 22.6% and Nifty India Manufacturing about 2.4% (Multibagg).
-- The rest of the world went up. Emerging markets rose 4.3% and Asian markets 7.3% in 2026 (Multibagg). Domestic institutions kept buying, Rs 6.76 lakh crore net, down from Rs 7.73 lakh crore the year before. Foreign outflows are cited as a pressure, with no figure given.
-- The reasons in the coverage: a valuation de-rating even though earnings grew, expensive crude, rate hikes by the RBI and the US Fed, a weak rupee, foreign selling and the global AI trade unwinding (BullTrack's summary, 31 Dec).
+- Cupid entered NSE's F&O segment on Wed 30 Dec. It closed at Rs 379.30 on Mon 29 Dec, fell 23% to Rs 292.05 on 30 Dec (on 8.52 crore shares traded), then 32.2% to Rs 198.15 on 31 Dec. That's about 48% in two sessions (Business Upturn, 1 Jan).
+- On Fri 1 Jan it opened at about Rs 178, touched Rs 168.43, then rallied to Rs 233.80, up 18% from the day's low, after the company said it expects record Q3 FY27 revenue above Rs 281 crore and its highest-ever EBITDA and profit (Multibagg, Business Upturn, 1 Jan). The stock is on NSE's long-term surveillance list (LT ASM Stage 1).
+- The contagion: Cupid's promoter, chairman and MD Aditya Kumar Halwasiya (34.81% personally after buying 12.9 lakh more shares on 22-23 Dec; the promoter group holds 47.76%) is linked to other stocks that fell on 30 Dec. TFCI, where he sits on the board, fell 19.78%; Baazar Style Retail 10%; PC Jeweller 7.05%; V2 Retail 6.11% (DSIJ, 31 Dec).
+- The long run-up: up more than 7,500% over five years and about 100% over one year, even after the fall (Multibagg, 1 Jan).
+- RPG Enterprises chairman Harsh Goenka replied on X to a CNBC-TV18 post on the crash, calling it 'All false profits. Market play' (Moneylife's headline, 31 Dec; we couldn't open the page, see Watch out).
+- Why it fell, per the coverage: F&O lets traders bet against a stock for the first time, on top of profit-booking after a huge rally and a rich valuation. Several reports note that the timing alone doesn't prove F&O caused it.
 
 ### The curiosity gap
-- Anyone who started investing after 2015 has never seen the Nifty end a calendar year in the red, until this one.
-- The world went up (Asia +7.3%, emerging markets +4.3%) and India went down. Why?
-- The Nifty fell 3% but small caps rose 5%. So who actually lost money in 2026?
+- The company had just posted record profits and raised its guidance, and the stock still halved in two days. So what were people actually paying for?
+- The day traders were first allowed to bet against Cupid, it fell 23%. What does F&O entry do to a stock that ran up 7,500%?
+- One promoter, five stocks falling on the same day. How are TFCI, Baazar Style and PC Jeweller tied to a condom maker?
 
 ### How hot it is
-- trends.py 'Nifty 2026': HOT. News: 10 today of 10 this week (100%). YouTube: 12 videos this week, 9 in the last 24 h, 394,816 views; the best at 3,787/hr is a daily levels video.
-- vidIQ YouTube (IN, since 29 Dec, by views): BullTrack, '10 saal baad Nifty ka negative year! India story over?', 24 min, 28,061 views, 2,551/hr, posted 31 Dec. No Short on the streak came up.
-- Instagram outliers on the market's year (since 18 Dec): @abhyudayonmoney's '5 fastest wealth creators 2021-26' 311K (28.1x), split screen with a data chart on top; @financeby_ca.raghav's '7 popular stocks now down from their peak' 155K (78.1x), a table on the top half; @mehta_rajiv_chinubhai's 'the market has become a satta market' 115K (20.5x).
+- trends.py 'Cupid shares': FLAT on news (24 today of 75 this week, 32%). YouTube: 11 videos this week, 7 in the last 24 h, 315,082 views, best 1,405/hr. 'Halwasiya': 6 today of 22, with 3 videos in 24 h (best 2,706/hr).
+- vidIQ YouTube (IN, since 29 Dec, by views): Dr Mukul Agrawal's Short 'Cupid's protection failed! 43% crash in 2 days' 138K at 3,546/hr (31 Dec). The Valuation School 'Why Cupid Crashed?' 166K at 2,683/hr. DAY TRADER Telugu's 1 Jan market video 123K at 11,147/hr (Cupid is one segment).
+- Instagram outliers (since 19 Dec): six reels on the crash, all posted 30-31 Dec. Nothing yet on the 1 Jan bounce or on Goenka.
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@financeby_ca.raghav (Instagram, 6.1K)](https://www.instagram.com/reel/DhcjpvjO4yr) | A table of 7 popular stocks and how far they've fallen from their peak, with sarcastic commentary. Table on the top half | 154.8K | 78.1x | 27 Dec |
-| [@abhyudayonmoney (Instagram, 10.3K)](https://www.instagram.com/reel/DhNzkqwOF3Q) | India's 5 fastest wealth creators 2021-26, a listicle with an animated chart above the presenter | 310.6K | 28.1x | 21 Dec |
-| [@mehta_rajiv_chinubhai (Instagram, 16.6K)](https://www.instagram.com/reel/DhIO8rnot5d) | 'The share market has become a satta market': a one-shot talking-head rant with company examples | 115.4K | 20.5x | 19 Dec |
-| [@stocklifters (Instagram, 92.8K)](https://www.instagram.com/reel/DhlTPufTZzY) | 'Nifty to fill downside gap?': talking head with charts above | 67K | 3.6x | 30 Dec |
-| [BullTrack (YouTube, 385K)](https://www.youtube.com/watch?v=6uIhIPZY2wE) | 'First negative year in 10 years: is the India story over?': a 24-minute explainer on the reasons, sectors and levels | 28.1K | - | 31 Dec |
+| [@thevaluationschool (Instagram, 262K)](https://www.instagram.com/reel/DhkmxWBgjnU) | 'Why Cupid crashed?': a talking head on how F&O lets bears finally short an expensive stock | 385.5K | 6.1x | 30 Dec |
+| [@finsight20 (Instagram, 79K)](https://www.instagram.com/reel/DhkGSkcRnxl) | 'CUPID SHARES CRASH 26%': a talking head with charts and headlines | 255.7K | 4.3x | 30 Dec |
+| [@officialbossinvestor (Instagram, 1.3K)](https://www.instagram.com/reel/Dhk_BR6K8_v) | An order-book screen (lakhs of sellers, zero buyers, 'Rs 10,200 crore wiped out on day 1'), then the contagion | 173.4K | 120.8x | 30 Dec |
+| [@shefali.mindfultrader (Instagram, 14K)](https://www.instagram.com/reel/DhkXjjyv3A0) | 'It was on the surveillance list and still got F&O. Whose fault?' A talking head ending on a question | 86.4K | 19.4x | 30 Dec |
+| [@tradingmonksresearch (Instagram, 16K)](https://www.instagram.com/reel/DhmxURvv4Is) | 'From Rs 2 to Rs 475, then 40% down in 2 days': split screen, a chart on top and the presenter below | 72.9K | 6.6x | 31 Dec |
+| [Dr. Mukul Agrawal (YouTube Short, 1.85M)](https://www.youtube.com/watch?v=ljS4pcfrq5A) | 'Cupid's protection failed! 43% crash in 2 days': the pun plus the F&O explanation | 138.3K | 3.8x | 31 Dec |
 
-_The breakouts are year-end tables and charts on the top half (wealth creators, fallen stocks). The streak itself has long YouTube videos and TV desks, but no short. Nobody has taken the angle that India fell while the world rose, or that small caps did better than the Nifty._
+_The 30 Dec crash has been made several times over, as F&O explainers and puns. Nobody has made the 1 Jan bounce on record guidance, the promoter's web of five stocks as one story, or Harsh Goenka's 'false profits' jab._
 
 ### Facts and sources
-- Nifty 25,309.90 on 31 Dec (+231.25, +0.92%); 2026 -3.14% (-819.70) vs 26,129.60; 10-year streak (2016-2025) ended; 2015 -4.06%; Sensex 82,249.19 (+702.77, +0.86%), 2026 -3.48%; small caps about +5%, mid caps flat, defence +22.6%, manufacturing +2.4%; DII net Rs 6.76 lakh cr (Rs 7.73 lakh cr before); EM +4.3%, Asia +7.3%. — [Multibagg Market Pulse, 31 Dec 2026 (opened today)](https://www.multibagg.ai/market-pulse/articles/nifty-ends-winning-streak-2026)
-- The same closes (25,309.90; 82,249.19), Nifty 2026 -3.13%, Sensex -3.48%, and the causes listed: de-rating, crude, rate hikes, rupee, FII selling, AI trade. — [BullTrack video description, YouTube, 31 Dec 2026 (via vidIQ)](https://www.youtube.com/watch?v=6uIhIPZY2wE)
-- Sources disagree on the close. Investing.com's 4 pm report gave 25,259.50 (+180.85, +0.72%) and Sensex 82,253.23, earlier than the final settlement. The newest figure, 25,309.90, is given above. — [Investing.com India, 31 Dec 2026 (opened today)](https://in.investing.com/news/stock-market-news/india-shares-higher-at-close-of-trade-nifty-50-up-072-5776999)
+- Closes Rs 379.30 (29 Dec), Rs 292.05 (30 Dec, -23%, 8.52 crore shares), Rs 198.15 (31 Dec, -32.2%); about 48% over two sessions; Rs 233.80 on 1 Jan morning (+17.99%); Q3 FY27 revenue guided above Rs 281 crore, with record EBITDA and profit. — [Business Upturn, 1 Jan 2027 (opened today)](https://businessupturn.com/finance/stock-market/cupid-rebounds-after-guiding-to-record-third-quarter-revenue-following-a-48-percent-fall-across-two-sessions/)
+- F&O entry 30 Dec; more than 48% down over two sessions; 1 Jan intraday low Rs 168.43 and high Rs 233.80 (+18%); up more than 7,500% over five years and about 100% over one year; LT ASM Stage 1. — [Multibagg Market Pulse, 1 Jan 2027 (opened today)](https://www.multibagg.ai/market-pulse/articles/cupid-q3-rally-risks)
+- 30 Dec falls: Cupid -23%, TFCI -19.78%, Baazar Style Retail -10%, PC Jeweller -7.05%, V2 Retail -6.11%. Halwasiya is Cupid's promoter, chairman and MD (34.81% personally after buying 12.90 lakh shares on 22-23 Dec; promoter group 47.76%) and on TFCI's board. — [DSIJ, 31 Dec 2026 (opened today)](https://insights.dsij.in/dsijarticledetail/cupid-crashes-another-20-check-performance-of-other-portfolio-stocks-of-aditya-halwasiya-and-key-reason-behind-the-fall-61302)
+- Harsh Goenka calls Cupid's rally 'all false profits, market play' (a reply on X to a CNBC-TV18 post). Headline and search summary only: the page returned 403 when we tried to open it. — [Moneylife, 31 Dec 2026 (not opened)](https://www.moneylife.in/article/cupid-stock-crashes-after-fo-debut-harsh-goenka-calls-its-rally-all-false-profits-market-play/82626.html)
+- Sources disagree on the size of the fall: 20%, 23%, 26% and 28% for 30 Dec, depending on intraday versus close, and 38% to 53% over two or three sessions. The closes above (23%, 32.2%, about 48%) are the newest and most complete set. — [Goodreturns and Upstox headlines, 30-31 Dec 2026 (not opened)](https://www.goodreturns.in/news/cupid-share-price-crash-what-triggered-28-lower-circuit-cupid-nse-f-o-debut-multibagger-condom-stock-1557165.html)
 
 ### Watch out
-- Index facts only: no 'buy the dip', no 2027 target, no level calls, no list of stocks to hold. What happened and why is fine.
-- SEBI price-data rule: report the yearly change as news. No price chart with levels, and no analyst targets (the five brokerages' 28,904 average target stays out).
-- Use 3.14% (819.70 / 26,129.60). Some outlets say 3.1% or 3.13%, so round consistently.
-- The Asia and EM figures are one outlet's and the index behind them isn't named. Say 'emerging markets' as a group, or drop the figure.
-- No minister or politician in footage or on the cover (the E16 rule).
+- Company facts only: no buy, hold, sell or 'buy the dip' call, and no price levels or support and resistance. The SEBI price-data rule applies: report the move as news, without a price chart.
+- Don't call it manipulation or fraud. Nobody has been charged. Goenka's words are his opinion, so attribute them to him and use his public X post (no invented lines; a photo is fine).
+- Before quoting Goenka word for word, open the X post itself. We couldn't open Moneylife's page.
+- A condom brand: keep the humour on the market and the herd. Instagram may limit sexual imagery, so use the logo and pack, not innuendo visuals.
+- The Halwasiya-linked stocks fell on sentiment. Say they are 'linked to the promoter', not that Cupid's fall caused theirs.
 
-## 2. EPFO is trending on New Year's Day: the PF changes everyone is posting (withdraw up to 90%, a 10% minimum balance, final settlement after 2 months instead of 12) were approved by the CBT on 19 Nov but aren't notified yet, and PF by UPI is still in testing
+## 2. Japan's SMBC will take control of Yes Bank, 62% for up to Rs 53,180 crore at Rs 22.10 a share, India's biggest bank deal, and the shares fell below that price on dilution fears. Shareholders vote on 23 Jan
 
-Hot lane (new; a Google India trending search today). Carries B3 and B4 (split screen: the EPFO logo with '90%' or 'not yet notified' on top) · RISING tracker: 'EPFO' news 40 today of 100 this week (40%); Google India trending 'कर्मचारी भविष्य निधि संगठन' 1,000+; YouTube best 2,301/hr · **8/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 0/2, known name 2/2) · tracker id `epfo-2027-changes`
+Hot lane (tracked; new turn: EGM date set, shares fell below the offer price). Carries B3 and B4 (split screen: the Yes Bank and SMBC logos with '62%' on top) · HOT tracker: YouTube 18 videos this week (10 in 24 h), 517,697 views, best 3,007/hr; news 4 today of 49 this week (8%) · **8/10** (momentum 3/3, stake 1/1, shareability 1/2, gap 1/2, known name 2/2) · tracker id `yes-bank-smbc`
 
-Window: Until EPFO notifies the changes or launches UPI withdrawal, and whenever it does. The 1 Jan search wave fades in 2-3 days.
+Window: Until the EGM on Sat 23 Jan. The open offer and RBI approval come after that.
 
 ### What's happening
-- The withdrawal reforms were approved by EPFO's Central Board of Trustees (CBT) on 19 Nov 2026. The minimum balance that must stay in the account falls from 25% to 10% of contributions. Eligible members can withdraw up to 90% of the available balance. The wait for final settlement after leaving a job falls from 12 months to 2. Partial withdrawals are grouped into three categories. None of this is formally notified yet, so the old rules still apply (Daily Jagran, updated 1 Jan 2027).
-- Already in effect, per the same report: the EPF wage ceiling rose from Rs 15,000 to Rs 25,000 on 17 Sept 2026, and three new schemes (EPF, EPS and EDLI 2026) replaced the 1952, 1995 and 1976 ones on 29 June 2026, with contributions unchanged at 12%. Auto-settlement of advance claims now goes up to Rs 5 lakh.
-- Still not launched: PF withdrawal by UPI through BHIM is in testing, with rollout expected in late 2026 or early 2027. The Systematic Withdrawal Plan (a monthly, quarterly or half-yearly payout for retirees) is a proposal still under consideration (Daily Jagran).
+- Yes Bank's board approved the deal on 30 Dec. SMBC will infuse up to Rs 53,180 crore of fresh equity (at least Rs 16,000 crore) at Rs 22.10 a share (Rs 2 face value plus a Rs 20.10 premium, about 1.3x book), and merge its four Indian branches into Yes Bank for Rs 16,748 crore in shares. The total is up to Rs 69,928 crore, about $7.5 billion (The Indian Wire, 30 Dec).
+- SMBC's stake goes from 24.89% to at least 62%, and up to 74% depending on the open offer. It must make an open offer for up to 26% of the expanded capital, at the same Rs 22.10 (The Indian Wire; IANS, 31 Dec).
+- The shares fell. They dropped almost 7% early on 31 Dec to Rs 20.22 from Rs 22.02 (IANS). One report has them closing at Rs 21.08 (-4.27%) and Business Standard says -3.2%, so the close is unconfirmed. Nomura estimated EPS dilution of about 5% from the branch merger alone, and 11% if nobody tenders in the open offer (search summaries).
+- Approvals needed: shareholders at an EGM on 23 Jan, the RBI, CCI, SEBI, the exchanges, the Government of India and Japan's FSA (The Indian Wire). SMBC is also seeking control of all non-independent board seats and an RBI rule relaxation (Indian Express headline, 1 Jan).
 
 ### The curiosity gap
-- Lakhs of people watched 'withdraw your PF by UPI' reels last week. It isn't switched on yet.
-- The board has said yes to taking out 90% of your PF. So why can't you do it today?
-- The wage ceiling went to Rs 25,000 in September. Did your take-home change, and did anyone tell you?
+- A Japanese bank is paying Rs 22.10 a share, and the market sells the stock at about Rs 21. Why would anyone sell below the price a buyer just offered?
+- The bank that collapsed in 2020 and was rescued by SBI now gets a foreign owner. Who actually owns Yes Bank after this?
+- Lakhs of retail holders are still waiting on Yes Bank. Does the deal help them or dilute them?
 
 ### How hot it is
-- Google Trends India, trending now: 'कर्मचारी भविष्य निधि संगठन' (EPFO in Hindi) 1,000+, the second-largest money search on the list.
-- trends.py 'EPFO': RISING. News: 40 today of 100 this week. YouTube: 14 videos this week, 9 in the last 24 h, 676,232 views; the best at 2,301/hr is 'EPFO New Rules 2026: Rs 34,375 a month from PF? New SWP rule' (221K in 96 h).
-- Instagram outliers (since 18 Dec): @prernagupta.official's PF-via-UPI reel 1.3M (8.0x); @salonigandhi10's 'EPF new update: PF via UPI' 568K (10.0x); @fintechanurag's 'New PF rule' 299K (6.6x); @easeyourfinances on Form 121 and TDS 252K (4.1x). TikTok: @itskuldeepsinghania's '1 January: 3 major financial changes' 108K (6.2x).
+- trends.py 'Yes Bank SMBC': HOT. YouTube: 18 videos this week, 10 in the last 24 h, best 3,007/hr ('Yes Bank approves the big deal, SMBC to become promoter', 144K in 48 h). News: 4 today of 49 this week.
+- Instagram outliers (since 19 Dec): @financebyankita 502K (4.3x); @therakeshbansal 238K; @mr_chadda07 196K (3.9x, a roast of Yes Bank holders); @arstrades7 96K (15.0x, split screen).
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@prernagupta.official (Instagram, 52.5K)](https://www.instagram.com/reel/DhVK2_kBfNv) | 'PF withdrawal via UPI? By Dec 2026': split screen, a PF balance screen recording on top | 1.3M | 8.0x | 24 Dec |
-| [@salonigandhi10 (Instagram, 126K)](https://www.instagram.com/reel/DhcwABGom11) | 'EPF new update: PF withdrawal via UPI', a screen-recorded walkthrough | 567.8K | 10.0x | 27 Dec |
-| [@fintechanurag (Instagram, 106K)](https://www.instagram.com/reel/DhSRpo6yG7u) | 'New PF rule': withdraw without an agent, with animated UI steps | 299K | 6.6x | 23 Dec |
-| [@easeyourfinances (Instagram, 84K)](https://www.instagram.com/reel/DhFxcciyrsU) | PF withdrawal over Rs 50,000 and Form 121 to avoid TDS, split screen | 252.4K | 4.1x | 18 Dec |
-| [@itskuldeepsinghania (TikTok, 121K)](https://www.tiktok.com/@itskuldeepsinghania/video/7724752757558725902) | '1 January 2027: 3 major financial changes', a two-person skit | 108.2K | 6.2x | 29 Dec |
+| [@financebyankita (Instagram, 493K)](https://www.instagram.com/reel/DhdBKyXKQaR) | 'Yes Bank UNO reverse': the handshake of both logos on the top half, a presenter below | 501.7K | 4.3x | 27 Dec |
+| [@therakeshbansal (Instagram, 738K)](https://www.instagram.com/reel/DhXjxIIB0-Z) | 'Yes Bank's owner will change? Japan's 51% plan': a talking head with B-roll | 237.6K | 2.2x | 25 Dec |
+| [@mr_chadda07 (Instagram, 11K)](https://www.instagram.com/reel/DhHo1lDTe40) | 'Yes Bank: a share or a family heirloom?': a car-vlog roast of holders who never sell | 196.2K | 3.9x | 19 Dec |
+| [@arstrades7 (Instagram, 12K)](https://www.instagram.com/reel/DhZh0gxt_VW) | 'Japan buying Yes Bank? 26% open offer explained': split screen | 95.7K | 15.0x | 26 Dec |
 
-_The PF-by-UPI how-to is saturated (four reels over 250K in two weeks), so this scores 0 on gap. Nobody has made the myth-bust: what's actually live today versus what's only approved or still in testing._
+_The takeover was covered before the board approved it, from 19 to 27 Dec. Since the approval, nobody has made the odd bit: the stock trades below the Rs 22.10 that SMBC is paying._
 
 ### Facts and sources
-- CBT approval 19 Nov 2026 (not notified): minimum balance 25% to 10%, up to 90% withdrawable, final settlement 12 to 2 months, three withdrawal categories. In effect: wage ceiling Rs 15,000 to Rs 25,000 from 17 Sept 2026; EPF/EPS/EDLI Schemes 2026 from 29 June 2026; auto-settlement up to Rs 5 lakh. UPI (BHIM) in testing; SWP proposed. — [Daily Jagran English, 15 Dec 2026, updated 1 Jan 2027 (opened today)](https://www.thedailyjagran.com/business/news/pf-withdrawal-rules-2027-epfo-top-5-changes-systematic-withdrawal-plan-upi-atm-epfo-3-point-0-10339985)
+- Rs 22.10 a share (Rs 20.10 premium; about 1.30x book); up to Rs 53,180 crore fresh equity (minimum Rs 16,000 crore); branch merger Rs 16,748 crore; total up to Rs 69,928 crore (about $7.5 bn); stake 24.89% to at least 62%; open offer up to 26% at Rs 22.10; EGM 23 Jan 2027; approvals: RBI, CCI, SEBI, exchanges, GoI, Japan FSA. — [The Indian Wire, 30 Dec 2026 (opened today)](https://www.theindianwire.com/business/yes-bank-smbc-deal-53180-crore-62-percent-stake-open-offer-357197/)
+- Shares almost 7% lower in early trade on 31 Dec at Rs 20.22 (from Rs 22.02); stake to 62-74%; four-branch merger about Rs 16,750 crore. — [IANS, 31 Dec 2026 (opened today)](https://ianslive.in/yes-bank-shares-fall-7-pc-after-smbc-investment-proposal--20261231121027)
+- Sources differ on the 31 Dec close: Rs 21.08 (-4.27%) per Marketspeaker, -3.2% per Business Standard. Neither page was opened, so say 'below Rs 22.10' rather than giving a close. — [Business Standard, 31 Dec 2026 (not opened)](https://www.business-standard.com/industry/banking/smbc-deal-fails-to-lift-yes-bank-shares-fall-3-2-after-six-session-rally-126123100921_1.html)
 
 ### Watch out
-- One secondary source. Confirm the 19 Nov CBT decisions and the Rs 25,000 wage ceiling on the Labour Ministry's press release (PIB) or epfindia.gov.in before scripting. The wage-ceiling date especially.
-- Don't repeat the unconfirmed limits (UPI withdrawals of 75%, ATM withdrawals of 50%). Nothing official sets UPI or ATM limits yet.
-- We made EPFO reels before (X4, X5). This needs the new turn (approved but not live), not a repeat.
-- No minister on screen: the labour minister chairs the CBT.
+- No tender, hold or sell call on the open offer, and no analyst target (Nomura's Rs 20 stays out).
+- 'India's biggest bank deal' and 'record' are Fortune's framing. Say 'about $7.5 billion' instead.
+- The 2020 rescue is context (SBI led the reconstruction). Keep any real banker's face to real photos only.
 
-## 3. SpiceJet on New Year's Day: about 3,500 people jobless, Rs 450 crore of salaries and dues unpaid, the fleet largely grounded and cannibalised for parts, and it wants Rs 1,350 crore of government-backed credit (via The Core)
+## 3. Maruti sold a record 27.43 lakh cars in 2026, yet it began 2027 with one day of dealer stock, zero at the factory and more than 2 lakh bookings waiting, after a fire at one plastic-parts supplier
 
-Deep lane (The Core, today; Anjuli Bhargava's opinion piece). Carries B3 and B4 (split screen: a grounded SpiceJet plane or the logo with Rs 450 crore on top) · RISING tracker: 'SpiceJet' news 39 today of 100 this week (39%); Instagram news reels 551K (46x) and 211K; YouTube best 352/hr · **7/10** (momentum 2/3, stake 0/1, shareability 2/2, gap 1/2, known name 2/2) · tracker id `spicejet-grounded`
+Deep lane (a wire report via Business Standard, 1 Jan, and Maruti's own sales call). Carries B3 and B4 (split screen: the Maruti logo with '1 day' or '2 lakh waiting' on top) · COLD on news for 'Maruti Suzuki inventory' (0 today of 2 this week); Instagram auto reels on the fire 121K-1M · **6/10** (momentum 0/3, stake 0/1, shareability 2/2, gap 2/2, known name 2/2) · tracker id `maruti-one-day-stock`
 
-Window: Alive while it's grounded. The next pegs are the overdue results and the monitoring-agency reports SpiceJet has promised by 11 Jan 2027.
+Window: About two weeks. Maruti expects a clearer picture of recovery and waiting periods in 10-15 days (from 1 Jan). Q3 results are later in January.
 
 ### What's happening
-- The Core (1 Jan) says about 3,500 SpiceJet employees are jobless and Rs 450 crore of salaries and other payments are unpaid. The airline is seeking Rs 1,350 crore still pending under the government's ECLGS credit-guarantee scheme. The fleet is largely grounded and cannibalised for parts, and the airport slots it vacated sit unused.
-- Lessors, vendors and pilot associations want full payment before flying resumes. CMD Ajay Singh has reportedly offered to step down, and talks on a successor aren't final. The 'Cow Group' revival proposal is, in the piece's words, taken seriously by few (The Core).
-- The Core's context: SpiceJet's best was a Rs 566 crore profit in 2016-18. Go First folded in May 2023. The column ends by asking whether Singh was trying to save the airline or diverting its funds, and calls for an investigation. It doesn't say funds were diverted.
-- Also reported (headlines, not opened today): Reuters on 31 Dec, 'SpiceJet delays overdue June-quarter results amid funding crisis'. BSE suspended trading in the shares from 10 Dec over late results, and SpiceJet has appealed to SAT (Deccan Herald, Moneylife, mid-Dec).
+- Maruti closed calendar 2026 with record sales of 27.43 lakh units (+17%): 21.52 lakh in India and 4.92 lakh exports, both records (AIR News, 1 Jan, from the company's monthly call).
+- But it began January with about one day of stock at dealers, against three days a year earlier, with factory inventory at zero and more than 2 lakh customer bookings pending, said Partho Banerjee, Senior Executive Officer, Marketing and Sales (AIR News, 1 Jan; Business Standard headline, 1 Jan).
+- The cause: a 12 Dec fire at a plastic auto-parts supplier in Manesar. Maruti estimated the hit at about 35,000 units in FY27. Its Haryana plants were affected and Gujarat wasn't (Autocar Professional, 22 Dec). Dispatches resume once the plants restart 'next week'.
 
 ### The curiosity gap
-- An airline that made Rs 566 crore not long ago now owes its own staff Rs 450 crore. Where did the money go?
-- The planes sit parked and stripped for parts. Who gets paid first, the lessors or the 3,500 staff?
-- Shareholders can't even sell: trading is suspended. What happens to a listed airline that stops flying?
+- India's biggest carmaker had its best year ever, and right now it has almost nothing to sell. How does that happen?
+- One fire at one plastic-parts supplier stopped the country's largest car factories. How fragile is the supply chain behind your car?
+- More than 2 lakh people have paid a booking amount and are waiting. What does one day of stock mean for them?
 
 ### How hot it is
-- trends.py 'SpiceJet': RISING. News: 39 today of 100 this week. YouTube: 19 videos this week, best 352/hr ('SpiceJet denies fund diversion claims as employees flag financial irregularities', 25K in 72 h).
-- Instagram outliers (since 10 Dec): @bharat24liv's 'SpiceJet in deep crisis: notice to vacate office' 551K (46.0x); @tv9delhincr's 'SpiceJet's bad phase' 211K (4.9x); @etnow's protest clip 108K (28.5x); @republicworld's staff interviews 80K (8.6x); @moneycontrolcom 78K (2.9x).
+- trends.py 'Maruti Suzuki inventory': COLD (news 0 today of 2 this week; YouTube 4 videos, best 91/hr).
+- Instagram outliers (since 10 Dec): auto creators on delivery delays: @ashishshokeen9 1M (11.2x), @pakdu.com253 140K (7.0x, split screen), @singh_pra29 121K (36.7x). Business angle: @sasswcass on Maruti-Toyota rebadging, 514K (19.4x).
 
 ### What others are making
 
 | Who | What | Views | vs usual | When |
 |---|---|---|---|---|
-| [@bharat24liv (Instagram, 952K)](https://www.instagram.com/reel/DhV6dZ1Mr1O) | Breaking-news card: SpiceJet told to vacate its office, staff unpaid | 551.2K | 46.0x | 24 Dec |
-| [@tv9delhincr (Instagram, 660K)](https://www.instagram.com/reel/DhIAXmyvn1n) | Split screen, a 'breaking news' banner over SpiceJet take-off footage: 'will people have to quit their jobs?' | 210.8K | 4.9x | 19 Dec |
-| [@etnow (Instagram, 291K)](https://www.instagram.com/reel/DhNE33PB3tI) | Raw footage of the protest outside the Gurugram HQ over salaries and PF dues | 108K | 28.5x | 21 Dec |
-| [@republicworld (Instagram, 784K)](https://www.instagram.com/reel/DhNv_pIijPZ) | Street interviews: staff unpaid since June | 80.1K | 8.6x | 21 Dec |
+| [@ashishshokeen9 (Instagram, 39K)](https://www.instagram.com/reel/Dhkx1yxhaJ8) | 'The fire was set by Maruti': a talking head on Maruti pricing 2027 models at 2026 prices after the fire | 1M | 11.2x | 30 Dec |
+| [@pakdu.com253 (Instagram, 33K)](https://www.instagram.com/reel/Dg7cdzahJbM) | Split-screen local news: a vendor fire stops Maruti's parts supply, with Brezza waiting times | 139.9K | 7.0x | 14 Dec |
+| [@singh_pra29 (Instagram, 153)](https://www.instagram.com/reel/DhDYBIkxbA2) | 'Bad news for Maruti buyers': a single-shot talking head | 121.4K | 36.7x | 17 Dec |
+| [@sasswcass (Instagram, 326K)](https://www.instagram.com/reel/DhdIUqoSy0d) | 'Why is Maruti helping Toyota?': a split-screen business case study (adjacent topic) | 514.2K | 19.4x | 28 Dec |
 
-_Only news channels have posted, all on the protest and eviction angle. No creator has followed the money: the profit-to-debt turn, who gets paid first, or the shareholders stuck under a trading suspension._
+_Auto creators made the fire into a buyer warning in mid-December. Nobody has put the paradox together: a record year, and one day of stock on 1 Jan._
 
 ### Facts and sources
-- About 3,500 jobless; Rs 450 cr of salaries and dues unpaid; Rs 1,350 cr sought under ECLGS; peak profit Rs 566 cr (2016-18); fleet largely grounded and cannibalised; Ajay Singh reportedly offered to step down; lessors, vendors and pilots want full payment; Go First folded May 2023. — [The Core, Anjuli Bhargava (opinion), 1 Jan 2027 (opened today)](https://www.thecore.in/opinion/the-unfolding-spicejet-saga-and-its-repercussions-878026)
-- Context (headline only, not opened): 'India's SpiceJet delays overdue June-quarter results amid funding crisis'. — [Reuters, 31 Dec 2026 (via deep_leads)](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUQ0blVsSEM4bVdGV1ZSODAzbWdXd0tOZDloYUFqQTFiNlJJa3hIQm4wM01ja19ZOW4yTnFIUi1ITTlUaVh6THNTNGJaRnU5dTViN2w4em9Ydk1VN3NpTjBxdWJoSjNRRGIzUVlDMW90cEJzVlR3bFRZMGg1WmhQZmlKODhYc1hmb3FyYnpiLVBVWGl1dVpsVHlOc0s3Qk9KTXFTZ1Z0N2psenlSNUdoa1dQMFRuNENiYVV3?oc=5)
+- CY2026 27.43 lakh (+17%), domestic 21.52 lakh, exports 4.92 lakh; dealer stock 1 day (3 a year ago); factory inventory zero; over 2 lakh bookings pending as of 1 Jan; plants restart next week; clarity in 10-15 days (Partho Banerjee). — [AIR News, 1 Jan 2027 (opened today)](https://www.airnews.in/articles/fc2bd0ce71-maruti-suzuki-dealer-stock-slumps-to-one-day-despite-record-27-43-lakh-cy26-sales?feed=auto)
+- Fire on 12 Dec at a plastic auto-parts supplier in Manesar; an impact of about 35,000 units in FY 2026-27; Haryana plants affected, Gujarat not. — [Autocar Professional, 22 Dec 2026 (opened today; context, older than a week)](https://www.autocarpro.in/news/maruti-suzuki-estimates-35000-unit-fy27-production-impact-after-supplier-fire-136749)
+- Headline: 'Maruti Suzuki factory inventory hits zero, dealer stocks at one-day supply'. The page returned 403. A search summary also gives December sales -19.1% to 1,76,153 units, which we haven't confirmed on a page. — [Business Standard, 1 Jan 2027 (not opened)](https://www.business-standard.com/companies/news/maruti-suzuki-factory-inventory-hits-zero-dealer-stocks-at-one-day-supply-127010100508_1.html)
 
 ### Watch out
-- The figures come from an opinion column. Check the Rs 450 crore and the 3,500 against a news report (PTI or Reuters) before they become the headline number.
-- Don't say funds were diverted. It's alleged, and the piece itself says the jury is out. Ajay Singh is a real person: use only his real photos and his words.
-- Confirm whether the BSE trading suspension still stands (SAT hearing) before saying shareholders can't sell.
-- Credit The Core in the caption ('via The Core'). Don't copy its text.
+- Company facts only: no buy or sell call on Maruti shares, and no 'book now before the waiting grows' (that's a seller's line).
+- Check the December -19.1% on Maruti's own press release before using it.
+- The supplier isn't named. Don't guess which one.
 
 ## Stories we're tracking
 
@@ -143,28 +146,30 @@ Full board: research/desk/TRACKER.md
 
 | Story | Now | Direction | Day | Status |
 |---|---|---|---|---|
-| Adani in talks with IndiGo co-founder Gangwal on a new airline (`adani-gangwal-airline`) | COLD | steady | 15 | active |
-| Sridhar Vembu loses appeal: $1.7 bn (~Rs 15,702 cr) divorce bond upheld (`vembu-divorce-bond`) | FLAT | steady | 11 | active |
-| SAT sets aside SEBI's Rs 512.5 cr Franklin Templeton refund order (`franklin-templeton-sat-refund`) | FLAT | fading | 9 | active |
-| Anthropic record close $157.05, above index-entry price; >$2 trillion (`anthropic-record-2t`) | FLAT | fading | 8 | active |
-| US 45-day inquiry into offshoring of professional work; India offshore centres $98.4 bn (`us-offshoring-review`) | COLD | steady | 8 | active |
-| Gold and silver's 2026: worst year in a decade (`gold-silver-2026`) | HOT | rising | 5 | active |
-| Tata Sons AGM deadline 31 Dec; trusts told to settle by 15 Jan (`tata-sons-agm`) | FLAT | fading | 3 | active |
-| Yes Bank: SMFG weighs majority control; board meets 30 Dec (`yes-bank-smbc`) | FLAT | fading | 3 | active |
-| Maids booked like cabs: Snabbit loss Rs 167.75 cr on Rs 12.25 cr revenue (via The Core) (`maids-like-cabs`) | HOT | new | 2 | active |
-| Nifty ends 2026 -3.14% at 25,309.90: first losing year since 2015, 10-year streak over (`nifty-2026-red-year`) | - | new | 1 | active |
-| EPFO trending: CBT-approved PF changes (90%, 10% balance, 2 months) not yet notified; UPI still testing (`epfo-2027-changes`) | - | new | 1 | active |
-| SpiceJet grounded: ~3,500 jobless, Rs 450 cr unpaid, seeks Rs 1,350 cr ECLGS (via The Core) (`spicejet-grounded`) | - | new | 1 | active |
+| Adani in talks with IndiGo co-founder Gangwal on a new airline (`adani-gangwal-airline`) | COLD | fading | 16 | active |
+| Sridhar Vembu loses appeal: $1.7 bn (~Rs 15,702 cr) divorce bond upheld (`vembu-divorce-bond`) | FLAT | steady | 12 | active |
+| SAT sets aside SEBI's Rs 512.5 cr Franklin Templeton refund order (`franklin-templeton-sat-refund`) | RISING | rising | 10 | active |
+| Anthropic record close $157.05, above index-entry price; >$2 trillion (`anthropic-record-2t`) | FLAT | rising | 9 | active |
+| US 45-day inquiry into offshoring of professional work; India offshore centres $98.4 bn (`us-offshoring-review`) | COLD | fading | 9 | active |
+| Gold and silver's 2026: worst year in a decade (`gold-silver-2026`) | HOT | fading | 6 | active |
+| Tata Sons AGM deadline 31 Dec; trusts told to settle by 15 Jan (`tata-sons-agm`) | FLAT | steady | 4 | active |
+| Yes Bank: SMFG weighs majority control; board meets 30 Dec (`yes-bank-smbc`) | FLAT | rising | 4 | active |
+| Maids booked like cabs: Snabbit loss Rs 167.75 cr on Rs 12.25 cr revenue (via The Core) (`maids-like-cabs`) | HOT | rising | 3 | active |
+| Nifty ends 2026 -3.14% at 25,309.90: first losing year since 2015, 10-year streak over (`nifty-2026-red-year`) | RISING | new | 2 | active |
+| EPFO trending: CBT-approved PF changes (90%, 10% balance, 2 months) not yet notified; UPI still testing (`epfo-2027-changes`) | FLAT | new | 2 | active |
+| SpiceJet grounded: ~3,500 jobless, Rs 450 cr unpaid, seeks Rs 1,350 cr ECLGS (via The Core) (`spicejet-grounded`) | FLAT | new | 2 | active |
+| Cupid: 48% crash in two sessions after F&O debut, Halwasiya-linked stocks fall, rebound on Q3 guidance (`cupid-fo-crash`) | - | new | 1 | active |
+| Maruti: record 27.43 lakh CY26 sales, but dealers start 2027 with one day of stock and factory inventory at zero after a supplier fire (`maruti-one-day-stock`) | - | new | 1 | active |
 
 ## Also on the wire
-- Board: Gold-silver 2026 (the ride list's item 3) has a new turn. 2026 was gold's worst year since 2013 and silver's worst since 1981 (BusinessToday, 31 Dec): gold fell nearly 18% internationally and about 7.5% in India (from Rs 1,32,941 per 10 g, MCX about Rs 1.23 lakh; the January peak was Rs 1,76,306), and silver fell over 40% to about $42.19 an ounce. The 15% import duty and the weak rupee cushioned Indian buyers. trends.py has it COLD on news (the year-end piece is one story), so it isn't in today's three, but it's a clean January peg with the 1 Feb Budget. The BusinessToday page carried a hidden instruction to rewrite its ending. We ignored it, and the figures above are as published. Yes Bank: HOT but saturated (news 100%; 'येस बैंक' 200+ on Google trending; YouTube 8 videos in 24 h), so yesterday's research stands. Tata Sons: no report yet on whether the AGM was held by its 31 Dec deadline.
-- Tracker: jan-1-2027-rules, nifty-streak-2026 (replaced by today's nifty-2026-red-year) and spicejet-cow-group (replaced by spicejet-grounded) were retired by the check. maids-like-cabs read HOT, but that's a false positive: its YouTube top result was a cricket highlights video. The Snabbit query itself is COLD (1,024 views this week).
-- Also seen, not graded: The Core, 1 Jan, 'Bullet trains to fighter jets: will India deliver its 2027 promises?'. Reuters, 31 Dec: oil up 7% as the US weighs resuming Iran strikes; the dollar's best year in a decade; a 15% US tariff on refined copper (metal stocks rallied). Moneylife: RBI flags stress at NBFCs as gold loans surge. No mainboard IPO has announced a January opening yet, and five issues (Oswal Cables, Transline and others) list on 4 Jan.
-- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits used: 20 (three outlier searches, one YouTube search).
+- Board: nifty-2026-red-year is RISING with a new turn. ET, 1 Jan, says four stocks (HDFC Bank, Reliance, Infosys and Airtel) ended the Nifty's 10-year winning streak, and the first session of 2027 closed flat, Nifty 25,275.50 (-0.14%) per Asianet (headline and search summary only). Akhilesh's own smallcap-return draft from 1 Jan is in the repo and unapproved; yesterday's research stands. gold-silver-2026 reads HOT on YouTube but fading on news. epfo-2027-changes, spicejet-grounded and tata-sons-agm are FLAT. adani-gangwal-airline and us-offshoring-review are COLD, on a first cold check.
+- Also seen, not graded: RBI's new Rs 10 and Rs 20 notes (thicker paper, better security) and varnished Rs 100 notes, announced 1 Jan. It's HOT (a 2027-changes Short at 126K in 24 h), but it's an everyday-money story with no investor stake. The Open Magazine number: 581.14 crore soiled Rs 100 notes were destroyed in FY26, and old notes stay legal tender. Swiggy fell 8% on 1 Jan after Zepto raised Rs 444 crore before its IPO (FLAT, few videos). SEBI on 1 Jan scrapped the extra FPI disclosure rules and approved a beta of optional T+0 settlement (COLD). Ola Electric fell 28% in 2026 and trades below its IPO price ahead of its January F&O debut. That's one to watch after Cupid.
+- This week's plan in docs/strategy.md is still the week of 28 Dec. Its dated pegs (1 Jan fraud rules, 31 Dec Nifty year) have passed, and the strategist's 3 Jan campaign review sets January. Today's picks carry the standing bets, B3 and B4.
+- Tool changes: no Higgsfield keys on this machine, so model_live.py refresh was skipped. vidIQ credits used: 20 (three outlier searches, one YouTube search). Moneylife and Business Standard pages returned 403; their figures are marked 'not opened'.
 
 ## Where we stand
 
-784 followers (+0 this week)  
+784 followers (+1 this week)  
 Last reel (Space and semiconductor sectors for long-term investors: Centum, MTAR (space); CG Power, Kaynes (semis); read the chart setup before entry): 400 plays so far, 63% swiped away in the first 3 s  
 What every reel is testing:  
 - A line worth sending: shares per 1,000 plays 4.6 now, target 8 (4 of 4 reels in)
