@@ -8,7 +8,7 @@ Runner-up: 2 (8/10): Yes Bank has a new turn. SMBC will take 62% for up to Rs 53
 
 ## 1. Cupid, the condom maker and a 2026 multibagger, fell about 48% in two sessions after its F&O debut, pulled four promoter-linked stocks down with it, then bounced 18% on a record-Q3 forecast, and Harsh Goenka called the rally 'false profits'
 
-Hot lane (new; the ride-now 'listed company crashes' shape from E13). Carries B3 (a line worth sending) and B4 (split screen: the Cupid logo or a red -48% on top) · HOT: a Short at 3,546 views/hr within 72 h; YouTube 11 videos this week (7 in 24 h), 315K views; news 24 today of 75 this week (32%) · **8/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 1/2) · tracker id `cupid-fo-crash`
+Hot lane (new; the ride-now 'listed company crashes' shape from E13). Carries B3 (a line worth sending) and B4 (split screen: the Cupid logo or a red -48% on top) · HOT (by the Short rule): a Short at 3,546 views/hr within 72 h; YouTube 11 videos this week (7 in 24 h), 315K views; news 24 today of 75 this week (32%) · **8/10** (momentum 3/3, stake 1/1, shareability 2/2, gap 1/2, known name 1/2) · tracker id `cupid-fo-crash`
 
 Window: Until Cupid's Q3 results (the next peg); strongest this weekend, before Monday's session.
 
